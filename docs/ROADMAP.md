@@ -91,3 +91,6 @@ Kandydat: centrum egzaminacyjne (5/10/20 zadań, poprawa tematów błędów, zak
 
 ## Słownik PL/EN
 Kandydat: 207 odrębnych haseł PL/EN z definicjami i odnośnikami do wszystkich 35 tematów. Fiszki wykorzystują nowy słownik (zastępują poprzedni bank 110 kart; dawne definicje pozostają w lekcjach). Nie jest to pełne tłumaczenie interfejsu ani kursu.
+
+## ECO-016 — rysowanie wykresów
+Sześć typów zadań (D, S, budżet, równowaga, GMP, przesunięcie D), klik/dotyk i dokładne pola współrzędnych, wzorzec dopiero po sprawdzeniu, niezależne testy równań. Nie nalicza mastery.
