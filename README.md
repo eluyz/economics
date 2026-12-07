@@ -4,7 +4,7 @@ Interaktywny kurs po polsku, inspirowany Focus Studio, Math Tutor i Matematyka o
 
 ## Uruchomienie
 
-Pobierz repozytorium (w szczególności `index.html`, `course-content.js`, `extra-practice.js`, `management-content.js` i `management.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
+Pobierz repozytorium (w szczególności `index.html`, `course-content.js`, `extra-practice.js`, `management-content.js`, `management-labs.js` i `management.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
 ```sh
 python -m http.server 8000
 ```
@@ -46,3 +46,7 @@ Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów l
 ## Zarządzanie — kurs 1.0
 
 31 lekcji w siedmiu modułach wykładowych, 62 autorskie pytania ABCD z wyjaśnieniami, fiszki, wyszukiwarka, powtórki ostatnich błędów, test do 20 pytań z kluczem po zakończeniu, 7 pytań otwartych i 3 uproszczone laboratoria (wąskie gardło, rozpiętość/zasięg, kontrola wadliwości i kosztów). Osobny klucz localStorage `economics-management-v1` nie modyfikuje zapisów mikroekonomii. Pytania są stałe, kolejność i odpowiedzi losowane; powtórki nie mają jeszcze harmonogramu SRS ani eksportu/importu. Źródła: wykłady 1–7, sylabus, teoria ćwiczeń 1–6, wybrane treści rozdziałów 3–4 książki o kulturze. Nie publikujemy plików źródłowych, nazw uczelni ani danych prowadzącego. Symulacje są autorskie, nie są wiernymi kopiami gier zajęciowych. Kurs wymaga dalszej recenzji dydaktycznej.
+
+## Zarządzanie — kurs 2.0
+
+56 lekcji w siedmiu modułach, 159 sekcji teorii, 221 fiszek (w tym 62 zachowane karty poprzedniej wersji), 112 pytań ABCD, 63 pytania otwarte i 12 laboratoriów. Lekcje mają podsekcje, przykład, rozróżnienia, słownik i pytanie do samodzielnego przypomnienia. Tryb czytania ukrywa nawigację przedmiotową i boczną; ostatnia lekcja zapisywana lokalnie. Fiszki można filtrować po module/lekcji, wybrać wielkość sesji i wrócić do kart znanych lub wymagających powtórki. Istniejące ID lekcji, pytań i 62 kart zachowano. Klucz postępów bez zmian. Nowe laboratoria: koszt skali, produktywność, Lean push/pull, macierz decyzji, wartość oczekiwana, Vroom, Yerkes–Dodson, siatka kierownicza, budżet kontroli. Każdy model zawiera założenia i ograniczenia; symulacje nie są kopiami ćwiczeń. Rozszerzenia podręcznikowe są oznaczone. Brak kont i synchronizacji, kalendarza powtórek oraz gwarancji kompletności egzaminacyjnej.
