@@ -1,6 +1,6 @@
 # Economics Tutor — plan rozwoju do 1.0
 
-Stan: 0.4 — rozszerzone kompendium 35 lekcji, 52 rodziny zadań, 15 laboratoriów, sesje i kopie postępów. Projekt prywatnej nauki, publiczny kod; nie oficjalny podręcznik uczelni. Wersja 1.0 wymaga przejścia bramek poniżej, nie samego odhaczenia listy.
+Stan: 0.5 (etap 1) — prowadzenie dla wszystkich tematów; rozszerzone kompendium 35 lekcji, 52 rodziny zadań, 15 laboratoriów, sesje i kopie postępów. Projekt prywatnej nauki, publiczny kod; nie oficjalny podręcznik uczelni. Wersja 1.0 wymaga przejścia bramek poniżej, nie samego odhaczenia listy.
 
 ## Zasady produktu
 - Focus Studio: zachować język wizualny Math Tutor / Granice ciągów. Polski jako pierwszy język; angielski terminologiczny, pełne EN później.
@@ -19,8 +19,8 @@ Stan: 0.4 — rozszerzone kompendium 35 lekcji, 52 rodziny zadań, 15 laboratori
 | M04 Konsument | budżet, preferencje, UK/UC, Gossen, KSS, optimum, efekty, Giffen/Veblen, popyt rynkowy | teoria + praktyka; dalsze modele do dodania |
 | M05 Producent | produkcja, AP/MP, przychody skali, izokwanty/izokoszty, koszty, zysk | rozwinięta teoria, przykłady, ćwiczenia i laboratoria |
 | M06 Struktury rynku | konkurencja, monopol, oligopol, teoria gier, konkurencja monopolistyczna | rozwinięta teoria, przykłady, ćwiczenia; dodatkowe modele w planie |
-| M07 Dobrobyt i państwo | nadwyżki, podatki, subsydia, DWL, efekty zewnętrzne, dobra publiczne/wspólne, informacja | wprowadzenia i pytania; pełne lekcje w planie |
-| M08 Zastosowania | rynki czynników, wymiana, ryzyko, zachowania; przykłady agrarne | wprowadzenia i pytania; pełne lekcje w planie |
+| M07 Dobrobyt i państwo | nadwyżki, podatki, subsydia, DWL, efekty zewnętrzne, dobra publiczne/wspólne, informacja | rozwinięta teoria, ćwiczenia i prowadzenie |
+| M08 Zastosowania | rynki czynników, wymiana, ryzyko, zachowania; przykłady agrarne | rozwinięta teoria, ćwiczenia i prowadzenie |
 
 M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakresu egzaminu. Dodatkowe tematy do analizy po nowych materiałach: decyzje międzyokresowe, dyskryminacja cenowa, równowaga ogólna, sprawiedliwość a efektywność, ekonomia informacji, podstawy dobrobytu. Zakres weryfikować z sylabusem.
 
@@ -29,7 +29,7 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 |---|---|---|---|---|
 | ECO-001 | P0 | Aplikacja statyczna, core i karta B | 20 tematów, test 10 pkt, sprawdzanie odpowiedzi | wykonane |
 | ECO-002 | P0 | Pages i CI | zgodny SHA wdrożenia, zielone CI | działa dla 0.2; weryfikować nowe SHA |
-| ECO-003 | P0 | Prowadzenie krok po kroku | 9 tematów, 31 ocenianych kroków; pomoc nie jest sukcesem solo | wykonane częściowo (pozostałe tematy) |
+| ECO-003 | P0 | Prowadzenie krok po kroku | 35 tematów, 140 ocenianych kroków; pomoc nie jest sukcesem solo | implementacja gotowa, pełna regresja w toku |
 | ECO-004 | P0 | Laboratoria bazowe | 8 modeli, obliczenia i punkty zgodne z funkcjami | wykonane; audyt wizualny w planie |
 | ECO-005 | P0 | Pokrycie W1–W4 | 20 rozwiniętych lekcji, odniesienia do slajdów, słownik i przykłady; audyt slajd po slajdzie | treści dodane; audyt końcowy otwarty |
 | ECO-006 | P0 | Bank zadań | min. 3 rzeczywiście odmienne rodziny na główną umiejętność, 3 poziomy, deterministyczne warianty; poprawne jednostki | częściowo |
@@ -71,3 +71,7 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 - 15 modeli laboratoryjnych; cztery tryby odczytu wykresów. 35 lekcji i rozdziałów, 139 sekcji rozszerzeń teorii. Przegląd materiałów pierwotnych i niezależna weryfikacja pozostają bramkami.
 - Utrwalenie wymaga rzeczywistej powtórki po 14 dniach i min. trzech różnych zadań; kolejny odstęp 30 dni. Nie każdy temat ma jeszcze wystarczającą różnorodność.
 - Sesja 5 zadań i kopia JSON. Ochrona starej karty oparta o porównanie zapisu, nie transakcja wielokartowa.
+
+## Aktualizacja 0.5 — etap 1 (2026-12-07)
+- ECO-003: 26 nowych przykładów prowadzonych, 109 nowych ocenianych kroków, łącznie 35 tematów i 140 kroków. Obsługa pytań wyboru i liczbowych. Zachowano dziewięć dotychczasowych ścieżek.
+- Prowadzenie zawsze jest dowodem pracy z pomocą; przykłady nie są losowane. Testy pokrycia i Playwright wszystkich ścieżek dodane. Audyt źródłowy, rozbudowa generatorów, niezależna ocena dydaktyczna i końcowy release pozostają otwarte.
