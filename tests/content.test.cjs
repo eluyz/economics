@@ -5,8 +5,7 @@ const path=require('node:path');
 const c=require('../course-content.js');
 const html=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
 test('core content is mapped to every existing lesson',()=>{
- const script=html.split('<script>')[1].split('</script>')[0];
- const ls=JSON.parse(script.slice(script.indexOf('const lessons=')+14,script.indexOf('const E=')).trim().replace(/;$/,''));
+ const ls=require('../micro-lessons.js').lessons;
  assert.equal(ls.length,20);
  assert.deepEqual(Object.keys(c.core).sort(),ls.map(l=>l[0]).sort());
  for(const l of Object.values(c.core)){assert.ok(l.goal);assert.ok(l.sections.length>=3);assert.equal(l.case.length,2);assert.ok(l.terms.every(t=>t.includes(' — ')));}
@@ -28,8 +27,7 @@ test('content asset and subject modes are wired into the page',()=>{
 test('expanded sections cover every textbook chapter',()=>{assert.deepEqual(Object.keys(c.extensionDetails).sort(),c.extension.map(l=>l[0]).sort());for(const sections of Object.values(c.extensionDetails)){assert.equal(sections.length,5);assert.ok(sections.every(x=>x[0]&&x[1]));}assert.equal(Object.values(c.extensionDetails).flat().length,75);});
 
 test('guided lessons cover all 35 topics and answer choices are valid',()=>{
- const start=html.indexOf('const GUIDED=')+13,end=html.indexOf(';\nfunction guidedLesson',start);
- const g=JSON.parse(html.slice(start,end));
+ const g=require('../micro-lessons.js').GUIDED;
  assert.deepEqual(Object.keys(g).sort(),[...Object.keys(c.core),...c.extension.map(l=>l[0])].sort());
  assert.equal(Object.values(g).reduce((n,x)=>n+x.length-1,0),140);
  for(const [id,steps] of Object.entries(g)){assert.ok(steps.length>=3,id);for(const [label,answer,why,options] of steps.slice(1)){assert.ok(label&&why,id);if(typeof answer==='number')assert.ok(Number.isFinite(answer),id);else assert.ok(options.includes(answer),id);}}

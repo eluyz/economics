@@ -4,8 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const html=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8');
 const script=html.split('<script>')[1].split('</script>')[0];
-const source=script.slice(script.indexOf('const E='),script.indexOf('const $='));
-const E=new Function(source+'return E')();
+const E=require('../micro-engine.js');
 test('browser script syntax',()=>assert.doesNotThrow(()=>new Function(script)));
 test('card B independent reference calculations',()=>{
  assert.deepEqual(E.eq(100,2,-50,3),{p:30,q:40});

@@ -5,9 +5,9 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
 const server=http.createServer((req,res)=>{
- const file=['/course-content.js','/extra-practice.js','/management-content.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
+ const file=['/app.css','/micro-engine.js','/micro-lessons.js','/course-content.js','/extra-practice.js','/management-content.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
  if(!file){res.writeHead(404);res.end();return}
- res.setHeader('content-type',file.endsWith('.js')?'text/javascript; charset=utf-8':'text/html; charset=utf-8');res.end(fs.readFileSync(path.join(root,file)));
+ res.setHeader('content-type',file.endsWith('.js')?'text/javascript; charset=utf-8':file.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8');res.end(fs.readFileSync(path.join(root,file)));
 });
 (async()=>{let browser;
  try{
