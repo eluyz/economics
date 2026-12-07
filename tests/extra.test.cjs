@@ -13,3 +13,8 @@ test('cost identities and positive surplus areas',()=>{
 test('cost minimization exercises include both true and false outcomes',()=>{
  const answers=new Set(Array.from({length:9},(_,i)=>E.make('isoquant',1,i+1).fields[2].answer));assert.equal(answers.size,2);
 });
+
+test('17 additional core families are reproducible and produce finite answers',()=>{
+ const ids=['basics','systems','productivity','market','shifts','equilibrium','price','revenue','income','cross','supply','budget','utility','optimum','indifference','effects','giffen'];
+ for(const id of ids){const signatures=new Set();for(let l=0;l<3;l++)for(let seed=1;seed<=51;seed++){const t=E.core(id,l,seed);assert.deepEqual(t,E.core(id,l,seed));assert.ok(t.steps.length);signatures.add(t.prompt);for(const f of t.fields){if(typeof f.answer==='number')assert.ok(Number.isFinite(f.answer));else assert.ok(f.options.includes(f.answer));}}assert.ok(signatures.size>=4,id);}
+});
