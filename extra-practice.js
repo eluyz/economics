@@ -22,5 +22,44 @@ function make(id,level=1,seed=1){
  case "behavior":return [()=>mc("Opis 90% sukcesu zamiast 10% porażki zmienia wybór.",["Ramowanie","Izokwanta","Efekt skali"],0,"Równoważny opis zmienia odbiór."),()=>mc("Strata 100 zł boli bardziej niż cieszy zysk 100 zł.",["Awersja do strat","Konkurencja doskonała","Podaż sztywna"],0,"To typowa ilustracja awersji do strat."),()=>mc("Pierwsza podana cena wpływa na dalszą ocenę wartości.",["Kotwiczenie","Efekt Giffena","Produkt krańcowy"],0,"Początkowa informacja staje się punktem odniesienia.")][v]();
  default:return null;
  }}
- const api={make};if(typeof module!=="undefined")module.exports=api;else root.ECON_EXTRA=api;
+function core(id,level=1,seed=1){
+ const k=1+Math.abs(seed%17),m=level+1,v=Math.abs(Math.floor(seed/2)%4),f=(label,answer,options)=>({label,answer,options}),item=(prompt,fields,steps,hint)=>({id:id+"-variant-"+level+"-"+seed,topic:id,prompt,fields,steps,hint});
+ const mc=(q,opts,i,why)=>item(q,[f("Odpowiedź",opts[i],opts)],[why],"Zastanów się nad definicją i założeniami.");
+ switch(id){
+ case "basics":return [
+ ()=>mc("Ograniczone zasoby wobec potrzeb to:",["Rzadkość","Nadwyżka podaży","Inflacja"],0,"Rzadkość powoduje konieczność wyboru."),
+ ()=>mc("Koszt alternatywny to:",["Wszystkie odrzucone możliwości razem","Wartość najlepszej utraconej możliwości","Zawsze wydatek pieniężny"],1,"Liczy się najlepsza utracona możliwość."),
+ ()=>mc("Firma wybiera technologię produkcji. Które pytanie ekonomii?",["Co?","Jak?","Dla kogo?"],1,"Technologia odpowiada na pytanie jak produkować."),
+ ()=>mc("Ceteris paribus oznacza:",["Pozostałe czynniki stałe","Ceny zawsze stałe","Brak kosztów"],0,"W modelu analizujemy wpływ wybranego czynnika.")][v]();
+ case "systems":return [
+ ()=>mc("Czy wzrost ceny zmniejszył sprzedaż? To pytanie:",["Pozytywne","Normatywne"],0,"Można badać je empirycznie."),
+ ()=>mc("Który temat jest makroekonomiczny?",["Optimum jednego konsumenta","PKB całego kraju","Cena kawy w kawiarni"],1,"Makroekonomia bada agregaty gospodarcze."),
+ ()=>mc("W gospodarce mieszanej decyzje koordynują:",["Wyłącznie państwo","Wyłącznie rynek","Rynek i państwo"],2,"Współistnieją mechanizmy rynkowe i publiczne."),
+ ()=>mc("Dwa zjawiska są skorelowane. Czy dowodzi to przyczynowości?",["Tak","Nie"],1,"Korelacja nie wystarcza do dowodu przyczynowości.")][v]();
+ case "productivity":{let index=100+5*m,real=100*k,nom=real*index/100;return item("Dochód nominalny "+nom+" zł, indeks cen "+index+" (baza 100).",[f("Dochód realny w cenach bazowych",real)],["Nominalny·100/indeks = "+nom+"·100/"+index+"="+real],"Podziel przez indeks podzielony przez 100.")}
+ case "market":{let a=60+4*k,b=m+1,p=Math.floor(a/b/2),q=a-b*p;return item("Qd=max(0,"+a+"−"+b+"P).",[f("Wielkość zapotrzebowania przy P="+p,q),f("Cena graniczna dla Qd=0",a/b)],["Qd="+a+"−"+b+"·"+p+"="+q,"0="+a+"−"+b+"P → P="+a+"/"+b],"Podstaw cenę do funkcji; przy przecięciu osi P ilość wynosi zero.")}
+ case "shifts":return [
+ ()=>mc("Wzrost dochodu przy dobru normalnym i stałych cenach powoduje:",["D w lewo","D w prawo","Ruch po D"],1,"Popyt normalnego dobra rośnie wraz z dochodem."),
+ ()=>mc("Droższy komplement, pozostałe czynniki stałe:",["D w lewo","D w prawo","S w prawo"],0,"Komplementarne dobra są konsumowane razem."),
+ ()=>mc("Niższe koszty produkcji, popyt stały:",["P↑ Q↑","P↓ Q↑","P↓ Q↓"],1,"Podaż przesuwa się w prawo."),
+ ()=>mc("Jednocześnie popyt i podaż rosną. Typowe krzywe, brak informacji o skali.",["Q rośnie, P niejednoznaczna","P rośnie, Q niejednoznaczna","Obie maleją"],0,"Oba przesunięcia zwiększają ilość, wpływ na cenę jest przeciwny.")][v]();
+ case "equilibrium":{let p=12+k,q=30+3*k,b=m+1,d=m+2,a=q+b*p,c=q-d*p,shift=5*(b+d);return item("Qd="+a+"−"+b+"P, Qs="+c+"+"+d+"P. Popyt rośnie o "+shift+" szt. przy każdej cenie.",[f("Pierwotna cena równowagi",p),f("Nowa cena równowagi",p+5),f("Nowa ilość równowagi",q+5*d)],["P*=(a−c)/(b+d)="+p,"Nowy wyraz wolny popytu = "+(a+shift),"P'="+(p+5)+", Q'="+(q+5*d)],"Zwiększ wyraz wolny funkcji popytu i ponownie zrównaj funkcje.")}
+ case "price":{let b=m,a=4*b*(k+5),p=k+5,q=a-b*p;return item("Liniowy popyt Qd="+a+"−"+b+"P. Oblicz elastyczność punktową przy P="+p+".",[f("Ep ze znakiem",-b*p/q),f("Rodzaj popytu","Nieelastyczny",["Nieelastyczny","Jednostkowy","Elastyczny"])],["Qd="+a+"−"+b+"·"+p+"="+q,"Ep=(dQ/dP)·P/Q=−"+b+"·"+p+"/"+q+"=−1/3"],"Pochodna Q względem P wynosi −b.")}
+ case "revenue":{let a=4*m*(k+5),b=m,p=a/(2*b),q=a/2;return item("Qd="+a+"−"+b+"P. Zakres cen od 0 do "+a/b+".",[f("Cena maksymalizująca utarg",p),f("Ilość przy maksimum",q),f("Maksymalny utarg",p*q)],["TR=P(a−bP)","Pmax=a/(2b)="+p,"Q=a/2="+q,"TR="+p+"·"+q+"="+p*q],"Maksimum utargu znajduje się w połowie ceny granicznej liniowego popytu.")}
+ case "income":{let I=100*k,Q=20*k,dI=10*m,dQ=[5,10,15,-5][v]*m;return item("Dochód wzrasta o "+dI+"%, wielkość zapotrzebowania zmienia się o "+dQ+"%. Dochód początkowy "+I+" zł, ilość "+Q+" szt.",[f("Nowy dochód (zł)",I*(1+dI/100)),f("Nowa ilość",Q*(1+dQ/100)),f("EI",dQ/dI)],["I₂=I₁(1+%ΔI/100)","Q₂=Q₁(1+%ΔQ/100)","EI="+dQ+"/"+dI+"="+dQ/dI],"Procent zamień na ułamek i pomnóż wartość początkową.")}
+ case "cross":{let p=5*m,q=[0,5,-10,15][v]*m,e=q/p;return item("Cena Y zmienia się o +"+p+"%, popyt na X o "+q+"%.",[f("EXY",e),f("Relacja",e>0?"Substytuty":e<0?"Komplementy":"Brak reakcji",["Substytuty","Komplementy","Brak reakcji"])],["EXY="+q+"/"+p+"="+e,"Znak wyznacza relację."],"Dziel reakcję ilości X przez zmianę ceny Y.")}
+ case "supply":{let b=m+1,d=m+2,t=2*k,q0=100,p0=30,buyer=p0+d*t/(b+d),seller=p0-b*t/(b+d);return item("Qd="+(q0+b*p0)+"−"+b+"Pc; Qs="+(q0-d*p0)+"+"+d+"Ps; podatek t="+t+" zł/szt., przed podatkiem P*=30 zł, Q*=100. Pc=Ps+t. Oblicz ciężar na jednostkę.",[f("Ciężar kupującego (zł)",buyer-p0),f("Ciężar sprzedawcy (zł)",p0-seller)],["Podstaw Pc=Ps+t do Qd=Qs","Pc−30="+(buyer-p0).toFixed(4),"30−Ps="+(p0-seller).toFixed(4),"Suma obu ciężarów = "+t],"Rozwiąż równanie z klinem podatkowym; odnieś obie ceny do 30 zł.")}
+ case "budget":{let px=m+1,py=m+3,x=k,y=m,I=px*x+py*y+2;return item("I="+I+" zł; Px="+px+", Py="+py+". Koszyk X="+x+", Y="+y+".",[f("Wydatek (zł)",px*x+py*y),f("Niewydany dochód (zł)",2),f("Nachylenie linii budżetu",-px/py)],["Koszt=PxX+PyY="+(I-2),"Reszta=I−koszt=2","Nachylenie=−Px/Py"],"Koszt to suma wydatków na oba dobra.")}
+ case "utility":{let a=15+k,b=a+m,c=b+1;return item("UC kolejnych ilości 0,1,2,3 szt.: 0,"+a+","+b+","+c+".",[f("UK drugiej sztuki",m),f("UK trzeciej sztuki",1)],["UK₂=UC₂−UC₁="+m,"UK₃=UC₃−UC₂=1"],"Tabela UC zawiera sumy; odejmij wartości sąsiednie.")}
+ case "optimum":{let x=k+8,y=k+10,I=7+m,px=2,py=3,X=[x,7,3,1],Y=[y,8,2],best=-1,baskets=[];for(let i=0;i<=X.length;i++)for(let j=0;j<=Y.length;j++){let cost=px*i+py*j;if(cost>I)continue;let u=X.slice(0,i).reduce((a,b)=>a+b,0)+Y.slice(0,j).reduce((a,b)=>a+b,0);if(u>best){best=u;baskets=[]}if(u===best)baskets.push("("+i+";"+j+")")}return item("I="+I+", Px=2, Py=3. UKx: "+X.join(", ")+". UKy: "+Y.join(", ")+". Dobra niepodzielne, użyteczność addytywna. Uwzględnij wszystkie koszyki w tabeli.",[f("Maksymalna UC",best),f("Liczba koszyków o maksymalnej UC",baskets.length)],["Sprawdź koszt każdego koszyka ≤ "+I,"Najlepsze: "+baskets.join(", "),"Maksymalna UC="+best],"Porównuj sumy UK, także koszyki z resztą dochodu.")}
+ case "indifference":{let x=k+1,y=2*x,u=x*y;return item("U=X·Y. Koszyk A=("+x+";"+y+").",[f("Użyteczność",u),f("KSS w punkcie A (Y/X)",2),f("Y przy X="+2*x+" na tej samej krzywej",y/2)],["U=X·Y="+u,"KSS=Y/X=2","Y'=U/(2X)="+y/2],"Krzywa obojętności zachowuje tę samą wartość U.")}
+ case "effects":return [
+ ()=>mc("Po wzroście Px efekt substytucyjny własny dla X w standardowym modelu:",["Niedodatni","Zawsze dodatni","Nie zależy od ceny"],0,"Dobro X staje się względnie droższe."),
+ ()=>mc("Kompensacja Hicksa zachowuje:",["Początkowy dochód nominalny","Początkową użyteczność","Cenę X"],1,"Nowy budżet kompensuje zmianę siły nabywczej na poziomie użyteczności."),
+ ()=>mc("Cena X rośnie, X jest dobrem niższego rzędu. Efekt dochodowy dla X:",["Nieujemny","Zawsze ujemny","Zawsze równy substytucyjnemu"],0,"Spadek realnego dochodu sprzyja popytowi na dobro niższego rzędu."),
+ ()=>mc("Efekt substytucyjny = −3, dochodowy = +1. Efekt netto?",["−4","−2","+4"],1,"Dodaj oba efekty: −3+1=−2.")][v]();
+ case "giffen":{let a=10+k,p=5+m,q1=Math.max(0,a-p),q2=Math.max(0,2*a-2*p);return item("Q₁=max(0,"+a+"−P), Q₂=max(0,"+2*a+"−2P). P="+p+" zł.",[f("Popyt rynkowy (szt.)",q1+q2)],["Q₁="+q1+", Q₂="+q2,"Q rynku=Q₁+Q₂="+(q1+q2)],"Sumuj ilości przy tej samej cenie, nie ceny.")}
+ default:return null;
+ }}
+ const api={make,core};if(typeof module!=="undefined")module.exports=api;else root.ECON_EXTRA=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
