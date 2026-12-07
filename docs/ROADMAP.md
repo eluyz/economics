@@ -1,6 +1,6 @@
 # Economics Tutor — plan rozwoju do 1.0
 
-Stan: 0.3 — kurs podstawowy, rozszerzenie podręcznikowe i pierwsze narzędzia utrwalania. Projekt prywatnej nauki, publiczny kod; nie oficjalny podręcznik uczelni. Wersja 1.0 wymaga przejścia bramek poniżej, nie samego odhaczenia listy.
+Stan: 0.4 — rozszerzone kompendium 35 lekcji, 52 rodziny zadań, 15 laboratoriów, sesje i kopie postępów. Projekt prywatnej nauki, publiczny kod; nie oficjalny podręcznik uczelni. Wersja 1.0 wymaga przejścia bramek poniżej, nie samego odhaczenia listy.
 
 ## Zasady produktu
 - Focus Studio: zachować język wizualny Math Tutor / Granice ciągów. Polski jako pierwszy język; angielski terminologiczny, pełne EN później.
@@ -17,8 +17,8 @@ Stan: 0.3 — kurs podstawowy, rozszerzenie podręcznikowe i pierwsze narzędzia
 | M02 Rynek | popyt/podaż, osie, przesunięcia, statyka porównawcza, równowaga, ceny urzędowe | teoria + praktyka + laboratorium |
 | M03 Elastyczności | cenowa, łukowa, utarg, dochodowa, mieszana, podaż, podatki | teoria + praktyka + laboratoria |
 | M04 Konsument | budżet, preferencje, UK/UC, Gossen, KSS, optimum, efekty, Giffen/Veblen, popyt rynkowy | teoria + praktyka; dalsze modele do dodania |
-| M05 Producent | produkcja, AP/MP, przychody skali, izokwanty/izokoszty, koszty, zysk | wprowadzenia i pytania; generatory w planie |
-| M06 Struktury rynku | konkurencja, monopol, oligopol, teoria gier, konkurencja monopolistyczna | wprowadzenia i pytania; pełne lekcje w planie |
+| M05 Producent | produkcja, AP/MP, przychody skali, izokwanty/izokoszty, koszty, zysk | rozwinięta teoria, przykłady, ćwiczenia i laboratoria |
+| M06 Struktury rynku | konkurencja, monopol, oligopol, teoria gier, konkurencja monopolistyczna | rozwinięta teoria, przykłady, ćwiczenia; dodatkowe modele w planie |
 | M07 Dobrobyt i państwo | nadwyżki, podatki, subsydia, DWL, efekty zewnętrzne, dobra publiczne/wspólne, informacja | wprowadzenia i pytania; pełne lekcje w planie |
 | M08 Zastosowania | rynki czynników, wymiana, ryzyko, zachowania; przykłady agrarne | wprowadzenia i pytania; pełne lekcje w planie |
 
@@ -40,12 +40,12 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 | ECO-011 | P0 | Testy i audyt | niezależne orakle ekonomiczne, przeglądarkowe testy ścieżek, audyt każdego wykresu i przykładów, brak błędów konsoli | testy silnika; browser i audyt do domknięcia |
 | ECO-012 | P0 | Stabilne 1.0 core | wszystkie bramki P0, dokumentacja ograniczeń, akceptacja właściciela, CI + Pages dla tej samej wersji | plan |
 | ECO-013 | P0 | Wybór przedmiotu | Mikro aktywne, Makro uczciwie oznaczone plan; brak mieszania postępów | wykonane UI |
-| ECO-014 | P1 | Rozbudowa M05–M08 | pełna teoria, przykłady, ćwiczenia, interpretacje, laboratoria, źródła | 15 wprowadzeń z pytaniami; dalsze prace |
-| ECO-015 | P1 | Laboratoria rozszerzone | GMP z punktem/technologią, utarg maksymalny, nadwyżki/DWL/subsydia, użyteczność, różne preferencje, Giffen, producent i koszty, monopol | plan, reuse 8 modeli |
-| ECO-016 | P1 | Odczyt i rysowanie wykresów | zadania na przecięcia, równowagę, przesunięcia, wybór współrzędnych; poprawność skali | plan |
-| ECO-017 | P1 | Sesje adaptacyjne | 10–15 min, priorytet zaległych powtórek i słabych umiejętności; brak kar za nieobecność | plan |
-| ECO-018 | P1 | Dane postępu | eksport/import JSON z walidacją i podglądem; kopia zapasowa; wielokartowość bez utraty danych | plan |
-| ECO-019 | P1 | Architektura | wydzielić content, domain, generators, learning, UI, labs, tests; migracja do TS/React/Vite tylko z parytetem funkcji i zachowaniem Pages | content wydzielony; reszta plan |
+| ECO-014 | P1 | Rozbudowa M05–M08 | pełna teoria, przykłady, ćwiczenia, interpretacje, laboratoria, źródła | 15 rozbudowanych rozdziałów, 75 sekcji i generatory; audyt i dalsze rodziny w planie |
+| ECO-015 | P1 | Laboratoria rozszerzone | GMP z punktem/technologią, utarg maksymalny, nadwyżki/DWL/subsydia, użyteczność, różne preferencje, Giffen, producent i koszty, monopol | 15 modeli dostępnych; pozostałe: Giffen, subsydia, użyteczność i dalsze modele |
+| ECO-016 | P1 | Odczyt i rysowanie wykresów | zadania na przecięcia, równowagę, przesunięcia, wybór współrzędnych; poprawność skali | cztery typy odczytu dostępne; rysowanie i przesunięcia w planie |
+| ECO-017 | P1 | Sesje adaptacyjne | 10–15 min, priorytet zaległych powtórek i słabych umiejętności; brak kar za nieobecność | sesja 5 zadań według zaległości i historii; adaptacja trudności w planie |
+| ECO-018 | P1 | Dane postępu | eksport/import JSON z walidacją i podglądem; kopia zapasowa; wielokartowość bez utraty danych | kopia JSON, walidacja, potwierdzenie, ostrzeżenie o starej karcie; atomowa synchronizacja w planie |
+| ECO-019 | P1 | Architektura | wydzielić content, domain, generators, learning, UI, labs, tests; migracja do TS/React/Vite tylko z parytetem funkcji i zachowaniem Pages | wydzielone treści i dodatkowe generatory; reszta plan |
 | ECO-020 | P2 | Offline/PWA | cache wersjonowany, aktualizacje bez utraty postępów, instalacja i działanie offline | plan |
 | ECO-021 | P2 | Ściąga i wydruk | wyszukiwarka, słownik PL/EN, wydruk zestawów i oddzielnych kluczy, eksport PDF przez druk | wyszukiwarka dodana; reszta plan |
 | ECO-022 | P2 | Makroekonomia | odrębne źródła, curriculum, modele i postępy; aktywacja dopiero po przygotowaniu treści | plan |
@@ -65,3 +65,9 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 - Wynik błędny nie dowodzi konkretnego toku rozumowania. Podpowiedź nie zalicza pracy samodzielnej. Nie mylić liczby seedów z liczbą unikalnych zadań.
 - Wersjonowane dane i migracje z testami. Nie usuwać danych ani nie zmieniać ustawień hostingu bez potrzeby.
 - Release: testy silnika + smoke browser + ręczny audyt mobilny/dostępności + kontrola merytoryczna + zgodny SHA na CI/Pages.
+
+## Aktualizacja 0.4
+- 17 alternatywnych rodzin core i 15 rodzin rozszerzających; bazowe 20 zachowane. Liczba rodzin nie jest liczbą niezależnie zrecenzowanych zadań.
+- 15 modeli laboratoryjnych; cztery tryby odczytu wykresów. 35 lekcji i rozdziałów, 139 sekcji rozszerzeń teorii. Przegląd materiałów pierwotnych i niezależna weryfikacja pozostają bramkami.
+- Utrwalenie wymaga rzeczywistej powtórki po 14 dniach i min. trzech różnych zadań; kolejny odstęp 30 dni. Nie każdy temat ma jeszcze wystarczającą różnorodność.
+- Sesja 5 zadań i kopia JSON. Ochrona starej karty oparta o porównanie zapisu, nie transakcja wielokartowa.
