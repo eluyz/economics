@@ -4,7 +4,7 @@ Interaktywny kurs po polsku, inspirowany Focus Studio, Math Tutor i Matematyka o
 
 ## Uruchomienie
 
-Pobierz repozytorium (w szczególności `index.html` i `course-content.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
+Pobierz repozytorium (w szczególności `index.html`, `course-content.js` i `extra-practice.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
 ```sh
 python -m http.server 8000
 ```
@@ -12,12 +12,12 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 ## Nauka
 
-- 20 rozbudowanych lekcji (64 sekcje) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów z przykładami i pytaniami. Przeszukiwalne kompendium. Mikroekonomia aktywna, Makroekonomia oznaczona jako przyszły kurs.
+- 20 rozbudowanych lekcji (64 sekcje) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia aktywna, Makroekonomia oznaczona jako przyszły kurs.
 - Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. Zmieniane parametry w zadaniach liczbowych; pytania teoretyczne są na razie stałe lub mają niewiele wariantów.
-- 8 laboratoriów: GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa i podatek.
+- 15 laboratoriów (w tym 7 nowych modeli): GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa, podatek, maksymalizacja utargu, dobrobyt, produkcja, koszty, monopol, preferencje i GMP z technologią.
 - Karta B i generowane testy 5 zadań / 10 pkt; klucz po zakończeniu.
 - 12 pytań wyboru metody, 25 pytań sytuacyjnych, 60 fiszek definicyjnych, dziennik błędów i podstawowe dowody opanowania różnych wariantów.
-- Ściąga i lokalne postępy. Przeczytanie lekcji, odpowiedzi z pomocą i samodzielny sukces są rozdzielone. Powtórki 1/3/7/14 dni; kolejne sukcesy przed terminem nie przyspieszają cyklu.
+- Ściąga i lokalne postępy. Przeczytanie lekcji, odpowiedzi z pomocą i samodzielny sukces są rozdzielone. Powtórki 1/3/7/14 dni, następnie 30 dni; kolejne sukcesy przed terminem nie przyspieszają cyklu. Sesja 5 zadań według zaległości i postępów. Eksport/import kopii JSON z walidacją i potwierdzeniem zastąpienia danych.
 
 ## Kontrola
 
@@ -30,9 +30,9 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 ## Ograniczenia MVP
 
 - Tylko język polski, bez kont i synchronizacji między urządzeniami; wiele kart może nadpisać zapis. Historia nie jest certyfikatem opanowania.
-- Wyniki całkowite sprawdzane dokładnie; dla pozostałych liczb tolerancja ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie.
+- Wyniki całkowite sprawdzane dokładnie; dla pozostałych liczb tolerancja ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie. Trzy poziomy nie oznaczają trzech niezależnych metod w każdej rodzinie.
 - 9 głównych tematów ma 31 ocenianych etapów obliczeń; pozostałe korzystają z odsłaniania rozwiązania. Laboratorium Giffena jeszcze nie istnieje. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
-- Rozdziały dodatkowe są wprowadzeniami, nie pełnymi kursami z generatorami. Quizy metody, scenariuszy i fiszek nie podnoszą mastery. W tematach o małej liczbie różnych zadań pełne opanowanie nie jest jeszcze osiągalne.
+- Rozdziały dodatkowe mają generatory i podstawową teorię, ale nadal wymagają pełniejszych wyjaśnień i dodatkowych rodzin. Quizy metody, scenariuszy i fiszek nie podnoszą mastery. W tematach o małej liczbie różnych zadań pełne opanowanie nie jest jeszcze osiągalne.
 - Zakres nie stanowi gwarancji kompletności oficjalnego egzaminu.
 
 ## Plan rozwoju
