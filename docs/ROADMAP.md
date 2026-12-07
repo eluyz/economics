@@ -85,3 +85,6 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 
 ## ECO-015 — rozszerzenie laboratoriów
 Kandydat: 29 modeli (15 wcześniejszych + 14 nowych); niezależne testy modeli i kontrola zakresów współrzędnych. Giffen jest przykładem z twardym ograniczeniem żywieniowym; nie ogólną funkcją użyteczności. Pełny audyt wizualny nadal wymagany.
+
+## ECO-021 / egzaminowanie
+Kandydat: centrum egzaminacyjne (5/10/20 zadań, poprawa tematów błędów, zakres/dział, teoria/obliczenia, klucz po zakończeniu, druk pytań i klucza osobno). Karta B zachowana. Wyniki treningowe, nie oficjalne egzaminy. Licznik czasu w planie.
