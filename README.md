@@ -31,10 +31,14 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 
 - Tylko język polski, bez kont i synchronizacji między urządzeniami; wykrywanie nieaktualnego zapisu w innej karcie blokuje zwykły zapis, lecz nie gwarantuje atomowej synchronizacji równoczesnych zapisów. Historia nie jest certyfikatem opanowania.
 - Wyniki całkowite sprawdzane dokładnie; dla pozostałych liczb tolerancja ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie. Trzy poziomy nie oznaczają trzech niezależnych metod w każdej rodzinie.
-- 9 głównych tematów ma 31 ocenianych etapów obliczeń; pozostałe korzystają z odsłaniania rozwiązania. Laboratorium Giffena jeszcze nie istnieje. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
+- Wszystkie 35 tematów ma 140 ocenianych kroków; są to ustalone przykłady, nie losowane ścieżki prowadzone. Laboratorium Giffena jeszcze nie istnieje. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
 - Rozdziały dodatkowe mają rozwiniętą teorię i generatory; wymagają dalszej niezależnej recenzji oraz dodatkowych rodzin. Quizy metody, scenariuszy i fiszek nie podnoszą mastery. W tematach o małej liczbie różnych zadań pełne opanowanie nie jest jeszcze osiągalne.
 - Zakres nie stanowi gwarancji kompletności oficjalnego egzaminu.
 
 ## Plan rozwoju
 
 [Kompletny roadmap i kryteria odbioru](docs/ROADMAP.md).
+
+## Aktualizacja dydaktyczna 0.5 (etap 1)
+
+Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów liczbowych i teoretycznych). Prowadzenie nadal liczy się jako nauka z pomocą, nie jako samodzielny sukces. Pełny audyt źródeł i rozbudowa rodzin zadań pozostają otwarte.
