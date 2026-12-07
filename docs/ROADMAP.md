@@ -1,13 +1,13 @@
 # Economics Tutor — plan rozwoju do 1.0
 
-Stan: 0.5 (etap 1) — prowadzenie dla wszystkich tematów; rozszerzone kompendium 35 lekcji, 52 rodziny zadań, 15 laboratoriów, sesje i kopie postępów. Projekt prywatnej nauki, publiczny kod; nie oficjalny podręcznik uczelni. Wersja 1.0 wymaga przejścia bramek poniżej, nie samego odhaczenia listy.
+Stan: aktualizacja 0.6/0.8 — 35 lekcji, 70 rodzin zadań, 29 laboratoriów mikroekonomii, 207 fiszek PL/EN, 140 kroków, centrum egzaminacyjne i rysowanie wykresów. Zarządzanie jest odrębnym aktywnym kursem. Wersja 1.0 wymaga zamknięcia bramek jakości; nie jest oficjalnym podręcznikiem uczelni.
 
 ## Zasady produktu
 - Focus Studio: zachować język wizualny Math Tutor / Granice ciągów. Polski jako pierwszy język; angielski terminologiczny, pełne EN później.
 - Nauka na fizycznej kartce: zrozumienie → przykład → wykres (jeśli ma sens) → prowadzenie → wybór metody → samodzielna praktyka → interpretacja → powtórki.
 - REUSE FIRST: korzystać z istniejących sprawdzonych treści i modeli; przed przeniesieniem kodu Math Tutor sprawdzić kontrakty, licencję i kompatybilność. Nie kopiować mechanizmów bez audytu.
 - Bez kont, backendu, płatnych API i cyfrowego notatnika. Hosting GitHub Pages; minimalny koszt utrzymania. Materiały wykładowe i dane osobiste pozostają poza publicznym repo.
-- Dwa przedmioty: Mikroekonomia (aktywny), Makroekonomia (plan). Makro rozwijać dopiero po otrzymaniu materiałów; nie przedstawiać pustego kursu jako gotowego.
+- Trzy przedmioty: Mikroekonomia i Zarządzanie (aktywne), Makroekonomia (plan). Oddzielne postępy. Makro rozwijać dopiero po otrzymaniu materiałów; nie przedstawiać pustego kursu jako gotowego.
 - Priorytet: pełne pokrycie przesłanych wykładów 1–4 i karty B. Rozszerzenie podręcznikowe oznaczać osobno; po nowych wykładach aktualizować mapę źródeł.
 
 ## Program mikroekonomii
@@ -35,19 +35,19 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 | ECO-006 | P0 | Bank zadań | min. 3 rzeczywiście odmienne rodziny na główną umiejętność, 3 poziomy, deterministyczne warianty; poprawne jednostki | częściowo |
 | ECO-007 | P0 | Metody, interpretacja, diagnostyka | bank pytań, różne dystraktory, hipotezy błędów i zadania naprawcze | tryby i podstawowa diagnostyka gotowe; rozwijać |
 | ECO-008 | P0 | Dowody i powtórki | wersjonowanie, osobne read/help/solo, unikalne warianty, terminy 1/3/7/14, utrwalenie tylko po rzeczywistych powtórkach, odporność na błędy zapisu | pierwsza wersja; dopracować |
-| ECO-009 | P1 | Fiszki i teoria | definicje, wzory, interpretacja, pytania jednokrotne/wielokrotne, powtórka błędnych i nieznanych | 60 fiszek i pytania sytuacyjne; rozszerzyć |
+| ECO-009 | P1 | Fiszki i teoria | definicje, wzory, interpretacja, pytania jednokrotne/wielokrotne, powtórka błędnych i nieznanych | 207 fiszek PL/EN, 87 pytań dodatkowych; dalszy bank teorii i powtórek otwarty |
 | ECO-010 | P0 | UX i mobilność | 360/390/430 px, brak poziomego przewijania poza oznaczonymi tabelami, klawiatura, kontrast, reduced motion; nauka w 1–2 kliknięcia | częściowo |
 | ECO-011 | P0 | Testy i audyt | niezależne orakle ekonomiczne, przeglądarkowe testy ścieżek, audyt każdego wykresu i przykładów, brak błędów konsoli | testy silnika; browser i audyt do domknięcia |
 | ECO-012 | P0 | Stabilne 1.0 core | wszystkie bramki P0, dokumentacja ograniczeń, akceptacja właściciela, CI + Pages dla tej samej wersji | plan |
 | ECO-013 | P0 | Wybór przedmiotu | Mikro aktywne, Makro uczciwie oznaczone plan; brak mieszania postępów | wykonane UI |
 | ECO-014 | P1 | Rozbudowa M05–M08 | pełna teoria, przykłady, ćwiczenia, interpretacje, laboratoria, źródła | 15 rozbudowanych rozdziałów, 75 sekcji i generatory; audyt i dalsze rodziny w planie |
-| ECO-015 | P1 | Laboratoria rozszerzone | GMP z punktem/technologią, utarg maksymalny, nadwyżki/DWL/subsydia, użyteczność, różne preferencje, Giffen, producent i koszty, monopol | 15 modeli dostępnych; pozostałe: Giffen, subsydia, użyteczność i dalsze modele |
-| ECO-016 | P1 | Odczyt i rysowanie wykresów | zadania na przecięcia, równowagę, przesunięcia, wybór współrzędnych; poprawność skali | cztery typy odczytu dostępne; rysowanie i przesunięcia w planie |
+| ECO-015 | P1 | Laboratoria rozszerzone | GMP z punktem/technologią, utarg maksymalny, nadwyżki/DWL/subsydia, użyteczność, różne preferencje, Giffen, producent i koszty, monopol | 29 modeli mikro; testy modeli, pełny audyt wizualny otwarty |
+| ECO-016 | P1 | Odczyt i rysowanie wykresów | zadania na przecięcia, równowagę, przesunięcia, wybór współrzędnych; poprawność skali | 4 typy odczytu i 6 typów rysowania, w tym przesunięcia D |
 | ECO-017 | P1 | Sesje adaptacyjne | 10–15 min, priorytet zaległych powtórek i słabych umiejętności; brak kar za nieobecność | sesja 5 zadań według zaległości i historii; adaptacja trudności w planie |
 | ECO-018 | P1 | Dane postępu | eksport/import JSON z walidacją i podglądem; kopia zapasowa; wielokartowość bez utraty danych | kopia JSON, walidacja, potwierdzenie, ostrzeżenie o starej karcie; atomowa synchronizacja w planie |
-| ECO-019 | P1 | Architektura | wydzielić content, domain, generators, learning, UI, labs, tests; migracja do TS/React/Vite tylko z parytetem funkcji i zachowaniem Pages | wydzielone treści i dodatkowe generatory; reszta plan |
+| ECO-019 | P1 | Architektura | wydzielić content, domain, generators, learning, UI, labs, tests; migracja do TS/React/Vite tylko z parytetem funkcji i zachowaniem Pages | wydzielone treści, silnik, style, dodatkowe modele, egzamin, słownik i rysowanie; UI i persistence do dalszej refaktoryzacji |
 | ECO-020 | P2 | Offline/PWA | cache wersjonowany, aktualizacje bez utraty postępów, instalacja i działanie offline | plan |
-| ECO-021 | P2 | Ściąga i wydruk | wyszukiwarka, słownik PL/EN, wydruk zestawów i oddzielnych kluczy, eksport PDF przez druk | wyszukiwarka dodana; reszta plan |
+| ECO-021 | P2 | Ściąga i wydruk | wyszukiwarka, słownik PL/EN, wydruk zestawów i oddzielnych kluczy, eksport PDF przez druk | 207 haseł PL/EN, centrum egzaminacyjne i osobny druk pytań/klucza; pełna ściąga nadal do rozszerzenia |
 | ECO-022 | P2 | Makroekonomia | odrębne źródła, curriculum, modele i postępy; aktywacja dopiero po przygotowaniu treści | plan |
 | ECO-023 | P1 | Pełne kompendium 1.x | pełne M05–M08, pokrycie wszystkich umiejętności, niezależna weryfikacja ekonomiczna | plan |
 
@@ -75,3 +75,22 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 ## Aktualizacja 0.5 — etap 1 (2026-12-07)
 - ECO-003: 26 nowych przykładów prowadzonych, 109 nowych ocenianych kroków, łącznie 35 tematów i 140 kroków. Obsługa pytań wyboru i liczbowych. Zachowano dziewięć dotychczasowych ścieżek.
 - Prowadzenie zawsze jest dowodem pracy z pomocą; przykłady nie są losowane. Testy pokrycia i Playwright wszystkich ścieżek dodane. Audyt źródłowy, rozbudowa generatorów, niezależna ocena dydaktyczna i końcowy release pozostają otwarte.
+
+## Aktualizacja 0.5 — etap 2 (kandydat, 2026-12-07)
+- ECO-AUDIT-001: [raport cząstkowy](ECO-AUDIT-001.md). Ponownie odczytano materiały W1–W4; 7 nowych sekcji teorii. Nie jest to ukończony audyt wszystkich slajdów i wykresów.
+- ECO-006: 70 rodzin (18 nowych), 3 ustawienia poziomu; pełna jakościowa różnorodność poziomów nadal otwarta.
+- ECO-009: 110 fiszek, 60 pytań sytuacyjnych + 12 metod + 15 pytań rozdziałów. Powtórka nieznanych fiszek w ramach sesji.
+- ECO-017: początkowa adaptacja trudności sesji na podstawie samodzielnych rozwiązań i etapu powtórki.
+- 25 grup asercji sprawdzonych w JS. Właściwe CI i browser pozostają bramkami akceptacji. Wdrożenie 0.5 etapu 1 zachowano na main do akceptacji kandydata.
+
+## ECO-015 — rozszerzenie laboratoriów
+Kandydat: 29 modeli (15 wcześniejszych + 14 nowych); niezależne testy modeli i kontrola zakresów współrzędnych. Giffen jest przykładem z twardym ograniczeniem żywieniowym; nie ogólną funkcją użyteczności. Pełny audyt wizualny nadal wymagany.
+
+## ECO-021 / egzaminowanie
+Kandydat: centrum egzaminacyjne (5/10/20 zadań, poprawa tematów błędów, zakres/dział, teoria/obliczenia, klucz po zakończeniu, druk pytań i klucza osobno). Karta B zachowana. Wyniki treningowe, nie oficjalne egzaminy. Licznik czasu w planie.
+
+## Słownik PL/EN
+Kandydat: 207 odrębnych haseł PL/EN z definicjami i odnośnikami do wszystkich 35 tematów. Fiszki wykorzystują nowy słownik (zastępują poprzedni bank 110 kart; dawne definicje pozostają w lekcjach). Nie jest to pełne tłumaczenie interfejsu ani kursu.
+
+## ECO-016 — rysowanie wykresów
+Sześć typów zadań (D, S, budżet, równowaga, GMP, przesunięcie D), klik/dotyk i dokładne pola współrzędnych, wzorzec dopiero po sprawdzeniu, niezależne testy równań. Nie nalicza mastery.

@@ -1,0 +1,18 @@
+/* Pure coordinate-drawing exercises. Coordinates always ordered (horizontal, vertical). */
+(function(root){
+const kinds={demand:"Krzywa popytu",supply:"Krzywa podaży",budget:"Linia budżetowa",equilibrium:"Równowaga rynkowa",ppf:"GMP",shift:"Przesunięcie popytu"};
+const p=(label,instruction,x,y)=>({label,instruction,x,y});
+function make(kind,seed){const k=1+Math.abs(seed%5);let base={kind,title:kinds[kind],xlabel:"Q (szt.)",ylabel:"P (zł)",points:[],lines:[]};
+ const line=(name,indices,color="#17634b")=>({name,indices,color});
+ switch(kind){
+ case "demand":{let a=40+20*k;return {...base,prompt:"Qd="+a+"−2P. Wyznacz i nanieś przecięcia krzywej z obiema osiami. P≥0, Q≥0.",xmax:a+20,ymax:a/2+10,points:[p("A","Przecięcie osi ceny (Q=0)",0,a/2),p("B","Przecięcie osi ilości (P=0)",a,0)],lines:[line("D",[0,1])],explain:"Przy Q=0: P="+a+"/2="+a/2+". Przy P=0: Q="+a+"."}}
+ case "supply":{let c=20+10*k,p0=c/2;return {...base,prompt:"Qs=max(0,2P−"+c+"). Nanieś początek rosnącego odcinka podaży (przy Q=0) oraz punkt przy P="+(p0+20)+" zł.",xmax:60,ymax:p0+30,points:[p("A","Próg dodatniej podaży (Q=0)",0,p0),p("B","Punkt przy P="+(p0+20),40,p0+20)],lines:[line("S",[0,1],"#9a531c")],explain:"2P−"+c+"=0, więc P="+p0+". Przy P="+(p0+20)+" mamy Q=40."}}
+ case "budget":{let I=12*(k+1);return {...base,prompt:"Dochód I="+I+" zł, Px=2 zł, Py=3 zł. Dobra podzielne. Nanieś przecięcia linii budżetu z osiami.",xlabel:"X (szt.)",ylabel:"Y (szt.)",xmax:I/2+6,ymax:I/3+4,points:[p("A","Maksymalna ilość X (Y=0)",I/2,0),p("B","Maksymalna ilość Y (X=0)",0,I/3)],lines:[line("Budżet",[0,1])],explain:"Xmax=I/2="+I/2+"; Ymax=I/3="+I/3+"."}}
+ case "equilibrium":{let pe=15*(1+k%3),q=2*pe,a=4*pe,c=pe;return {...base,prompt:"Qd="+a+"−2P, Qs=max(0,3P−"+c+"). Nanieś przecięcia D, dwa punkty rosnącego odcinka S i równowagę E.",xmax:a+20,ymax:2*pe+10,points:[p("A","D: przecięcie osi P",0,a/2),p("B","D: przecięcie osi Q",a,0),p("C","S: próg dodatniej podaży",0,c/3),p("D","S: przy P="+(pe+5)+" zł",q+15,pe+5),p("E","Równowaga",q,pe)],lines:[line("Popyt",[0,1]),line("Podaż",[2,3],"#9a531c")],explain:"Zrównaj "+a+"−2P=3P−"+c+", stąd P*="+pe+", Q*="+q+". Każdy punkt S spełnia 3P−"+c+"=Q."}}
+ case "ppf":{let f=1+k%3,pts=[[0,50],[5,45],[10,35],[15,20],[20,0]].map(r=>r.map(x=>x*f));return {...base,prompt:"Nanieś pięć kombinacji GMP (X;Y), w tysiącach sztuk: "+pts.map(r=>"("+r.join(";")+")").join(", ")+". Połącz je w kolejności A→E.",xlabel:"X (tys. szt.)",ylabel:"Y (tys. szt.)",xmax:25*f,ymax:60*f,points:pts.map(([x,y],i)=>p("ABCDE"[i],"Kombinacja "+(i+1),x,y)),lines:[line("GMP",[0,1,2,3,4])],explain:"Punkty są osiągalnymi efektywnymi kombinacjami w modelu odcinkowym; przesuwanie się w prawo wiąże się z utratą Y."}}
+ case "shift":{let a=40+20*k,b=a+20;return {...base,prompt:"Popyt przed: Qd="+a+"−2P. Po wzroście popytu Qd'="+b+"−2P. Nanieś przecięcia obu krzywych z osiami.",xmax:b+20,ymax:b/2+10,points:[p("A","D₀: przecięcie osi P",0,a/2),p("B","D₀: przecięcie osi Q",a,0),p("C","D₁: przecięcie osi P",0,b/2),p("D","D₁: przecięcie osi Q",b,0)],lines:[line("D₀",[0,1],"#9a531c"),line("D₁",[2,3])],explain:"Przy P=0 ilość rośnie o 20; cena graniczna rośnie o 10 zł. Krzywa przesuwa się w prawo przy niezmienionym nachyleniu."}}
+ default:throw Error("Nieznany typ wykresu");
+ }}
+function grade(task,points){const rows=task.points.map((p,i)=>{let r=points[i];return !!r&&Math.abs(r[0]-p.x)<1e-8&&Math.abs(r[1]-p.y)<1e-8});return {rows,score:rows.filter(Boolean).length,count:rows.length}}
+const api={kinds,make,grade};if(typeof module!=="undefined")module.exports=api;else root.ECON_DRAW=api;
+})(typeof globalThis!=="undefined"?globalThis:this);
