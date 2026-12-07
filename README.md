@@ -4,7 +4,7 @@ Interaktywny kurs po polsku, inspirowany Focus Studio, Math Tutor i Matematyka o
 
 ## Uruchomienie
 
-Pobierz repozytorium (w szczególności `index.html`, `course-content.js` i `extra-practice.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
+Pobierz repozytorium (w szczególności `index.html`, `course-content.js`, `extra-practice.js`, `management-content.js` i `management.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
 ```sh
 python -m http.server 8000
 ```
@@ -12,7 +12,7 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 ## Nauka
 
-- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia aktywna, Makroekonomia oznaczona jako przyszły kurs.
+- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
 - Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: popyt, równowaga, GMP, budżet.
 - 15 laboratoriów (w tym 7 nowych modeli): GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa, podatek, maksymalizacja utargu, dobrobyt, produkcja, koszty, monopol, preferencje i GMP z technologią.
 - Karta B i generowane testy 5 zadań / 10 pkt; klucz po zakończeniu.
@@ -50,3 +50,7 @@ Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów l
 - 110 kart definicyjnych i powtórka nieznanych w sesji; 60 scenariuszy, 12 pytań wyboru metody i 15 pytań rozdziałów rozszerzających (87 łącznie).
 - Adaptacja sesji do trzech ustawień trudności na podstawie historii. Wciąż nie każdy generator ma trzy jakościowo odmienne metody.
 - Raport: [ECO-AUDIT-001](docs/ECO-AUDIT-001.md). Niezależny audyt pełnej zawartości i skrajnych parametrów wszystkich wykresów pozostaje otwarty. Bez zmiany schematu danych postępu ani hostingu.
+
+## Zarządzanie — kurs 1.0
+
+31 lekcji w siedmiu modułach wykładowych, 62 autorskie pytania ABCD z wyjaśnieniami, fiszki, wyszukiwarka, powtórki ostatnich błędów, test do 20 pytań z kluczem po zakończeniu, 7 pytań otwartych i 3 uproszczone laboratoria (wąskie gardło, rozpiętość/zasięg, kontrola wadliwości i kosztów). Osobny klucz localStorage `economics-management-v1` nie modyfikuje zapisów mikroekonomii. Pytania są stałe, kolejność i odpowiedzi losowane; powtórki nie mają jeszcze harmonogramu SRS ani eksportu/importu. Źródła: wykłady 1–7, sylabus, teoria ćwiczeń 1–6, wybrane treści rozdziałów 3–4 książki o kulturze. Nie publikujemy plików źródłowych, nazw uczelni ani danych prowadzącego. Symulacje są autorskie, nie są wiernymi kopiami gier zajęciowych. Kurs wymaga dalszej recenzji dydaktycznej.
