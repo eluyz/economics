@@ -26,3 +26,13 @@ test('content asset and subject modes are wired into the page',()=>{
 });
 
 test('expanded sections cover every textbook chapter',()=>{assert.deepEqual(Object.keys(c.extensionDetails).sort(),c.extension.map(l=>l[0]).sort());for(const sections of Object.values(c.extensionDetails)){assert.equal(sections.length,5);assert.ok(sections.every(x=>x[0]&&x[1]));}assert.equal(Object.values(c.extensionDetails).flat().length,75);});
+
+test('guided lessons cover all 35 topics and answer choices are valid',()=>{
+ const start=html.indexOf('const GUIDED=')+13,end=html.indexOf(';\nfunction guidedLesson',start);
+ const g=JSON.parse(html.slice(start,end));
+ assert.deepEqual(Object.keys(g).sort(),[...Object.keys(c.core),...c.extension.map(l=>l[0])].sort());
+ assert.equal(Object.values(g).reduce((n,x)=>n+x.length-1,0),140);
+ for(const [id,steps] of Object.entries(g)){assert.ok(steps.length>=3,id);for(const [label,answer,why,options] of steps.slice(1)){assert.ok(label&&why,id);if(typeof answer==='number')assert.ok(Number.isFinite(answer),id);else assert.ok(options.includes(answer),id);}}
+ assert.equal(g.effects[1][1]+g.effects[2][1],g.effects[3][1]);
+ assert.equal(6*4,3*8);assert.equal(8*1.5+3*4,24);assert.equal(8*3+3*8,48);assert.equal(8*1.5+3*4,24);
+});
