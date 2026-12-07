@@ -1,4 +1,4 @@
-/* Autorskie opracowanie do nauki; nie zawiera kopii slajdów ani danych prowadzącego. */
+/* Autorskie opracowanie wiedzy. */
 const MANAGEMENT_TOPICS = [
   {
     "id": "org",
@@ -141,6 +141,316 @@ const MANAGEMENT_TOPICS = [
           "Informacyjny"
         ],
         "explanation": "Styl rzeczywisty zależy od aktualnych celów i warunków."
+      }
+    ]
+  },
+  {
+    "id": "system",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Organizacja jako system otwarty",
+    "body": "Organizację tworzą współzależne cele, ludzie, struktura, zasoby i technologia. Wyodrębnienie organizacyjne dotyczy zasad współdziałania, ekonomiczne — dysponowania zasobami, prawne — statusu i uprawnień. Zasoby i informacje wchodzą do systemu, procesy przekształcają je w produkty i usługi, a sprzężenie zwrotne umożliwia korektę. Sprawność jednego działu nie gwarantuje sprawności całości. Klienci, dostawcy i konkurenci należą do otoczenia bliższego, a warunki gospodarcze, technologiczne, prawne i społeczne do dalszego.",
+    "sections": [
+      [
+        "Elementy i granice",
+        "Organizację tworzą współzależne cele, ludzie, struktura, zasoby i technologia. Wyodrębnienie organizacyjne dotyczy zasad współdziałania, ekonomiczne — dysponowania zasobami, prawne — statusu i uprawnień."
+      ],
+      [
+        "Wejście, transformacja, wyjście",
+        "Zasoby i informacje wchodzą do systemu, procesy przekształcają je w produkty i usługi, a sprzężenie zwrotne umożliwia korektę. Sprawność jednego działu nie gwarantuje sprawności całości."
+      ],
+      [
+        "Otoczenie",
+        "Klienci, dostawcy i konkurenci należą do otoczenia bliższego, a warunki gospodarcze, technologiczne, prawne i społeczne do dalszego."
+      ]
+    ],
+    "example": "Dane i czas analityka to wejście, obliczenia to transformacja, raport to wyjście, opinia odbiorcy to sprzężenie zwrotne.",
+    "trap": "Nie utożsamiaj systemu z samym schematem stanowisk.",
+    "source": "Rozwinięcie modułu W1",
+    "flashcards": [
+      {
+        "id": "system-f1",
+        "prompt": "Sprzężenie zwrotne",
+        "answer": "Informacja służąca korekcie działania.",
+        "explanation": ""
+      },
+      {
+        "id": "system-f2",
+        "prompt": "Otoczenie bliższe",
+        "answer": "Klienci, dostawcy, konkurenci.",
+        "explanation": ""
+      },
+      {
+        "id": "system-f3",
+        "prompt": "Transformacja",
+        "answer": "Przekształcanie wejść w rezultaty.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów model systemu otwartego.",
+      "Wejścia, transformacja, wyjścia, sprzężenie zwrotne, granice i otoczenie; podaj przykład."
+    ],
+    "questions": [
+      {
+        "id": "system-1",
+        "prompt": "Który element służy korekcie na podstawie wyniku?",
+        "answer": "Sprzężenie zwrotne",
+        "options": [
+          "Sprzężenie zwrotne",
+          "Wyłącznie wejście rzeczowe",
+          "Granica prawna",
+          "Hierarchia"
+        ],
+        "explanation": "Informacja o wyniku pozwala skorygować proces."
+      }
+    ]
+  },
+  {
+    "id": "drucker",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Drucker: rezultaty, cele i odpowiedzialność",
+    "body": "Zarządzanie biznesem, menedżerami oraz pracownikami i pracą. Pierwszy dotyczy celów i wartości dla klienta, drugi współdziałania kierowników, trzeci organizacji zadań i odpowiedzialności. Cele nadają sens pracy. Liczba wykonanych czynności nie jest automatycznie miarą sukcesu, jeśli nie prowadzą do zamierzonego rezultatu. Cele organizacji przekłada się na cele jednostek i ludzi. Uzgodnienie celu, zasoby, samokontrola i regularna ocena pozwalają uniknąć mechanicznego narzucania wskaźników.",
+    "sections": [
+      [
+        "Trzy obszary",
+        "Zarządzanie biznesem, menedżerami oraz pracownikami i pracą. Pierwszy dotyczy celów i wartości dla klienta, drugi współdziałania kierowników, trzeci organizacji zadań i odpowiedzialności."
+      ],
+      [
+        "Wyniki zamiast aktywności",
+        "Cele nadają sens pracy. Liczba wykonanych czynności nie jest automatycznie miarą sukcesu, jeśli nie prowadzą do zamierzonego rezultatu."
+      ],
+      [
+        "Zarządzanie przez cele",
+        "Cele organizacji przekłada się na cele jednostek i ludzi. Uzgodnienie celu, zasoby, samokontrola i regularna ocena pozwalają uniknąć mechanicznego narzucania wskaźników."
+      ]
+    ],
+    "example": "Dziesięć nieprzydatnych raportów może dać mniej wartości niż jeden odpowiadający potrzebom klienta.",
+    "trap": "Trzech obszarów nie myl z czterema współczesnymi funkcjami zarządzania.",
+    "source": "Rozwinięcie modułu W1",
+    "flashcards": [
+      {
+        "id": "drucker-f1",
+        "prompt": "Trzy obszary Druckera",
+        "answer": "Biznes, menedżerowie, pracownicy i praca.",
+        "explanation": ""
+      },
+      {
+        "id": "drucker-f2",
+        "prompt": "ZPC",
+        "answer": "Powiązanie celów organizacji z celami jej jednostek i członków.",
+        "explanation": ""
+      },
+      {
+        "id": "drucker-f3",
+        "prompt": "Rezultat",
+        "answer": "Efekt względem celu, a nie liczba czynności.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij trzy obszary Druckera.",
+      "Biznes i klient, współdziałanie menedżerów, organizacja pracy i odpowiedzialność pracowników."
+    ],
+    "questions": [
+      {
+        "id": "drucker-1",
+        "prompt": "Który zestaw odpowiada trzem obszarom Druckera?",
+        "answer": "Biznes, menedżerowie, pracownicy i praca",
+        "options": [
+          "Biznes, menedżerowie, pracownicy i praca",
+          "Planowanie, organizowanie, kontrolowanie",
+          "Płaca, potrzeby, hierarchia",
+          "Produkcja, marketing, księgowość"
+        ],
+        "explanation": "To obszary odpowiedzialności, nie lista funkcji."
+      }
+    ]
+  },
+  {
+    "id": "authority",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Źródła władzy i autorytet",
+    "body": "Władza to możliwość wpływania na zachowanie innych. Formalne stanowisko daje uprawnienia, ale autorytet może wynikać z wiedzy i zaufania. Władza prawomocna wynika z roli, nagradzania z możliwości przyznawania korzyści, przymusu z sankcji, ekspercka z wiedzy, odniesienia z identyfikacji i szacunku. Autokratyczny styl przyspiesza decyzje, ale ogranicza uczestnictwo. Demokratyczny angażuje ludzi, lecz wymaga czasu. Leseferystyczny daje dużą swobodę; brak koordynacji stanowi ryzyko.",
+    "sections": [
+      [
+        "Władza i kierowanie",
+        "Władza to możliwość wpływania na zachowanie innych. Formalne stanowisko daje uprawnienia, ale autorytet może wynikać z wiedzy i zaufania."
+      ],
+      [
+        "French i Raven — uzupełnienie",
+        "Władza prawomocna wynika z roli, nagradzania z możliwości przyznawania korzyści, przymusu z sankcji, ekspercka z wiedzy, odniesienia z identyfikacji i szacunku."
+      ],
+      [
+        "Dobór stylu",
+        "Autokratyczny styl przyspiesza decyzje, ale ogranicza uczestnictwo. Demokratyczny angażuje ludzi, lecz wymaga czasu. Leseferystyczny daje dużą swobodę; brak koordynacji stanowi ryzyko."
+      ]
+    ],
+    "example": "Pracownicy zwracają się do eksperta, choć nie ma stanowiska kierowniczego.",
+    "trap": "Formalne uprawnienia nie gwarantują autorytetu osobistego.",
+    "source": "Uzupełnienie podręcznikowe",
+    "flashcards": [
+      {
+        "id": "authority-f1",
+        "prompt": "Władza ekspercka",
+        "answer": "Wynika z kompetencji.",
+        "explanation": ""
+      },
+      {
+        "id": "authority-f2",
+        "prompt": "Władza prawomocna",
+        "answer": "Wynika z formalnie uznanej roli.",
+        "explanation": ""
+      },
+      {
+        "id": "authority-f3",
+        "prompt": "Władza odniesienia",
+        "answer": "Wynika z identyfikacji i szacunku.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów źródła władzy.",
+      "Prawomocna, nagradzania, przymusu, ekspercka, odniesienia; stanowisko nie gwarantuje szacunku."
+    ],
+    "questions": [
+      {
+        "id": "authority-1",
+        "prompt": "Specjalista bez stanowiska kierowniczego wpływa na decyzję dzięki wiedzy. To władza:",
+        "answer": "Ekspercka",
+        "options": [
+          "Ekspercka",
+          "Prawomocna",
+          "Przymusu",
+          "Nagradzania"
+        ],
+        "explanation": "Źródłem wpływu są kompetencje."
+      }
+    ]
+  },
+  {
+    "id": "grid",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Siatka kierownicza i umiejętności",
+    "body": "Techniczne dotyczą metod i narzędzi, społeczne współpracy i komunikacji, koncepcyjne ujmowania organizacji jako całości. Koncepcyjne zwykle zyskują znaczenie na wyższych szczeblach. Dwie niezależne osie mają skalę 1–9. Pierwsza współrzędna to zadania, druga ludzie. (1,1) oznacza niską orientację na oba, (9,1) zadania, (1,9) ludzi, (5,5) kompromis, (9,9) wysoką orientację na oba. Siatka pomaga rozmawiać o stylu kierowania, lecz nie gwarantuje wyniku ani nie rozstrzyga, jaki styl będzie właściwy w każdych warunkach.",
+    "sections": [
+      [
+        "Umiejętności",
+        "Techniczne dotyczą metod i narzędzi, społeczne współpracy i komunikacji, koncepcyjne ujmowania organizacji jako całości. Koncepcyjne zwykle zyskują znaczenie na wyższych szczeblach."
+      ],
+      [
+        "Blake i Mouton",
+        "Dwie niezależne osie mają skalę 1–9. Pierwsza współrzędna to zadania, druga ludzie. (1,1) oznacza niską orientację na oba, (9,1) zadania, (1,9) ludzi, (5,5) kompromis, (9,9) wysoką orientację na oba."
+      ],
+      [
+        "Interpretacja",
+        "Siatka pomaga rozmawiać o stylu kierowania, lecz nie gwarantuje wyniku ani nie rozstrzyga, jaki styl będzie właściwy w każdych warunkach."
+      ]
+    ],
+    "example": "Kierownik wymaga jakości i jednocześnie zapewnia wsparcie zespołu — orientacja na oba wymiary.",
+    "trap": "Wysoka troska o ludzi nie wyklucza wysokiej troski o wyniki.",
+    "source": "Rozwinięcie modułu W1",
+    "flashcards": [
+      {
+        "id": "grid-f1",
+        "prompt": "Osie siatki",
+        "answer": "Zadania i ludzie.",
+        "explanation": ""
+      },
+      {
+        "id": "grid-f2",
+        "prompt": "Pole (9,9)",
+        "answer": "Wysoka orientacja na oba wymiary.",
+        "explanation": ""
+      },
+      {
+        "id": "grid-f3",
+        "prompt": "Umiejętności koncepcyjne",
+        "answer": "Rozumienie organizacji jako całości.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij pięć charakterystycznych pól siatki.",
+      "(1,1), (9,1), (1,9), (5,5), (9,9) oraz ich interpretacja na obu osiach."
+    ],
+    "questions": [
+      {
+        "id": "grid-1",
+        "prompt": "Wysoka orientacja na oba wymiary to:",
+        "answer": "(9,9)",
+        "options": [
+          "(9,9)",
+          "(1,1)",
+          "(9,1)",
+          "(1,9)"
+        ],
+        "explanation": "Obie osie osiągają wysoką wartość."
+      }
+    ]
+  },
+  {
+    "id": "modern",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Organizacja współczesna i AI",
+    "body": "Model współczesnej organizacji akcentuje elastyczność, przepływ informacji, procesy, współpracę i orientację na klienta. To tendencja, nie opis każdej firmy. Wiedza, dane i metody pozwalają analizować problemy. Praktyczne kierowanie wymaga również osądu, komunikacji i dostosowania do warunków. AI wspiera prognozy, raportowanie, dokumentację i wykrywanie odchyleń. Jakość danych, ryzyko błędów, prywatność i nadzór człowieka pozostają istotne.",
+    "sections": [
+      [
+        "Od piramidy do sieci",
+        "Model współczesnej organizacji akcentuje elastyczność, przepływ informacji, procesy, współpracę i orientację na klienta. To tendencja, nie opis każdej firmy."
+      ],
+      [
+        "Nauka i sztuka",
+        "Wiedza, dane i metody pozwalają analizować problemy. Praktyczne kierowanie wymaga również osądu, komunikacji i dostosowania do warunków."
+      ],
+      [
+        "AI w zarządzaniu",
+        "AI wspiera prognozy, raportowanie, dokumentację i wykrywanie odchyleń. Jakość danych, ryzyko błędów, prywatność i nadzór człowieka pozostają istotne."
+      ]
+    ],
+    "example": "Model wykrywa opóźnienie zamówień. Menedżer sprawdza dane i przyczynę, zanim zmieni proces.",
+    "trap": "Prognoza nie jest pewnością, a automatyzacja nie przenosi odpowiedzialności na narzędzie.",
+    "source": "Rozwinięcie modułu W1",
+    "flashcards": [
+      {
+        "id": "modern-f1",
+        "prompt": "Organizacja procesowa",
+        "answer": "Koordynuje cały przebieg pracy.",
+        "explanation": ""
+      },
+      {
+        "id": "modern-f2",
+        "prompt": "Nadzór człowieka",
+        "answer": "Weryfikacja wyników i odpowiedzialność za decyzje.",
+        "explanation": ""
+      },
+      {
+        "id": "modern-f3",
+        "prompt": "Zarządzanie jako sztuka",
+        "answer": "Praktyczny osąd i dostosowanie metod do sytuacji.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów zarządzanie jako naukę i sztukę oraz rolę AI.",
+      "Metody, dane, praktyczny osąd, komunikacja, nadzór i weryfikacja."
+    ],
+    "questions": [
+      {
+        "id": "modern-1",
+        "prompt": "Co należy zrobić przed wykorzystaniem wyniku AI w ważnej decyzji?",
+        "answer": "Sprawdzić dane i wynik",
+        "options": [
+          "Sprawdzić dane i wynik",
+          "Uznać prognozę za gwarancję",
+          "Zrezygnować z kontroli",
+          "Oceniać tylko szybkość działania"
+        ],
+        "explanation": "Nadzór pozwala wykryć błędy i ograniczyć ryzyko."
       }
     ]
   },
@@ -325,6 +635,254 @@ const MANAGEMENT_TOPICS = [
     ]
   },
   {
+    "id": "scale",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Specjalizacja, koncentracja i koszt skali",
+    "body": "Rozbijanie zadań pozwala rozwijać wprawę i ograniczać czas zmiany czynności. Nadmierna specjalizacja może powodować monotonię i problemy koordynacyjne. Skupienie podobnych czynności i zasobów ułatwia wykorzystanie wyposażenia. Harmonizacja uwzględnia zdolności stanowisk i czas ich współpracy. Koszty stałe rozkładają się na więcej jednostek, ale przeciążenia mogą zwiększać koszt. Przy stałych parametrach KJ = KS/Q + KZ jednostkowy.",
+    "sections": [
+      [
+        "Podział pracy",
+        "Rozbijanie zadań pozwala rozwijać wprawę i ograniczać czas zmiany czynności. Nadmierna specjalizacja może powodować monotonię i problemy koordynacyjne."
+      ],
+      [
+        "Koncentracja",
+        "Skupienie podobnych czynności i zasobów ułatwia wykorzystanie wyposażenia. Harmonizacja uwzględnia zdolności stanowisk i czas ich współpracy."
+      ],
+      [
+        "Koszt jednostkowy",
+        "Koszty stałe rozkładają się na więcej jednostek, ale przeciążenia mogą zwiększać koszt. Przy stałych parametrach KJ = KS/Q + KZ jednostkowy."
+      ]
+    ],
+    "example": "KS = 1000 zł, KZ = 5 zł/szt. Dla 100 sztuk KJ = 15 zł, dla 200 sztuk = 10 zł.",
+    "trap": "Koncentracja czynności i centralizacja decyzji to różne pojęcia.",
+    "source": "Rozwinięcie modułu W2",
+    "flashcards": [
+      {
+        "id": "scale-f1",
+        "prompt": "Specjalizacja",
+        "answer": "Podział pracy na wyspecjalizowane zadania.",
+        "explanation": ""
+      },
+      {
+        "id": "scale-f2",
+        "prompt": "Koncentracja",
+        "answer": "Skupienie podobnych działań lub zasobów.",
+        "explanation": ""
+      },
+      {
+        "id": "scale-f3",
+        "prompt": "Koszt jednostkowy",
+        "answer": "Koszt całkowity podzielony przez ilość.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów korzyści i ograniczenia specjalizacji oraz koncentracji.",
+      "Wprawa, wykorzystanie zasobów, monotonia, koordynacja, skala i wąskie gardło."
+    ],
+    "questions": [
+      {
+        "id": "scale-1",
+        "prompt": "KS 1000 zł, KZ 5 zł/szt., Q 200 szt. Koszt jednostkowy?",
+        "answer": "10 zł",
+        "options": [
+          "10 zł",
+          "5 zł",
+          "15 zł",
+          "20 zł"
+        ],
+        "explanation": "(1000 + 5 × 200) / 200 = 10."
+      }
+    ]
+  },
+  {
+    "id": "tps",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Toyota Production System i Lean Management",
+    "body": "Just-in-Time: potrzebny element, potrzebna ilość i czas. Jidoka: ujawnienie nieprawidłowości i zatrzymanie procesu, aby nie przekazywać wad dalej. Standaryzacja i stabilność wspierają doskonalenie. Wartość dla klienta, strumień wartości, przepływ, system ssący i doskonalenie. Siedem klasycznych strat: nadprodukcja, oczekiwanie, transport, nadmierne przetwarzanie, zapasy, zbędny ruch, wady. Często dodaje się niewykorzystanie potencjału ludzi. Kaizen to ciągłe usprawnianie. Kanban sygnalizuje potrzebę uzupełnienia zapasu lub pracy. 5S porządkuje stanowisko. Zmniejszanie zapasów bez stabilnych dostaw może zwiększyć ryzyko przestojów.",
+    "sections": [
+      [
+        "Filary TPS",
+        "Just-in-Time: potrzebny element, potrzebna ilość i czas. Jidoka: ujawnienie nieprawidłowości i zatrzymanie procesu, aby nie przekazywać wad dalej. Standaryzacja i stabilność wspierają doskonalenie."
+      ],
+      [
+        "Lean",
+        "Wartość dla klienta, strumień wartości, przepływ, system ssący i doskonalenie. Siedem klasycznych strat: nadprodukcja, oczekiwanie, transport, nadmierne przetwarzanie, zapasy, zbędny ruch, wady. Często dodaje się niewykorzystanie potencjału ludzi."
+      ],
+      [
+        "Narzędzia",
+        "Kaizen to ciągłe usprawnianie. Kanban sygnalizuje potrzebę uzupełnienia zapasu lub pracy. 5S porządkuje stanowisko. Zmniejszanie zapasów bez stabilnych dostaw może zwiększyć ryzyko przestojów."
+      ]
+    ],
+    "example": "Zamiast produkować bez zamówienia, zespół uzupełnia małe partie po sygnale popytu i zatrzymuje proces przy wadzie.",
+    "trap": "Lean nie oznacza po prostu redukcji etatów ani maksymalnego wykorzystania każdego stanowiska.",
+    "source": "Uzupełnienie podręcznikowe",
+    "flashcards": [
+      {
+        "id": "tps-f1",
+        "prompt": "Dwa filary TPS",
+        "answer": "Just-in-Time i jidoka.",
+        "explanation": ""
+      },
+      {
+        "id": "tps-f2",
+        "prompt": "Kaizen",
+        "answer": "Ciągłe doskonalenie.",
+        "explanation": ""
+      },
+      {
+        "id": "tps-f3",
+        "prompt": "Kanban",
+        "answer": "Sygnał zapotrzebowania na uzupełnienie lub pracę.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów TPS, jego filary i relację do Lean.",
+      "JIT, jidoka, stabilność, wartość dla klienta, przepływ, eliminacja strat, kaizen."
+    ],
+    "questions": [
+      {
+        "id": "tps-1",
+        "prompt": "Zatrzymanie procesu przy wadzie ilustruje:",
+        "answer": "Jidoka",
+        "options": [
+          "Jidoka",
+          "Nadprodukcję",
+          "Centralizację",
+          "Partiowanie"
+        ],
+        "explanation": "Jidoka pozwala reagować na nieprawidłowość u źródła."
+      }
+    ]
+  },
+  {
+    "id": "teal",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Holakracja, Zappos i zarządzanie turkusowe",
+    "body": "Formalny system rozdzielenia odpowiedzialności na role i kręgi. Role mają zakres odpowiedzialności, a reguły określają proces zmiany ról i decyzji. Zappos to historyczny przykład wdrażania holakracji. Samozarządzanie, pełnia (możliwość bycia sobą w pracy) oraz ewolucyjny cel. Autonomia wymaga koordynacji i odpowiedzialności. To koncepcja zarządcza, a nie uniwersalnie potwierdzone prawo rozwoju organizacji. Holakracja jest konkretnym systemem reguł zarządzania rolami. Turkus jest szerszą filozofią. Można decentralizować decyzje bez przyjęcia holakracji i bez określania się jako organizacja turkusowa.",
+    "sections": [
+      [
+        "Holakracja",
+        "Formalny system rozdzielenia odpowiedzialności na role i kręgi. Role mają zakres odpowiedzialności, a reguły określają proces zmiany ról i decyzji. Zappos to historyczny przykład wdrażania holakracji."
+      ],
+      [
+        "Turkus według Laloux",
+        "Samozarządzanie, pełnia (możliwość bycia sobą w pracy) oraz ewolucyjny cel. Autonomia wymaga koordynacji i odpowiedzialności. To koncepcja zarządcza, a nie uniwersalnie potwierdzone prawo rozwoju organizacji."
+      ],
+      [
+        "Porównanie",
+        "Holakracja jest konkretnym systemem reguł zarządzania rolami. Turkus jest szerszą filozofią. Można decentralizować decyzje bez przyjęcia holakracji i bez określania się jako organizacja turkusowa."
+      ]
+    ],
+    "example": "Zespół przydziela odpowiedzialność za dane, jakość i obsługę do ról, a zmiany ról ustala w określonym procesie.",
+    "trap": "Samozarządzanie nie oznacza braku zasad, koordynacji ani odpowiedzialności.",
+    "source": "Uzupełnienie podręcznikowe",
+    "flashcards": [
+      {
+        "id": "teal-f1",
+        "prompt": "Holakracja",
+        "answer": "System ról, kręgów i rozproszonej władzy.",
+        "explanation": ""
+      },
+      {
+        "id": "teal-f2",
+        "prompt": "Turkus — trzy wyróżniki",
+        "answer": "Samozarządzanie, pełnia, ewolucyjny cel.",
+        "explanation": ""
+      },
+      {
+        "id": "teal-f3",
+        "prompt": "Zappos",
+        "answer": "Historyczny przykład wdrożenia holakracji.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj holakrację i turkus, uwzględnij Zappos.",
+      "Role, kręgi, reguły; samozarządzanie, pełnia, cel; Zappos jako przykład historyczny."
+    ],
+    "questions": [
+      {
+        "id": "teal-1",
+        "prompt": "Które zdanie odróżnia holakrację od turkusu?",
+        "answer": "Holakracja to system reguł, turkus szersza filozofia",
+        "options": [
+          "Holakracja to system reguł, turkus szersza filozofia",
+          "Turkus zawsze wymaga holakracji",
+          "Holakracja nie ma procedur",
+          "Pojęcia są synonimami"
+        ],
+        "explanation": "Samozarządzanie może istnieć w różnych formach."
+      }
+    ]
+  },
+  {
+    "id": "history",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Nauka zarządzania: szkoły, historia i zastosowanie",
+    "body": "Rozwój myśli kształtują warunki społeczne, polityczne i ekonomiczne. Metody powstałe w fabryce masowej nie zawsze są odpowiednie dla zespołu twórczego. Klasyczny bada efektywność pracy i administrację, behawioralny zachowania i grupy, ilościowy stosuje modele matematyczne, integrujący łączy perspektywę systemową i sytuacyjną. Nie ma jednej struktury odpowiedniej dla każdego biznesu ani jednej najlepszej metody zarządzania ludźmi. Technologie i rynki się przenikają, a organizacja musi obserwować otoczenie.",
+    "sections": [
+      [
+        "Dlaczego historia",
+        "Rozwój myśli kształtują warunki społeczne, polityczne i ekonomiczne. Metody powstałe w fabryce masowej nie zawsze są odpowiednie dla zespołu twórczego."
+      ],
+      [
+        "Cztery nurty",
+        "Klasyczny bada efektywność pracy i administrację, behawioralny zachowania i grupy, ilościowy stosuje modele matematyczne, integrujący łączy perspektywę systemową i sytuacyjną."
+      ],
+      [
+        "Paradygmaty Druckera",
+        "Nie ma jednej struktury odpowiedniej dla każdego biznesu ani jednej najlepszej metody zarządzania ludźmi. Technologie i rynki się przenikają, a organizacja musi obserwować otoczenie."
+      ]
+    ],
+    "example": "Fabryka poprawia normy pracy, analizuje absencję, optymalizuje zmiany i dopasowuje całość do sytuacji.",
+    "trap": "Podejścia nie wykluczają się i nie tworzą prostej hierarchii jakości.",
+    "source": "Rozwinięcie modułu W2",
+    "flashcards": [
+      {
+        "id": "history-f1",
+        "prompt": "Nurt ilościowy",
+        "answer": "Modele matematyczne wspierające decyzje.",
+        "explanation": ""
+      },
+      {
+        "id": "history-f2",
+        "prompt": "Nurt behawioralny",
+        "answer": "Zachowania, motywacja i grupy.",
+        "explanation": ""
+      },
+      {
+        "id": "history-f3",
+        "prompt": "Podejście sytuacyjne",
+        "answer": "Dobór rozwiązania do warunków.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj cztery nurty myśli o zarządzaniu.",
+      "Klasyczny, behawioralny, ilościowy i integrujący; przykłady zastosowania."
+    ],
+    "questions": [
+      {
+        "id": "history-1",
+        "prompt": "Który nurt wykorzystuje modele optymalizacji?",
+        "answer": "Ilościowy",
+        "options": [
+          "Ilościowy",
+          "Behawioralny",
+          "Wyłącznie biurokratyczny",
+          "Wyłącznie kulturowy"
+        ],
+        "explanation": "Modele ilościowe pozwalają porównywać warianty."
+      }
+    ]
+  },
+  {
     "id": "plans",
     "group": "W3",
     "groupTitle": "Planowanie i decyzje",
@@ -465,6 +1023,192 @@ const MANAGEMENT_TOPICS = [
           "Teorii ERG"
         ],
         "explanation": "Ograniczenia informacji i czasu uzasadniają wybór wystarczająco dobry."
+      }
+    ]
+  },
+  {
+    "id": "rationality",
+    "group": "W3",
+    "groupTitle": "Planowanie i decyzje",
+    "title": "Racjonalność metodologiczna i rzeczowa",
+    "body": "Oceniamy sposób podjęcia decyzji: wykorzystanie dostępnych informacji, zdefiniowanie problemu i porównanie alternatyw zgodnie z regułami decyzyjnymi. Oceniamy, czy realizacja wybranego wariantu prowadzi do celu. Dobrze przygotowana decyzja może nie osiągnąć celu wskutek nieprzewidzianych zdarzeń. Rozpoznanie sytuacji, identyfikacja możliwości, ocena wykonalności i konsekwencji, wybór i wdrożenie, obserwacja rezultatów. Ograniczenia informacji i czasu mogą uniemożliwić pełną optymalizację.",
+    "sections": [
+      [
+        "Metodologiczna",
+        "Oceniamy sposób podjęcia decyzji: wykorzystanie dostępnych informacji, zdefiniowanie problemu i porównanie alternatyw zgodnie z regułami decyzyjnymi."
+      ],
+      [
+        "Rzeczowa",
+        "Oceniamy, czy realizacja wybranego wariantu prowadzi do celu. Dobrze przygotowana decyzja może nie osiągnąć celu wskutek nieprzewidzianych zdarzeń."
+      ],
+      [
+        "Proces",
+        "Rozpoznanie sytuacji, identyfikacja możliwości, ocena wykonalności i konsekwencji, wybór i wdrożenie, obserwacja rezultatów. Ograniczenia informacji i czasu mogą uniemożliwić pełną optymalizację."
+      ]
+    ],
+    "example": "Firma rzetelnie oceniła dostawców, lecz wybrany dostawca doznał nieprzewidzianej awarii. Metoda mogła być racjonalna mimo nieosiągnięcia celu.",
+    "trap": "Wynik decyzji i jakość procesu trzeba oceniać oddzielnie.",
+    "source": "Rozwinięcie modułu W3",
+    "flashcards": [
+      {
+        "id": "rationality-f1",
+        "prompt": "Racjonalność metodologiczna",
+        "answer": "Jakość metody i wykorzystania informacji.",
+        "explanation": ""
+      },
+      {
+        "id": "rationality-f2",
+        "prompt": "Racjonalność rzeczowa",
+        "answer": "Czy realizacja wariantu prowadzi do celu.",
+        "explanation": ""
+      },
+      {
+        "id": "rationality-f3",
+        "prompt": "Ograniczona racjonalność",
+        "answer": "Ograniczenia informacji, czasu i poznania.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj oba rodzaje racjonalności na przykładzie.",
+      "Metoda wyboru wobec dostępnych informacji oraz wynik wobec celu; możliwe rozbieżności."
+    ],
+    "questions": [
+      {
+        "id": "rationality-1",
+        "prompt": "Rzetelny wybór, który nie osiągnął celu z powodu nieprzewidzianego zdarzenia, może być racjonalny:",
+        "answer": "Metodologicznie",
+        "options": [
+          "Metodologicznie",
+          "Rzeczowo z definicji",
+          "Wyłącznie losowo",
+          "W obu znaczeniach z definicji"
+        ],
+        "explanation": "Metodologiczna dotyczy sposobu wyboru."
+      }
+    ]
+  },
+  {
+    "id": "criteria",
+    "group": "W3",
+    "groupTitle": "Planowanie i decyzje",
+    "title": "Kryteria oceny decyzji",
+    "body": "Trafność: rozwiązanie problemu. Ekonomiczność: korzystna relacja efektów do nakładów. Łatwość: dopasowanie do warunków. Legalność: zgodność z przepisami. Ograniczone ryzyko: unikanie nadmiernej niepewności. Szybkość: czas realizacji. Najszybsze rozwiązanie może być droższe, a najtańsze mniej bezpieczne. Najpierw odrzuca się warianty niespełniające obowiązkowych ograniczeń. Przy wspólnej skali ocen i uzgodnionych wagach można obliczyć sumę ważoną. Wynik zależy od wag i ocen. Legalności nie należy kompensować wysoką punktacją innych kryteriów.",
+    "sections": [
+      [
+        "Sześć kryteriów",
+        "Trafność: rozwiązanie problemu. Ekonomiczność: korzystna relacja efektów do nakładów. Łatwość: dopasowanie do warunków. Legalność: zgodność z przepisami. Ograniczone ryzyko: unikanie nadmiernej niepewności. Szybkość: czas realizacji."
+      ],
+      [
+        "Konflikty kryteriów",
+        "Najszybsze rozwiązanie może być droższe, a najtańsze mniej bezpieczne. Najpierw odrzuca się warianty niespełniające obowiązkowych ograniczeń."
+      ],
+      [
+        "Macierz oceny — uzupełnienie",
+        "Przy wspólnej skali ocen i uzgodnionych wagach można obliczyć sumę ważoną. Wynik zależy od wag i ocen. Legalności nie należy kompensować wysoką punktacją innych kryteriów."
+      ]
+    ],
+    "example": "Dwie legalne oferty różnią się ceną i czasem. Przy pilnym zamówieniu większą wagę można nadać terminowi.",
+    "trap": "Ważona ocena nie usuwa odpowiedzialności za przyjęte założenia.",
+    "source": "Rozwinięcie modułu W3",
+    "flashcards": [
+      {
+        "id": "criteria-f1",
+        "prompt": "Trafność",
+        "answer": "Stopień rozwiązania problemu.",
+        "explanation": ""
+      },
+      {
+        "id": "criteria-f2",
+        "prompt": "Ekonomiczność",
+        "answer": "Relacja efektów do nakładów.",
+        "explanation": ""
+      },
+      {
+        "id": "criteria-f3",
+        "prompt": "Legalność",
+        "answer": "Zgodność z obowiązującymi regułami prawnymi.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wymień sześć kryteriów i wyjaśnij ich konflikty.",
+      "Trafność, ekonomiczność, łatwość, legalność, ryzyko, szybkość; przykład kompromisu."
+    ],
+    "questions": [
+      {
+        "id": "criteria-1",
+        "prompt": "Które kryterium dotyczy zgodności z przepisami?",
+        "answer": "Legalność",
+        "options": [
+          "Legalność",
+          "Szybkość",
+          "Ekonomiczność",
+          "Trafność"
+        ],
+        "explanation": "Legalność jest warunkiem zgodności działania z prawem."
+      }
+    ]
+  },
+  {
+    "id": "goals",
+    "group": "W3",
+    "groupTitle": "Planowanie i decyzje",
+    "title": "Funkcje celów, bariery i kaskada",
+    "body": "Nadają kierunek, wpływają na plany, motywują i umożliwiają ocenę oraz kontrolę. Misja opisuje powód istnienia, a cele określają rezultaty. Cele organizacji konkretyzuje się na poziomie jednostek, działów i pracowników. Ustalaj kluczowe zadania, wyzwania, priorytety, uczestnictwo pracownika, informację zwrotną oraz powiązanie nagród z wynikiem. Niewłaściwe cele i nagrody, zmienne otoczenie, opór oraz ograniczone zasoby. Pomagają wspólne ustalenia, spójność między szczeblami i regularne przeglądy. SMART jest pomocniczym narzędziem, nie całą metodą ZPC.",
+    "sections": [
+      [
+        "Po co cele",
+        "Nadają kierunek, wpływają na plany, motywują i umożliwiają ocenę oraz kontrolę. Misja opisuje powód istnienia, a cele określają rezultaty."
+      ],
+      [
+        "Kaskada ZPC",
+        "Cele organizacji konkretyzuje się na poziomie jednostek, działów i pracowników. Ustalaj kluczowe zadania, wyzwania, priorytety, uczestnictwo pracownika, informację zwrotną oraz powiązanie nagród z wynikiem."
+      ],
+      [
+        "Bariery",
+        "Niewłaściwe cele i nagrody, zmienne otoczenie, opór oraz ograniczone zasoby. Pomagają wspólne ustalenia, spójność między szczeblami i regularne przeglądy. SMART jest pomocniczym narzędziem, nie całą metodą ZPC."
+      ]
+    ],
+    "example": "Cel strategiczny: poprawić obsługę. Cel działu: skrócić czas odpowiedzi. Zadanie: ustalić dyżury i mierzyć czas realizacji.",
+    "trap": "Cel liczbowy bez kontroli jakości może wywołać zachowania sprzeczne z misją.",
+    "source": "Rozwinięcie modułu W3",
+    "flashcards": [
+      {
+        "id": "goals-f1",
+        "prompt": "Funkcje celów",
+        "answer": "Kierunek, planowanie, motywacja, ocena i kontrola.",
+        "explanation": ""
+      },
+      {
+        "id": "goals-f2",
+        "prompt": "Kaskada",
+        "answer": "Od celów ogólnych do celów jednostek i pracowników.",
+        "explanation": ""
+      },
+      {
+        "id": "goals-f3",
+        "prompt": "Bariera ZPC",
+        "answer": "Np. niespójny system nagród.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij kaskadę celów i bariery ZPC.",
+      "Cele strategiczne, taktyczne, operacyjne; współudział, spójność, feedback i nagrody."
+    ],
+    "questions": [
+      {
+        "id": "goals-1",
+        "prompt": "Które działanie przeciwdziała barierom planowania?",
+        "answer": "Przeglądy i korekty celów",
+        "options": [
+          "Przeglądy i korekty celów",
+          "Ukrywanie celu przed wykonawcą",
+          "Nagradzanie sprzeczne z celem",
+          "Zakaz informacji zwrotnej"
+        ],
+        "explanation": "Przeglądy pozwalają dostosować cele do zmian."
       }
     ]
   },
@@ -645,6 +1389,192 @@ const MANAGEMENT_TOPICS = [
           "Cena, popyt, podaż, utarg"
         ],
         "explanation": "To cztery czynniki wymienione w wykładzie."
+      }
+    ]
+  },
+  {
+    "id": "design-rules",
+    "group": "W4",
+    "groupTitle": "Struktury organizacyjne",
+    "title": "Projektowanie struktury: zasady i stanowiska",
+    "body": "Hierarchia służbowa porządkuje podległość. Jedność kierownictwa zapobiega sprzecznym kierunkom działania. Właściwa rozpiętość kierowania dopasowuje liczbę bezpośrednich podwładnych do rodzaju zadań i możliwości kierownika. Celowość, optymalna specjalizacja, należyta szczegółowość, przystosowalność, minimum decentralizacji na wstępnym etapie projektowania, decyzje blisko źródła informacji oraz równowaga zadań, uprawnień i odpowiedzialności. Kierownicze mają zadania decyzyjne, sztabowe wspierają wiedzą i doradztwem, wykonawcze realizują pracę.",
+    "sections": [
+      [
+        "Trzy zasady",
+        "Hierarchia służbowa porządkuje podległość. Jedność kierownictwa zapobiega sprzecznym kierunkom działania. Właściwa rozpiętość kierowania dopasowuje liczbę bezpośrednich podwładnych do rodzaju zadań i możliwości kierownika."
+      ],
+      [
+        "Zasady uniwersalne",
+        "Celowość, optymalna specjalizacja, należyta szczegółowość, przystosowalność, minimum decentralizacji na wstępnym etapie projektowania, decyzje blisko źródła informacji oraz równowaga zadań, uprawnień i odpowiedzialności."
+      ],
+      [
+        "Stanowiska",
+        "Kierownicze mają zadania decyzyjne, sztabowe wspierają wiedzą i doradztwem, wykonawcze realizują pracę."
+      ]
+    ],
+    "example": "Pracownik odpowiada za termin dostawy, lecz nie może kontaktować się z dostawcą. Zakres odpowiedzialności nie odpowiada uprawnieniom.",
+    "trap": "Nie każda funkcja doradcza ma prawo wydawać polecenia.",
+    "source": "Rozwinięcie modułu W4",
+    "flashcards": [
+      {
+        "id": "design-rules-f1",
+        "prompt": "Rozpiętość kierowania",
+        "answer": "Liczba bezpośrednich podwładnych.",
+        "explanation": ""
+      },
+      {
+        "id": "design-rules-f2",
+        "prompt": "Stanowisko sztabowe",
+        "answer": "Doradza i wspiera wiedzą.",
+        "explanation": ""
+      },
+      {
+        "id": "design-rules-f3",
+        "prompt": "Równowaga uprawnień",
+        "answer": "Zadania, uprawnienia i odpowiedzialność powinny być zgodne.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów trzy zasady projektowania organizacji i rodzaje stanowisk.",
+      "Hierarchia, jedność, rozpiętość; stanowiska kierownicze, sztabowe i wykonawcze."
+    ],
+    "questions": [
+      {
+        "id": "design-rules-1",
+        "prompt": "Które stanowisko przede wszystkim wspiera decyzje fachową wiedzą?",
+        "answer": "Sztabowe",
+        "options": [
+          "Sztabowe",
+          "Wykonawcze z definicji",
+          "Liniowe z definicji",
+          "Właścicielskie"
+        ],
+        "explanation": "Sztab pełni funkcję doradczą."
+      }
+    ]
+  },
+  {
+    "id": "structure-context",
+    "group": "W4",
+    "groupTitle": "Struktury organizacyjne",
+    "title": "Centralizacja, formalizacja i dopasowanie struktury",
+    "body": "Sprzyjają jej mały rozmiar, zwartość terytorialna, stabilne otoczenie, zależność etapów, niski poziom kwalifikacji wykonawców i sprawny przepływ informacji do centrum. Nie są to bezwzględne reguły. Ustala cele i zadania, uprawnienia, odpowiedzialność oraz wzorce postępowania. Zwiększa przewidywalność, ale nadmierna sztywność może utrudniać adaptację. Technika, otoczenie, wielkość i cykl życia wpływają na projekt. Struktura mechanistyczna akcentuje formalne zależności, organiczna elastyczność i współpracę.",
+    "sections": [
+      [
+        "Centralizacja",
+        "Sprzyjają jej mały rozmiar, zwartość terytorialna, stabilne otoczenie, zależność etapów, niski poziom kwalifikacji wykonawców i sprawny przepływ informacji do centrum. Nie są to bezwzględne reguły."
+      ],
+      [
+        "Formalizacja",
+        "Ustala cele i zadania, uprawnienia, odpowiedzialność oraz wzorce postępowania. Zwiększa przewidywalność, ale nadmierna sztywność może utrudniać adaptację."
+      ],
+      [
+        "Sytuacja",
+        "Technika, otoczenie, wielkość i cykl życia wpływają na projekt. Struktura mechanistyczna akcentuje formalne zależności, organiczna elastyczność i współpracę."
+      ]
+    ],
+    "example": "Oddział może zatwierdzać zamówienia do limitu określonego formalną procedurą: jednocześnie decentralizacja i formalizacja.",
+    "trap": "Mała liczba szczebli nie przesądza o decentralizacji.",
+    "source": "Rozwinięcie modułu W4",
+    "flashcards": [
+      {
+        "id": "structure-context-f1",
+        "prompt": "Centralizacja",
+        "answer": "Skupienie decyzji na wyższych szczeblach.",
+        "explanation": ""
+      },
+      {
+        "id": "structure-context-f2",
+        "prompt": "Formalizacja",
+        "answer": "Określenie reguł, ról i odpowiedzialności.",
+        "explanation": ""
+      },
+      {
+        "id": "structure-context-f3",
+        "prompt": "Czynniki sytuacyjne",
+        "answer": "Technika, otoczenie, rozmiar, cykl życia.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij różnicę między centralizacją i formalizacją.",
+      "Miejsce decyzji kontra zakres reguł; przykład formalnie delegowanego uprawnienia."
+    ],
+    "questions": [
+      {
+        "id": "structure-context-1",
+        "prompt": "Co sprzyja centralizacji w modelowym ujęciu?",
+        "answer": "Stabilne, mało złożone otoczenie",
+        "options": [
+          "Stabilne, mało złożone otoczenie",
+          "Duża autonomia ekspertów jako cel",
+          "Silnie zróżnicowane lokalne rynki",
+          "Brak łączności z centrum"
+        ],
+        "explanation": "Stabilność może ułatwiać jednolite decyzje."
+      }
+    ]
+  },
+  {
+    "id": "new-forms",
+    "group": "W4",
+    "groupTitle": "Struktury organizacyjne",
+    "title": "Struktury projektowe, sieciowe i organizacja ucząca się",
+    "body": "Projektowa skupia zasoby wokół określonego przedsięwzięcia. Macierzowa łączy dwa wymiary, zwykle funkcję i projekt. Zwiększa wykorzystanie kompetencji, lecz wymaga uzgadniania priorytetów. Dywizja grupuje funkcje wokół produktu, regionu lub klienta. Sieć koordynuje względnie autonomiczne jednostki i partnerów. Organizacja wirtualna wykorzystuje komunikację cyfrową oraz współpracę rozproszoną. Organizacja ucząca się rozwija zdolność dostrzegania błędów, przekazywania wiedzy i zmiany sposobów działania. Nie ogranicza się do szkoleń.",
+    "sections": [
+      [
+        "Projektowa i macierzowa",
+        "Projektowa skupia zasoby wokół określonego przedsięwzięcia. Macierzowa łączy dwa wymiary, zwykle funkcję i projekt. Zwiększa wykorzystanie kompetencji, lecz wymaga uzgadniania priorytetów."
+      ],
+      [
+        "Dywizje i sieci",
+        "Dywizja grupuje funkcje wokół produktu, regionu lub klienta. Sieć koordynuje względnie autonomiczne jednostki i partnerów. Organizacja wirtualna wykorzystuje komunikację cyfrową oraz współpracę rozproszoną."
+      ],
+      [
+        "Uczenie się",
+        "Organizacja ucząca się rozwija zdolność dostrzegania błędów, przekazywania wiedzy i zmiany sposobów działania. Nie ogranicza się do szkoleń."
+      ]
+    ],
+    "example": "Firma z oddzielnymi dywizjami produktów ma powtarzające się działy marketingu i operacji, ale większą odpowiedzialność za wynik produktu.",
+    "trap": "Macierz, płaskość i decentralizacja opisują różne cechy struktury.",
+    "source": "Rozwinięcie modułu W4",
+    "flashcards": [
+      {
+        "id": "new-forms-f1",
+        "prompt": "Dywizja",
+        "answer": "Jednostka według produktu, regionu lub klienta.",
+        "explanation": ""
+      },
+      {
+        "id": "new-forms-f2",
+        "prompt": "Macierz",
+        "answer": "Dwa wymiary odpowiedzialności.",
+        "explanation": ""
+      },
+      {
+        "id": "new-forms-f3",
+        "prompt": "Organizacja ucząca się",
+        "answer": "Systematycznie zdobywa, wykorzystuje i przekazuje wiedzę.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj macierz, dywizje i sieć.",
+      "Wymiary odpowiedzialności, grupowanie rynkowe, współpraca jednostek, zalety i ryzyka."
+    ],
+    "questions": [
+      {
+        "id": "new-forms-1",
+        "prompt": "Która struktura łączy kierowanie funkcją i projektem?",
+        "answer": "Macierzowa",
+        "options": [
+          "Macierzowa",
+          "Liniowa",
+          "Wyłącznie dywizjonalna",
+          "Wyłącznie sztabowa"
+        ],
+        "explanation": "Dwa wymiary są charakterystyczne dla macierzy."
       }
     ]
   },
@@ -865,6 +1795,192 @@ const MANAGEMENT_TOPICS = [
     ]
   },
   {
+    "id": "erg",
+    "group": "W5",
+    "groupTitle": "Motywowanie",
+    "title": "ERG, Maslow i potrzeby nabyte — porównanie",
+    "body": "Pięć kategorii: fizjologia, bezpieczeństwo, przynależność, uznanie, samorealizacja. W klasycznym ujęciu niższe potrzeby mają pierwszeństwo, lecz model nie jest niezmiennym prawem empirycznym. Egzystencja obejmuje potrzeby materialne i bezpieczeństwo, relacje kontakty społeczne, rozwój wzrost i samorealizację. Kilka potrzeb może działać jednocześnie. Frustracja potrzeby wyższego rzędu może zwiększać znaczenie niższej. Potrzeby osiągnięć, afiliacji i władzy są nabywane i mają różne natężenie. Cele i zadania mogą uwzględniać te różnice.",
+    "sections": [
+      [
+        "Maslow",
+        "Pięć kategorii: fizjologia, bezpieczeństwo, przynależność, uznanie, samorealizacja. W klasycznym ujęciu niższe potrzeby mają pierwszeństwo, lecz model nie jest niezmiennym prawem empirycznym."
+      ],
+      [
+        "ERG Alderfera",
+        "Egzystencja obejmuje potrzeby materialne i bezpieczeństwo, relacje kontakty społeczne, rozwój wzrost i samorealizację. Kilka potrzeb może działać jednocześnie. Frustracja potrzeby wyższego rzędu może zwiększać znaczenie niższej."
+      ],
+      [
+        "McClelland",
+        "Potrzeby osiągnięć, afiliacji i władzy są nabywane i mają różne natężenie. Cele i zadania mogą uwzględniać te różnice."
+      ]
+    ],
+    "example": "Brak możliwości rozwoju może skłonić pracownika do większego nacisku na płacę lub relacje.",
+    "trap": "ERG nie jest po prostu piramidą Maslowa z inną nazwą.",
+    "source": "Rozwinięcie modułu W5",
+    "flashcards": [
+      {
+        "id": "erg-f1",
+        "prompt": "ERG",
+        "answer": "Egzystencja, relacje, rozwój.",
+        "explanation": ""
+      },
+      {
+        "id": "erg-f2",
+        "prompt": "Frustracja-regresja",
+        "answer": "Niezaspokojenie wyższej potrzeby może wzmacniać niższą.",
+        "explanation": ""
+      },
+      {
+        "id": "erg-f3",
+        "prompt": "McClelland",
+        "answer": "Osiągnięcia, afiliacja, władza.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj Maslowa, ERG i McClellanda.",
+      "Pięć kategorii, trzy grupy ERG i frustracja-regresja, trzy potrzeby nabyte."
+    ],
+    "questions": [
+      {
+        "id": "erg-1",
+        "prompt": "Która koncepcja akcentuje frustrację-regresję?",
+        "answer": "ERG",
+        "options": [
+          "ERG",
+          "Herzberg",
+          "Weber",
+          "Vroom"
+        ],
+        "explanation": "ERG dopuszcza powrót do większej wagi potrzeb niższych."
+      }
+    ]
+  },
+  {
+    "id": "expectancy",
+    "group": "W5",
+    "groupTitle": "Motywowanie",
+    "title": "Teorie procesu: oczekiwania, sprawiedliwość i cele",
+    "body": "Oczekiwanie dotyczy relacji wysiłek–wynik, instrumentalność wynik–nagroda, wartościowość atrakcyjności nagrody. W uproszczonym modelu z jedną nagrodą M = E × I × V; jeśli któryś składnik wynosi zero, motywacja do danego działania w modelu znika. Pracownik porównuje relację otrzymanych korzyści do wkładu z odpowiednią relacją u innych. Postrzegana niesprawiedliwość może skłaniać do zmiany wysiłku, oczekiwań, punktu odniesienia lub odejścia. Konkretne, ambitne, akceptowane cele wraz z informacją zwrotną i odpowiednimi zasobami mogą wspierać wykonanie. Cele nie powinny ignorować jakości.",
+    "sections": [
+      [
+        "Vroom",
+        "Oczekiwanie dotyczy relacji wysiłek–wynik, instrumentalność wynik–nagroda, wartościowość atrakcyjności nagrody. W uproszczonym modelu z jedną nagrodą M = E × I × V; jeśli któryś składnik wynosi zero, motywacja do danego działania w modelu znika."
+      ],
+      [
+        "Adams",
+        "Pracownik porównuje relację otrzymanych korzyści do wkładu z odpowiednią relacją u innych. Postrzegana niesprawiedliwość może skłaniać do zmiany wysiłku, oczekiwań, punktu odniesienia lub odejścia."
+      ],
+      [
+        "Cele",
+        "Konkretne, ambitne, akceptowane cele wraz z informacją zwrotną i odpowiednimi zasobami mogą wspierać wykonanie. Cele nie powinny ignorować jakości."
+      ]
+    ],
+    "example": "Pracownik ceni premię i wierzy w swoje umiejętności, ale nie wierzy, że firma wypłaci nagrodę za wynik.",
+    "trap": "Instrumentalność nie oznacza oczekiwania, a sprawiedliwość nie oznacza identycznej płacy.",
+    "source": "Rozwinięcie modułu W5",
+    "flashcards": [
+      {
+        "id": "expectancy-f1",
+        "prompt": "Oczekiwanie",
+        "answer": "Wysiłek prowadzi do wyniku.",
+        "explanation": ""
+      },
+      {
+        "id": "expectancy-f2",
+        "prompt": "Instrumentalność",
+        "answer": "Wynik prowadzi do nagrody.",
+        "explanation": ""
+      },
+      {
+        "id": "expectancy-f3",
+        "prompt": "Wartościowość",
+        "answer": "Atrakcyjność nagrody.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj Vrooma i Adamsa.",
+      "Wysiłek–wynik–nagroda i atrakcyjność kontra porównanie relacji korzyści do wkładu."
+    ],
+    "questions": [
+      {
+        "id": "expectancy-1",
+        "prompt": "Pracownik nie wierzy w wypłatę obiecanej premii za wynik. Który element jest niski?",
+        "answer": "Instrumentalność",
+        "options": [
+          "Instrumentalność",
+          "Oczekiwanie",
+          "Wartościowość",
+          "Potrzeba afiliacji"
+        ],
+        "explanation": "Problem dotyczy związku wyniku z nagrodą."
+      }
+    ]
+  },
+  {
+    "id": "reward-system",
+    "group": "W5",
+    "groupTitle": "Motywowanie",
+    "title": "Projektowanie systemu motywacyjnego",
+    "body": "Sprawdź, czy problem wynika z chęci, umiejętności czy zasobów. Premia nie zastąpi szkolenia, sprzętu ani usunięcia konfliktu procesowego. Finansowe: wynagrodzenia, premie. Pozafinansowe materialne: benefity. Niematerialne: uznanie, autonomia, rozwój, informacja zwrotna. Dopasowanie zależy od potrzeb i zadania. Miernik powinien wspierać cel organizacji. Premiowanie wyłącznie liczby sztuk może obniżyć jakość, dlatego warto łączyć kryteria. Jasność reguł i terminowy feedback wspierają wiarygodność systemu.",
+    "sections": [
+      [
+        "Diagnoza",
+        "Sprawdź, czy problem wynika z chęci, umiejętności czy zasobów. Premia nie zastąpi szkolenia, sprzętu ani usunięcia konfliktu procesowego."
+      ],
+      [
+        "Bodźce",
+        "Finansowe: wynagrodzenia, premie. Pozafinansowe materialne: benefity. Niematerialne: uznanie, autonomia, rozwój, informacja zwrotna. Dopasowanie zależy od potrzeb i zadania."
+      ],
+      [
+        "Spójność",
+        "Miernik powinien wspierać cel organizacji. Premiowanie wyłącznie liczby sztuk może obniżyć jakość, dlatego warto łączyć kryteria. Jasność reguł i terminowy feedback wspierają wiarygodność systemu."
+      ]
+    ],
+    "example": "Premia za prawidłowe zamówienia i terminowość lepiej odzwierciedla cel niż nagroda za samą liczbę kliknięć.",
+    "trap": "Nie zakładaj, że ten sam bodziec motywuje wszystkich jednakowo.",
+    "source": "Rozwinięcie modułu W5",
+    "flashcards": [
+      {
+        "id": "reward-system-f1",
+        "prompt": "Motywator niematerialny",
+        "answer": "Np. uznanie lub rozwój.",
+        "explanation": ""
+      },
+      {
+        "id": "reward-system-f2",
+        "prompt": "Diagnoza wyników",
+        "answer": "Chęci, umiejętności i środowisko.",
+        "explanation": ""
+      },
+      {
+        "id": "reward-system-f3",
+        "prompt": "Spójność bodźców",
+        "answer": "Nagrody wspierają rzeczywiste cele.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Zaprojektuj system motywacyjny dla zespołu zamówień.",
+      "Diagnoza przyczyny, mierniki jakości i terminu, jasne reguły, bodźce, feedback i ocena."
+    ],
+    "questions": [
+      {
+        "id": "reward-system-1",
+        "prompt": "Który środek usuwa problem braku kompetencji?",
+        "answer": "Szkolenie i praktyka",
+        "options": [
+          "Szkolenie i praktyka",
+          "Wyłącznie wyższa premia",
+          "Zwiększenie kar bez diagnozy",
+          "Zmiana nazwy stanowiska"
+        ],
+        "explanation": "Brak umiejętności wymaga rozwoju kompetencji."
+      }
+    ]
+  },
+  {
     "id": "control",
     "group": "W6",
     "groupTitle": "Kontrolowanie",
@@ -969,6 +2085,130 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie kontrolę zewnętrzną"
         ],
         "explanation": "Uczestnictwo i odpowiedzialność są jej podstawą."
+      }
+    ]
+  },
+  {
+    "id": "efficiency",
+    "group": "W6",
+    "groupTitle": "Kontrolowanie",
+    "title": "Skuteczność, sprawność, efektywność i produktywność",
+    "body": "Skuteczność dotyczy osiągnięcia celu. Sprawność w ujęciu menedżerskim akcentuje racjonalne wykorzystanie zasobów. Efektywność ekonomiczna porównuje efekty z nakładami. W szerszych ujęciach prakseologicznych sprawność może obejmować skuteczność. Produkcja / nakład, np. poprawne sztuki / roboczogodziny. Trzeba podać jednostki i konsekwentnie definiować wynik. Wzrost produkcji ogółem nie musi oznaczać wzrostu produktywności. Odchylenie bezwzględne = wynik − plan. Stopień realizacji = wynik / plan × 100% przy dodatnim planie. Względna zmiana = (nowa − stara)/stara × 100% przy niezerowej bazie.",
+    "sections": [
+      [
+        "Rozróżnienie",
+        "Skuteczność dotyczy osiągnięcia celu. Sprawność w ujęciu menedżerskim akcentuje racjonalne wykorzystanie zasobów. Efektywność ekonomiczna porównuje efekty z nakładami. W szerszych ujęciach prakseologicznych sprawność może obejmować skuteczność."
+      ],
+      [
+        "Produktywność",
+        "Produkcja / nakład, np. poprawne sztuki / roboczogodziny. Trzeba podać jednostki i konsekwentnie definiować wynik. Wzrost produkcji ogółem nie musi oznaczać wzrostu produktywności."
+      ],
+      [
+        "Odchylenia",
+        "Odchylenie bezwzględne = wynik − plan. Stopień realizacji = wynik / plan × 100% przy dodatnim planie. Względna zmiana = (nowa − stara)/stara × 100% przy niezerowej bazie."
+      ]
+    ],
+    "example": "120 poprawnych zamówień w 6 h = 20/h. Wcześniej 100 w 4 h = 25/h. Produkcja wzrosła, produktywność spadła o 20%.",
+    "trap": "Punkt procentowy nie jest tym samym co procent względny.",
+    "source": "Rozwinięcie modułu W6",
+    "flashcards": [
+      {
+        "id": "efficiency-f1",
+        "prompt": "Produktywność",
+        "answer": "Efekt ilościowy / nakład.",
+        "explanation": ""
+      },
+      {
+        "id": "efficiency-f2",
+        "prompt": "Skuteczność",
+        "answer": "Osiągnięcie zamierzonego celu.",
+        "explanation": ""
+      },
+      {
+        "id": "efficiency-f3",
+        "prompt": "Odchylenie",
+        "answer": "Wynik rzeczywisty minus plan.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj skuteczność, sprawność i produktywność.",
+      "Cel, zasoby, relacja wyniku do nakładu; przykład poprawy jednego miernika bez poprawy drugiego."
+    ],
+    "questions": [
+      {
+        "id": "efficiency-1",
+        "prompt": "120 poprawnych zamówień w 6 h to:",
+        "answer": "20 zamówień/h",
+        "options": [
+          "20 zamówień/h",
+          "25 zamówień/h",
+          "720 zamówień/h",
+          "6 zamówień/h"
+        ],
+        "explanation": "120 / 6 = 20."
+      }
+    ]
+  },
+  {
+    "id": "strategic-control",
+    "group": "W6",
+    "groupTitle": "Kontrolowanie",
+    "title": "Kontrola strategiczna i obszary kontroli",
+    "body": "Ocenia, czy strategia prowadzi do celu i czy założenia pozostają aktualne. Wymaga obserwacji otoczenia, wyników oraz reakcji na zmiany. Kontrola marketingu obejmuje sprzedaż, produkty, klientów, obszary rynku i koszty. Kontrola finansowa ocenia koszty, równowagę, inwestycje, potrzeby krótkiego i długiego okresu oraz odchylenia od planów. Powinien być powiązany z planem, aktualny, dokładny, zrozumiały, elastyczny i ekonomiczny. Nieprawidłowość trzeba diagnozować, a nie automatycznie karać wykonawcę.",
+    "sections": [
+      [
+        "Strategiczna",
+        "Ocenia, czy strategia prowadzi do celu i czy założenia pozostają aktualne. Wymaga obserwacji otoczenia, wyników oraz reakcji na zmiany."
+      ],
+      [
+        "Marketing i finanse",
+        "Kontrola marketingu obejmuje sprzedaż, produkty, klientów, obszary rynku i koszty. Kontrola finansowa ocenia koszty, równowagę, inwestycje, potrzeby krótkiego i długiego okresu oraz odchylenia od planów."
+      ],
+      [
+        "Dobry system",
+        "Powinien być powiązany z planem, aktualny, dokładny, zrozumiały, elastyczny i ekonomiczny. Nieprawidłowość trzeba diagnozować, a nie automatycznie karać wykonawcę."
+      ]
+    ],
+    "example": "Sprzedaż osiąga cel, lecz rynek się kurczy i koszty rosną. Kontrola strategiczna powinna ocenić zasadność dalszego kierunku.",
+    "trap": "Strategiczna opisuje przedmiot kontroli, końcowa jej moment.",
+    "source": "Rozwinięcie modułu W6",
+    "flashcards": [
+      {
+        "id": "strategic-control-f1",
+        "prompt": "Kontrola strategiczna",
+        "answer": "Ocena realizacji i aktualności strategii.",
+        "explanation": ""
+      },
+      {
+        "id": "strategic-control-f2",
+        "prompt": "Kontrola finansowa",
+        "answer": "Ocena kosztów, planów i równowagi finansowej.",
+        "explanation": ""
+      },
+      {
+        "id": "strategic-control-f3",
+        "prompt": "Ekonomiczność kontroli",
+        "answer": "Korzyści powinny uzasadniać nakłady.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów kontrolę strategiczną, marketingową i finansową.",
+      "Strategia i otoczenie; sprzedaż, klienci, koszty; równowaga finansowa i horyzonty decyzji."
+    ],
+    "questions": [
+      {
+        "id": "strategic-control-1",
+        "prompt": "Która kontrola ocenia aktualność założeń strategii?",
+        "answer": "Strategiczna",
+        "options": [
+          "Strategiczna",
+          "Wyłącznie końcowa",
+          "Wyłącznie akceptująca",
+          "Wyłącznie wstępna"
+        ],
+        "explanation": "Przedmiotem jest strategia i jej cele."
       }
     ]
   },
@@ -1113,6 +2353,316 @@ const MANAGEMENT_TOPICS = [
           "Brak oporu"
         ],
         "explanation": "Utrata statusu i wpływu jest typowym źródłem oporu politycznego."
+      }
+    ]
+  },
+  {
+    "id": "culture-symbols",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Przejawy i badanie kultury",
+    "body": "Antropologiczna bada wspólnotę znaczeń, menedżerska analizuje kulturę jako czynnik działania, krytyczna pyta o władzę i dominację. Logo, język, sposób powitania, spotkania i świętowanie sukcesów są widocznymi przejawami. Mity i opowieści przekazują wzorce i bohaterów, tabu wyznaczają tematy unikane, stereotypy upraszczają obraz rzeczywistości. Obserwuj decyzje, zachowania, nagradzanie, reakcje na błędy oraz wypowiedzi ludzi. Artefakt może mieć różne znaczenie w różnych grupach.",
+    "sections": [
+      [
+        "Perspektywy",
+        "Antropologiczna bada wspólnotę znaczeń, menedżerska analizuje kulturę jako czynnik działania, krytyczna pyta o władzę i dominację."
+      ],
+      [
+        "Symbole i rytuały",
+        "Logo, język, sposób powitania, spotkania i świętowanie sukcesów są widocznymi przejawami. Mity i opowieści przekazują wzorce i bohaterów, tabu wyznaczają tematy unikane, stereotypy upraszczają obraz rzeczywistości."
+      ],
+      [
+        "Diagnoza",
+        "Obserwuj decyzje, zachowania, nagradzanie, reakcje na błędy oraz wypowiedzi ludzi. Artefakt może mieć różne znaczenie w różnych grupach."
+      ]
+    ],
+    "example": "Firma deklaruje otwartość, ale krytykuje osoby zgłaszające błędy. Deklarowane i realizowane wartości są niespójne.",
+    "trap": "Z samego widocznego symbolu nie można pewnie odczytać głębokich założeń.",
+    "source": "Rozwinięcie modułu W7",
+    "flashcards": [
+      {
+        "id": "culture-symbols-f1",
+        "prompt": "Rytuał",
+        "answer": "Powtarzalne działanie o znaczeniu symbolicznym.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-symbols-f2",
+        "prompt": "Tabu",
+        "answer": "Temat lub zachowanie, którego grupa unika.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-symbols-f3",
+        "prompt": "Wartości realizowane",
+        "answer": "Wartości widoczne w rzeczywistych decyzjach.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów sposoby badania kultury i jej przejawy.",
+      "Perspektywa antropologiczna, menedżerska, krytyczna; symbole, rytuały, mity, tabu; obserwacja praktyki."
+    ],
+    "questions": [
+      {
+        "id": "culture-symbols-1",
+        "prompt": "Który przykład jest rytuałem?",
+        "answer": "Cotygodniowe wspólne świętowanie sukcesów",
+        "options": [
+          "Cotygodniowe wspólne świętowanie sukcesów",
+          "Ukryte przekonanie o człowieku",
+          "Nieuświadomiona norma",
+          "Wartość księgowa"
+        ],
+        "explanation": "Rytuał jest powtarzalnym zachowaniem o znaczeniu symbolicznym."
+      }
+    ]
+  },
+  {
+    "id": "typologies",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Typologie kultur i macierz Handy’ego",
+    "body": "Silna–słaba, pozytywna–negatywna, introwertyczna–ekstrawertyczna, konserwatywna–innowacyjna, biurokratyczna–pragmatyczna. Każda porównuje inną cechę. Kultura władzy skupia wpływ w centrum, roli akcentuje procedury i stanowiska, zadania rozwiązywanie problemów przez zespoły, osoby autonomię jednostki. Typy idealne pomagają opisywać wzorce, ale w praktyce mogą się mieszać. Na początku silny wpływ ma założyciel, w okresie rozwoju powstają subkultury i nowe normy, dojrzałość wymaga zdolności adaptacji.",
+    "sections": [
+      [
+        "Typologie jednowymiarowe",
+        "Silna–słaba, pozytywna–negatywna, introwertyczna–ekstrawertyczna, konserwatywna–innowacyjna, biurokratyczna–pragmatyczna. Każda porównuje inną cechę."
+      ],
+      [
+        "Harrison i Handy",
+        "Kultura władzy skupia wpływ w centrum, roli akcentuje procedury i stanowiska, zadania rozwiązywanie problemów przez zespoły, osoby autonomię jednostki. Typy idealne pomagają opisywać wzorce, ale w praktyce mogą się mieszać."
+      ],
+      [
+        "Cykl życia",
+        "Na początku silny wpływ ma założyciel, w okresie rozwoju powstają subkultury i nowe normy, dojrzałość wymaga zdolności adaptacji."
+      ]
+    ],
+    "example": "Zespół ekspertów tworzący projekty według potrzeb klientów może przypominać kulturę zadania.",
+    "trap": "Kultura silna nie musi być pozytywna ani innowacyjna.",
+    "source": "Rozwinięcie modułu W7",
+    "flashcards": [
+      {
+        "id": "typologies-f1",
+        "prompt": "Kultura władzy",
+        "answer": "Wpływ skupiony wokół centrum.",
+        "explanation": ""
+      },
+      {
+        "id": "typologies-f2",
+        "prompt": "Kultura zadania",
+        "answer": "Zespołowe rozwiązywanie problemów.",
+        "explanation": ""
+      },
+      {
+        "id": "typologies-f3",
+        "prompt": "Kultura osoby",
+        "answer": "Autonomia i interes jednostki.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj cztery typy Handy’ego i wyjaśnij ograniczenia typologii.",
+      "Władza, rola, zadanie, osoba; typy idealne, mieszane wzorce i zależność od sytuacji."
+    ],
+    "questions": [
+      {
+        "id": "typologies-1",
+        "prompt": "Który typ akcentuje procedury i formalne role?",
+        "answer": "Roli",
+        "options": [
+          "Roli",
+          "Zadania",
+          "Osoby",
+          "Władzy"
+        ],
+        "explanation": "Procedury i stanowiska są charakterystyczne dla kultury roli."
+      }
+    ]
+  },
+  {
+    "id": "socialization",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Socjalizacja i uwarunkowania kultury",
+    "body": "Kulturę kształtują historia, założyciele, otoczenie, technologia, rodzaj zadań, struktura, nagrody i doświadczenia grup. Nowi członkowie uczą się norm przez obserwację, instrukcje, opowieści, feedback i uczestnictwo. Uczą się także reguł niepisanych. Subkultury mogą rozwijać się w działach lub grupach zawodowych. Praca zdalna ogranicza przypadkową obserwację i nieformalne rozmowy, dlatego pomagają jasne reguły, dostępna wiedza, rytuały i zaufanie.",
+    "sections": [
+      [
+        "Uwarunkowania",
+        "Kulturę kształtują historia, założyciele, otoczenie, technologia, rodzaj zadań, struktura, nagrody i doświadczenia grup."
+      ],
+      [
+        "Socjalizacja",
+        "Nowi członkowie uczą się norm przez obserwację, instrukcje, opowieści, feedback i uczestnictwo. Uczą się także reguł niepisanych. Subkultury mogą rozwijać się w działach lub grupach zawodowych."
+      ],
+      [
+        "Praca rozproszona",
+        "Praca zdalna ogranicza przypadkową obserwację i nieformalne rozmowy, dlatego pomagają jasne reguły, dostępna wiedza, rytuały i zaufanie."
+      ]
+    ],
+    "example": "Nowy pracownik dostaje instrukcję, lecz dopiero z reakcji zespołu dowiaduje się, czy zgłaszanie błędów jest akceptowane.",
+    "trap": "Socjalizacja nie polega wyłącznie na formalnym szkoleniu.",
+    "source": "Rozwinięcie modułu W7",
+    "flashcards": [
+      {
+        "id": "socialization-f1",
+        "prompt": "Socjalizacja",
+        "answer": "Uczenie się norm i wzorców grupy.",
+        "explanation": ""
+      },
+      {
+        "id": "socialization-f2",
+        "prompt": "Subkultura",
+        "answer": "Wzorce charakterystyczne dla części organizacji.",
+        "explanation": ""
+      },
+      {
+        "id": "socialization-f3",
+        "prompt": "Uwarunkowania kultury",
+        "answer": "Historia, ludzie, otoczenie, struktura, technologia i nagrody.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów socjalizację i czynniki kształtujące kulturę.",
+      "Historia, założyciele, otoczenie, zadania, struktura, nagrody; uczenie norm przez praktykę i feedback."
+    ],
+    "questions": [
+      {
+        "id": "socialization-1",
+        "prompt": "Które działanie wspiera socjalizację?",
+        "answer": "Obserwacja i feedback doświadczonych członków",
+        "options": [
+          "Obserwacja i feedback doświadczonych członków",
+          "Wyłącznie zmiana logo",
+          "Brak kontaktu z zespołem",
+          "Wyłącznie formalny schemat"
+        ],
+        "explanation": "Normy poznaje się również w codziennym współdziałaniu."
+      }
+    ]
+  },
+  {
+    "id": "change-course",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Zmiana kultury: model etapów i korekta kursu",
+    "body": "Przygotowanie ludzi do zmiany, diagnoza przyczyn, wyjaśnienie sensu i stworzenie warunków do uczenia się. Wdrożenie obejmuje eksperymenty, szkolenie, nowe procedury i praktyki. Zamrożenie stabilizuje nowe zachowania przez spójność nagród, zasad i działań liderów. Nie oznacza zakazu przyszłych zmian. Model Czerskiej łączy strategię, pożądaną kulturę, diagnozę aktualnego stanu, określenie luki, projekt działań, interwencję i kontrolę.",
+    "sections": [
+      [
+        "Rozmrożenie",
+        "Przygotowanie ludzi do zmiany, diagnoza przyczyn, wyjaśnienie sensu i stworzenie warunków do uczenia się."
+      ],
+      [
+        "Wdrożenie i zamrożenie",
+        "Wdrożenie obejmuje eksperymenty, szkolenie, nowe procedury i praktyki. Zamrożenie stabilizuje nowe zachowania przez spójność nagród, zasad i działań liderów. Nie oznacza zakazu przyszłych zmian."
+      ],
+      [
+        "Korekta kursu",
+        "Model Czerskiej łączy strategię, pożądaną kulturę, diagnozę aktualnego stanu, określenie luki, projekt działań, interwencję i kontrolę."
+      ]
+    ],
+    "example": "Firma chce otwartości na błędy: diagnozuje obawy, wdraża bezpieczne zgłaszanie i utrwala reakcje liderów na zgłoszenia.",
+    "trap": "Deklaracja wartości nie jest dowodem zmiany kultury.",
+    "source": "Rozwinięcie modułu W7",
+    "flashcards": [
+      {
+        "id": "change-course-f1",
+        "prompt": "Rozmrożenie",
+        "answer": "Przygotowanie do zmiany.",
+        "explanation": ""
+      },
+      {
+        "id": "change-course-f2",
+        "prompt": "Zamrożenie",
+        "answer": "Utrwalenie nowych wzorców.",
+        "explanation": ""
+      },
+      {
+        "id": "change-course-f3",
+        "prompt": "Luka kulturowa",
+        "answer": "Różnica między kulturą aktualną i pożądaną.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów trzy etapy zmiany i model korekty kursu.",
+      "Rozmrożenie, wdrożenie, zamrożenie; strategia, kultura pożądana i aktualna, luka, projekt, interwencja, kontrola."
+    ],
+    "questions": [
+      {
+        "id": "change-course-1",
+        "prompt": "Który etap stabilizuje nowe zachowania?",
+        "answer": "Zamrożenie",
+        "options": [
+          "Zamrożenie",
+          "Rozmrożenie",
+          "Diagnoza wstępna",
+          "Odrzucenie planu"
+        ],
+        "explanation": "Zamrożenie utrwala nowy sposób działania."
+      }
+    ]
+  },
+  {
+    "id": "resistance",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Opór, liderzy, zaufanie i etyka",
+    "body": "Racjonalny: obawa o koszty lub wykonalność. Emocjonalny: lęk i niepewność. Polityczny: zagrożenie pozycji, interesów lub wpływu. W praktyce źródła mogą się nakładać. Komunikowanie sensu, słuchanie, uczestnictwo pracowników, szkolenie, wsparcie i usuwanie realnych przeszkód. Własne zachowanie kierownika musi odpowiadać deklarowanym wartościom. Przejrzyste decyzje, dotrzymywanie ustaleń, szacunek i możliwość zgłoszenia problemu wzmacniają zaufanie. Zmiana kultury nie usprawiedliwia manipulacji ani naruszania godności.",
+    "sections": [
+      [
+        "Źródła oporu",
+        "Racjonalny: obawa o koszty lub wykonalność. Emocjonalny: lęk i niepewność. Polityczny: zagrożenie pozycji, interesów lub wpływu. W praktyce źródła mogą się nakładać."
+      ],
+      [
+        "Rola lidera",
+        "Komunikowanie sensu, słuchanie, uczestnictwo pracowników, szkolenie, wsparcie i usuwanie realnych przeszkód. Własne zachowanie kierownika musi odpowiadać deklarowanym wartościom."
+      ],
+      [
+        "Zaufanie i etyka",
+        "Przejrzyste decyzje, dotrzymywanie ustaleń, szacunek i możliwość zgłoszenia problemu wzmacniają zaufanie. Zmiana kultury nie usprawiedliwia manipulacji ani naruszania godności."
+      ]
+    ],
+    "example": "Zespół krytykuje automatyzację, bo narzędzie nie uwzględnia części danych. Krytyka może ujawnić realną wadę.",
+    "trap": "Nie każdy opór jest irracjonalny ani niepożądany.",
+    "source": "Rozwinięcie modułu W7",
+    "flashcards": [
+      {
+        "id": "resistance-f1",
+        "prompt": "Opór racjonalny",
+        "answer": "Obawy dotyczące wykonalności lub skutków.",
+        "explanation": ""
+      },
+      {
+        "id": "resistance-f2",
+        "prompt": "Opór polityczny",
+        "answer": "Obawa o interesy, pozycję lub władzę.",
+        "explanation": ""
+      },
+      {
+        "id": "resistance-f3",
+        "prompt": "Zaufanie",
+        "answer": "Oczekiwanie rzetelnego i przewidywalnego działania.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów źródła oporu i etyczne sposoby zarządzania zmianą.",
+      "Racjonalne, emocjonalne, polityczne źródła; komunikacja, udział, szkolenie, zaufanie i szacunek."
+    ],
+    "questions": [
+      {
+        "id": "resistance-1",
+        "prompt": "Obawa przed utratą wpływu to przede wszystkim opór:",
+        "answer": "Polityczny",
+        "options": [
+          "Polityczny",
+          "Wyłącznie techniczny",
+          "Wyłącznie racjonalny",
+          "Wyłącznie emocjonalny"
+        ],
+        "explanation": "Utrata pozycji i wpływu jest źródłem politycznym."
       }
     ]
   }
