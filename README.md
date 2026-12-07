@@ -4,7 +4,7 @@ Interaktywny kurs po polsku, inspirowany Focus Studio, Math Tutor i Matematyka o
 
 ## Uruchomienie
 
-Pobierz repozytorium (w szczególności `index.html`, `course-content.js`, `extra-practice.js`, `management-content.js` i `management.js`) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
+Pobierz całe repozytorium (HTML, CSS i wszystkie lokalne pliki JS) i otwórz stronę w przeglądarce albo uruchom lokalny serwer:
 ```sh
 python -m http.server 8000
 ```
@@ -13,10 +13,10 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 ## Nauka
 
 - 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
-- Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: popyt, równowaga, GMP, budżet.
-- 15 laboratoriów (w tym 7 nowych modeli): GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa, podatek, maksymalizacja utargu, dobrobyt, produkcja, koszty, monopol, preferencje i GMP z technologią.
-- Karta B i generowane testy 5 zadań / 10 pkt; klucz po zakończeniu.
-- 12 pytań wyboru metody, 60 pytań sytuacyjnych, 110 fiszek definicyjnych, dziennik błędów i podstawowe dowody opanowania różnych wariantów.
+- Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: 4 typy; rysowanie wykresów: 6 typów z punktami wprowadzanymi kliknięciem, dotykiem lub klawiaturą.
+- 29 laboratoriów mikroekonomii: 15 wcześniejszych i 14 dodatkowych modeli (użyteczność, elastyczność punktowa, sumowanie popytu, Engel, ścieżka dochodu, Giffen, subsydium, izokwanta, efekty zewnętrzne, handel, ryzyko, Cournot, symulator firmy, przesunięcia krzywych).
+- Karta B i generowane kolokwia 5 zadań / 10 pkt; centrum egzaminacyjne 5/10/20 zadań z filtrem działu, teorii/obliczeń i poprawą tematów błędów; osobne wyniki i wydruk pytań oraz klucza.
+- 12 pytań wyboru metody, 60 pytań sytuacyjnych, 207 fiszek PL/EN i przeszukiwalny słownik, dziennik błędów i podstawowe dowody opanowania różnych wariantów.
 - Ściąga i lokalne postępy. Przeczytanie lekcji, odpowiedzi z pomocą i samodzielny sukces są rozdzielone. Powtórki 1/3/7/14 dni, następnie 30 dni; kolejne sukcesy przed terminem nie przyspieszają cyklu. Sesja 5 zadań według zaległości i postępów. Eksport/import kopii JSON z walidacją i potwierdzeniem zastąpienia danych.
 
 ## Kontrola
@@ -29,9 +29,9 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 
 ## Ograniczenia MVP
 
-- Tylko język polski, bez kont i synchronizacji między urządzeniami; wykrywanie nieaktualnego zapisu w innej karcie blokuje zwykły zapis, lecz nie gwarantuje atomowej synchronizacji równoczesnych zapisów. Historia nie jest certyfikatem opanowania.
+- Interfejs i lekcje po polsku, terminologia PL/EN; bez kont i synchronizacji między urządzeniami; wykrywanie nieaktualnego zapisu w innej karcie blokuje zwykły zapis, lecz nie gwarantuje atomowej synchronizacji równoczesnych zapisów. Historia nie jest certyfikatem opanowania.
 - Wyniki całkowite sprawdzane dokładnie; dla pozostałych liczb tolerancja ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie. Trzy poziomy nie oznaczają trzech niezależnych metod w każdej rodzinie.
-- Wszystkie 35 tematów ma 140 ocenianych kroków; są to ustalone przykłady, nie losowane ścieżki prowadzone. Laboratorium Giffena jeszcze nie istnieje. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
+- Wszystkie 35 tematów ma 140 ocenianych kroków; są to ustalone przykłady, nie losowane ścieżki prowadzone. Laboratorium Giffena ilustruje mechanizm przy dodatkowym twardym ograniczeniu żywieniowym; nie jest ogólnym modelem preferencji. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
 - Rozdziały dodatkowe mają rozwiniętą teorię i generatory; wymagają dalszej niezależnej recenzji oraz dodatkowych rodzin. Quizy metody, scenariuszy i fiszek nie podnoszą mastery. W tematach o małej liczbie różnych zadań pełne opanowanie nie jest jeszcze osiągalne.
 - Zakres nie stanowi gwarancji kompletności oficjalnego egzaminu.
 
@@ -43,7 +43,7 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 
 Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów liczbowych i teoretycznych). Prowadzenie nadal liczy się jako nauka z pomocą, nie jako samodzielny sukces. Pełny audyt źródeł i rozbudowa rodzin zadań pozostają otwarte.
 
-## Aktualizacja 0.5 — etap 2 (kandydat)
+## Historia: aktualizacja 0.5 — etap 2
 
 - 70 rodzin ćwiczeń (52 wcześniejsze + 18 nowych), dodatkowe przypadki wiążących i niewiążących cen urzędowych, jednostkowej elastyczności, punktowej elastyczności, kosztów i dobrobytu. Nie oznacza to 70 odrębnych metod na każdym poziomie.
 - 35 tematów, 146 sekcji teorii (71 podstawowych + 75 uzupełniających), 140 prowadzonych kroków, 15 laboratoriów.
@@ -54,3 +54,7 @@ Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów l
 ## Zarządzanie — kurs 1.0
 
 31 lekcji w siedmiu modułach wykładowych, 62 autorskie pytania ABCD z wyjaśnieniami, fiszki, wyszukiwarka, powtórki ostatnich błędów, test do 20 pytań z kluczem po zakończeniu, 7 pytań otwartych i 3 uproszczone laboratoria (wąskie gardło, rozpiętość/zasięg, kontrola wadliwości i kosztów). Osobny klucz localStorage `economics-management-v1` nie modyfikuje zapisów mikroekonomii. Pytania są stałe, kolejność i odpowiedzi losowane; powtórki nie mają jeszcze harmonogramu SRS ani eksportu/importu. Źródła: wykłady 1–7, sylabus, teoria ćwiczeń 1–6, wybrane treści rozdziałów 3–4 książki o kulturze. Nie publikujemy plików źródłowych, nazw uczelni ani danych prowadzącego. Symulacje są autorskie, nie są wiernymi kopiami gier zajęciowych. Kurs wymaga dalszej recenzji dydaktycznej.
+
+## Aktualizacja 0.6/0.8 — laboratoria, egzaminy, słownik i wykresy
+
+Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micro-labs.js`, `micro-assessment.js`, `micro-glossary.js`, `micro-draw.js` są osobnymi modułami. Zarządzanie zachowuje oddzielne postępy. Nie zmieniano hostingu, kluczy zapisu ani istniejących danych. Pełny audyt wizualny, merytoryczny, PWA i rozszerzenie generatorów pozostają otwarte. Wersja nie jest wydaniem 1.0.
