@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
 const server=http.createServer((req,res)=>{
- const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/course-content.js','/extra-practice.js','/management-content.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
+ const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/micro-glossary.js','/micro-draw.js','/course-content.js','/extra-practice.js','/management-content.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
  if(!file){res.writeHead(404);res.end();return}
  res.setHeader('content-type',file.endsWith('.js')?'text/javascript; charset=utf-8':file.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8');res.end(fs.readFileSync(path.join(root,file)));
 });
@@ -37,9 +37,12 @@ const server=http.createServer((req,res)=>{
  const inputs=page.locator('#examform input,#examform select');assert.equal(await inputs.count(),vals.length);
  for(let i=0;i<vals.length;i++){const el=inputs.nth(i);if(await el.evaluate(e=>e.tagName)==='SELECT')await el.selectOption({label:vals[i]});else await el.fill(vals[i])}
  await click('#examform button[type=submit]');await has('10/10');
+ await click('#nav [data-mode=drawGraph]');for(const opt of ['demand','supply','budget','equilibrium','ppf','shift']){await page.locator('#drawType').selectOption(opt);assert.equal(await page.locator('#drawReveal').isEnabled(),false);await page.locator('#drawX').fill('0');await page.locator('#drawY').fill('0');await click('#drawSet');await click('#drawCheck');assert.equal(await page.locator('#drawReveal').isEnabled(),true);await click('#drawReveal');await has('Wzorzec')}
+ await page.locator('#drawType').selectOption('demand');const svg=page.locator('#drawChart svg');await svg.scrollIntoViewIfNeeded();const point=await svg.evaluate(e=>{const p=new DOMPoint(53,262).matrixTransform(e.getScreenCTM());return {x:p.x,y:p.y}});await page.mouse.click(point.x,point.y);assert.equal(await page.locator('#drawX').inputValue(),'0');assert.equal(await page.locator('#drawY').inputValue(),'0');
+ await click('#nav [data-mode=glossary]');await page.locator('#glossSearch').fill('deadweight loss');await has('Strata dobrobytu');await page.locator('#glossSearch').fill('nieosiagaln');await has('Punkt nieosiągalny');
  await click('#nav [data-mode=examCenter]');await page.locator('#assessKind').selectOption('theory');await click('#assessStart');assert.equal(await page.locator('#assessForm select').count(),5);assert.equal(await page.locator('#assessKey').count(),0);await page.evaluate(()=>{window.print=()=>{window.__printed=document.getElementById('printSheet').innerText}});await click('#assessPrint');assert.ok((await page.evaluate(()=>window.__printed)).includes('zestaw treningowy'));assert.ok(!(await page.evaluate(()=>window.__printed)).includes('klucz odpowiedzi'));await click('#assessForm button[type=submit]');await has('0/5');await click('#assessKey');assert.ok((await page.evaluate(()=>window.__printed)).includes('klucz odpowiedzi'));
  await page.reload();await click('#nav [data-mode=stats]');await has('10/10');await has('Z pomocą');assert.equal(await page.locator('#backupExport').isVisible(),true);assert.equal(await page.locator('#backupImport').isVisible(),true);
- for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const mode of ['home','compendium','learn','guide','lab','graphs','examCenter','stats']){await click('#nav [data-mode='+mode+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'overflow '+width+' '+mode)}}
+ for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const mode of ['home','compendium','learn','guide','lab','graphs','drawGraph','examCenter','glossary','stats']){await click('#nav [data-mode='+mode+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'overflow '+width+' '+mode)}}
  await page.setViewportSize({width:1280,height:800});
  const microState=await page.evaluate(()=>localStorage.getItem('economics-focus-v1'));
  await click('#management');await has('Zarządzanie od podstaw');assert.equal(await page.locator('#management').getAttribute('aria-pressed'),'true');

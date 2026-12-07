@@ -29,7 +29,7 @@ const ECON_CONTENT = {
         "alokacja — rozdział zasobów",
         "rzadkość — ograniczone zasoby wobec potrzeb",
         "ceteris paribus — pozostałe czynniki niezmienne",
-        "poziom życia — przybliżony miernik dochodu na mieszkańca"
+        "poziom życia — warunki materialne i pozamaterialne; dochód na mieszkańca jest jedynie przybliżonym miernikiem"
       ]
     },
     "systems": {
@@ -462,7 +462,7 @@ const ECON_CONTENT = {
       "terms": [
         "UK/MU — użyteczność krańcowa",
         "UC/TU — użyteczność całkowita",
-        "przechodniość — spójność porządku preferencji"
+        "przechodniość — jeżeli A jest preferowane względem B, a B względem C, to A jest preferowane względem C"
       ]
     },
     "optimum": {
@@ -568,7 +568,7 @@ const ECON_CONTENT = {
         "Nie stosuj jednej sumy algebraicznej na całej dziedzinie bez sprawdzenia nieujemności ilości."
       ],
       "terms": [
-        "Giffen — silny przeciwny efekt dochodowy",
+        "Giffen — dobro niższego rzędu, dla którego efekt dochodowy wzrostu ceny przeważa nad przeciwnym efektem substytucyjnym",
         "Veblen — prestiż i cena",
         "popyt rynkowy — suma ilości przy wspólnej cenie"
       ]
