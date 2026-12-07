@@ -82,3 +82,6 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 - ECO-009: 110 fiszek, 60 pytań sytuacyjnych + 12 metod + 15 pytań rozdziałów. Powtórka nieznanych fiszek w ramach sesji.
 - ECO-017: początkowa adaptacja trudności sesji na podstawie samodzielnych rozwiązań i etapu powtórki.
 - 25 grup asercji sprawdzonych w JS. Właściwe CI i browser pozostają bramkami akceptacji. Wdrożenie 0.5 etapu 1 zachowano na main do akceptacji kandydata.
+
+## ECO-015 — rozszerzenie laboratoriów
+Kandydat: 29 modeli (15 wcześniejszych + 14 nowych); niezależne testy modeli i kontrola zakresów współrzędnych. Giffen jest przykładem z twardym ograniczeniem żywieniowym; nie ogólną funkcją użyteczności. Pełny audyt wizualny nadal wymagany.
