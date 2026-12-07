@@ -24,3 +24,5 @@ test('content asset and subject modes are wired into the page',()=>{
  assert.ok(html.includes('src="course-content.js"'));assert.ok(html.includes('id="micro"'));assert.ok(html.includes('id="macro"'));
  assert.ok(html.includes('function compendium()'));assert.ok(html.includes('function flash()'));assert.ok(html.includes('function quizMode('));
 });
+
+test('expanded sections cover every textbook chapter',()=>{assert.deepEqual(Object.keys(c.extensionDetails).sort(),c.extension.map(l=>l[0]).sort());for(const sections of Object.values(c.extensionDetails)){assert.equal(sections.length,5);assert.ok(sections.every(x=>x[0]&&x[1]));}assert.equal(Object.values(c.extensionDetails).flat().length,75);});
