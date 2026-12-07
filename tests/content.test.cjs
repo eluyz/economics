@@ -10,15 +10,15 @@ test('core content is mapped to every existing lesson',()=>{
  assert.equal(ls.length,20);
  assert.deepEqual(Object.keys(c.core).sort(),ls.map(l=>l[0]).sort());
  for(const l of Object.values(c.core)){assert.ok(l.goal);assert.ok(l.sections.length>=3);assert.equal(l.case.length,2);assert.ok(l.terms.every(t=>t.includes(' — ')));}
- assert.equal(Object.values(c.core).flatMap(l=>l.terms).length,60);
+ assert.equal(Object.values(c.core).flatMap(l=>l.terms).length,68);
 });
 test('extension chapters and questions have unique ids and valid answer keys',()=>{
  assert.equal(c.extension.length,15);
  assert.equal(new Set(c.extension.map(l=>l[0])).size,c.extension.length);
  for(const l of c.extension){assert.ok(l[3]&&l[4]&&l[5]&&l[8]);assert.ok(l[7]>=0&&l[7]<l[6].length);}
- for(const q of c.scenarios){assert.ok(c.core[q[0]]);assert.ok(q[3]>=0&&q[3]<q[2].length);}
+ for(const q of c.scenarios){assert.ok(c.core[q[0]]||c.extension.some(l=>l[0]===q[0]));assert.ok(q[3]>=0&&q[3]<q[2].length);}
  for(const m of c.methods){assert.ok(c.core[m[1]]&&m[2]);}
- assert.equal(c.methods.length,12);assert.equal(c.scenarios.length,25);
+ assert.equal(c.methods.length,12);assert.equal(c.scenarios.length,60);
 });
 test('content asset and subject modes are wired into the page',()=>{
  assert.ok(html.includes('src="course-content.js"'));assert.ok(html.includes('id="micro"'));assert.ok(html.includes('id="macro"'));
@@ -36,3 +36,5 @@ test('guided lessons cover all 35 topics and answer choices are valid',()=>{
  assert.equal(g.effects[1][1]+g.effects[2][1],g.effects[3][1]);
  assert.equal(6*4,3*8);assert.equal(8*1.5+3*4,24);assert.equal(8*3+3*8,48);assert.equal(8*1.5+3*4,24);
 });
+
+test('all 110 flashcards have usable terms and definitions',()=>{assert.deepEqual(Object.keys(c.extensionTerms).sort(),c.extension.map(l=>l[0]).sort());const cards=[...Object.values(c.core).flatMap(l=>l.terms),...Object.values(c.extensionTerms).flat()];assert.equal(cards.length,110);for(const t of cards){const parts=t.split(' — ');assert.ok(parts.length>=2&&parts.every(x=>x.trim()));}});
