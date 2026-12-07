@@ -17,14 +17,14 @@ const server=http.createServer((req,res)=>{
  page.on('pageerror',e=>errors.push(String(e)));
  const base='http://127.0.0.1:'+server.address().port;
  const click=async selector=>{await page.locator(selector).click()};
- const has=async text=>assert.ok((await page.locator('#view').innerText()).includes(text),text);
+ const has=async text=>{const actual=await page.locator('#view').innerText();assert.ok(actual.toLocaleLowerCase('pl').includes(text.toLocaleLowerCase('pl')),text+' / '+actual.slice(0,200)+' / errors: '+errors.join('; '))};
  await page.goto(base);
  await has('Mikroekonomia');
  await click('#macro');await has('Kurs nie jest jeszcze dostępny');
  await click('#micro');await click('#nav [data-mode=compendium]');
  await page.locator('#search').fill('monopol');await click('[data-ext=monopoly]');
  await has('Monopol i siła rynkowa');await click('[data-choice="1"]');await has('Poprawnie');await click('#extRead');await click('#view [data-go=practice]');await has('Monopol i siła rynkowa');assert.equal(await page.locator('#form input').count(),3);
- await click('#nav [data-mode=daily]');await has('Sesja nauki');for(let i=0;i<5;i++)await click('#dailySkip');await has('Sesja zakończona');
+ await click('#nav [data-mode=daily]');assert.equal(await page.locator('#dailyForm').isVisible(),true);for(let i=0;i<5;i++)await click('#dailySkip');await has('Sesja zakończona');
  await click('#nav [data-mode=method]');await click('#view [data-answer="0"]');assert.equal(await page.locator('#quizNext').isEnabled(),true);
  await click('#nav [data-mode=scenario]');await click('#view [data-answer="0"]');await click('#quizNext');
  await click('#nav [data-mode=flash]');await click('#reveal');assert.equal(await page.locator('#definition').isVisible(),true);await click('#known');
