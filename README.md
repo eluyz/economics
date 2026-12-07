@@ -14,7 +14,7 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 - 20 krótkich lekcji: podstawy ekonomii, GMP, rynek i ceny urzędowe, elastyczności, konsument.
 - Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. Zmieniane parametry w zadaniach liczbowych; pytania teoretyczne są na razie stałe lub mają niewiele wariantów.
-- 5 laboratoriów: GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych.
+- 8 laboratoriów: GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa i podatek.
 - Karta B i generowane testy 5 zadań / 10 pkt; klucz po zakończeniu.
 - Ściąga i lokalne postępy. Przeczytanie lekcji, odpowiedzi z pomocą i samodzielny sukces są rozdzielone. Powtórki 1/3/7/14 dni; kolejne sukcesy przed terminem nie przyspieszają cyklu.
 
@@ -29,6 +29,6 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 ## Ograniczenia MVP
 
 - Tylko język polski, bez kont i synchronizacji między urządzeniami; wiele kart może nadpisać zapis. Historia nie jest certyfikatem opanowania.
-- Tolerancja liczb ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie.
-- Tryb krok po kroku odsłania etapy, ale nie ocenia każdego etapu oddzielnie. Laboratoria nie obejmują jeszcze interaktywnych krzywych obojętności, efektów dochodowych, Giffena i podatków.
+- Wyniki całkowite sprawdzane dokładnie; dla pozostałych liczb tolerancja ±0,005; wyniki i punktacja treningowe. Warianty nie są niezależnie recenzowane indywidualnie.
+- 9 głównych tematów ma 31 ocenianych etapów obliczeń; pozostałe korzystają z odsłaniania rozwiązania. Laboratorium Giffena jeszcze nie istnieje. Modele konsumenta U=X·Y dotyczą dóbr podzielnych normalnych; nie przedstawiają wszystkich preferencji.
 - Zakres nie stanowi gwarancji kompletności oficjalnego egzaminu.
