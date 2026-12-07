@@ -1,4 +1,4 @@
-/* Autorskie opracowanie wykładów 1–4; extension i extensionDetails = uzupełnienie ogólnopodręcznikowe, nie oficjalny zakres. */
+/* Autorskie opracowanie W1–W4; rozszerzenia podręcznikowe są oznaczone osobno. */
 const ECON_CONTENT = {
   "core": {
     "basics": {
@@ -15,6 +15,10 @@ const ECON_CONTENT = {
         [
           "Ceteris paribus",
           "Zmieniamy jeden czynnik, pozostałe traktujemy jako stałe. To założenie modelu, a nie twierdzenie, że inne czynniki nie istnieją."
+        ],
+        [
+          "Dochód i podział dochodu",
+          "W wykładzie 1 rozróżniono dochód mieszkańca, dochód narodowy oraz podział dochodu między jednostki i grupy. Dochód na mieszkańca jest jedynie przybliżonym miernikiem poziomu życia: średnia nie pokazuje rozkładu dochodów. Przykład autorski: łączny dochód 100 tys. zł dla 10 osób daje średnio 10 tys. zł na osobę, niezależnie od tego, jak nierówno rozdzielono tę kwotę."
         ]
       ],
       "case": [
@@ -24,7 +28,8 @@ const ECON_CONTENT = {
       "terms": [
         "alokacja — rozdział zasobów",
         "rzadkość — ograniczone zasoby wobec potrzeb",
-        "ceteris paribus — pozostałe czynniki niezmienne"
+        "ceteris paribus — pozostałe czynniki niezmienne",
+        "poziom życia — przybliżony miernik dochodu na mieszkańca"
       ]
     },
     "systems": {
@@ -45,6 +50,10 @@ const ECON_CONTENT = {
         [
           "Mikro a makro",
           "Cena pszenicy na konkretnym rynku to przykład mikro. PKB, ogólny poziom cen i bezrobocie w gospodarce to makro. PKB mierzy wartość produkcji finalnej w gospodarce w okresie."
+        ],
+        [
+          "Modele, prawa behawioralne i ekonomiczne",
+          "Wykład 1 opisuje model jako świadome uproszczenie rzeczywistości. Prawo behawioralne dotyczy przewidywanej reakcji zachowania na bodźce; prawo ekonomiczne ujmuje zależność między zjawiskami w określonych warunkach. Teoria wymaga weryfikacji z danymi. Nie traktuj modelu jako wiernego opisu każdego indywidualnego przypadku."
         ]
       ],
       "case": [
@@ -54,7 +63,8 @@ const ECON_CONTENT = {
       "terms": [
         "ekonomia pozytywna — opis i wyjaśnianie",
         "normatywna — sądy i zalecenia",
-        "dochód narodowy — agregat dochodów (uproszczenie wykładowe)"
+        "dochód narodowy — agregat dochodów (uproszczenie wykładowe)",
+        "model ekonomiczny — świadome uproszczenie rzeczywistości"
       ]
     },
     "productivity": {
@@ -157,6 +167,10 @@ const ECON_CONTENT = {
         [
           "Statyka porównawcza",
           "D↑: P↑ Q↑; D↓: P↓ Q↓; S↑: P↓ Q↑; S↓: P↑ Q↓, jeżeli druga krzywa stała. Przy dwóch jednoczesnych przesunięciach jeden wynik może być niejednoznaczny."
+        ],
+        [
+          "Przesunięcie podaży a regulacja",
+          "Wykład 2 rozróżnia regulacje wpływające na warunki produkcji (mogą przesuwać podaż) od bezpośrednich ograniczeń ceny. Dla wzrostu kosztów przy niezmienionym popycie typowa podaż przesuwa się w lewo; dla spadku kosztów w prawo. Cena urzędowa nie musi przesuwać żadnej krzywej: może ograniczać dopuszczalną cenę."
         ]
       ],
       "case": [
@@ -235,6 +249,10 @@ const ECON_CONTENT = {
         [
           "Determinanty",
           "Dostępność substytutów, udział dobra w budżecie, potrzeba, czas na dostosowanie. Elastyczność popytu na jedną markę może być większa niż popytu całej branży. Na liniowej krzywej popytu elastyczność punktowa zmienia się mimo stałego nachylenia."
+        ],
+        [
+          "Rolnik a cały rynek zboża",
+          "Wykład 3 przeciwstawia stosunkowo nieelastyczny popyt rynkowy na zboże doskonale elastycznemu popytowi na produkt pojedynczego cenobiorcy w modelu konkurencji doskonałej. Jeden rolnik nie zmienia ceny rynkowej własną niewielką sprzedażą; nie wynika z tego, że łączny popyt na zboże jest doskonale elastyczny."
         ]
       ],
       "case": [
@@ -244,7 +262,9 @@ const ECON_CONTENT = {
       "terms": [
         "Ep — elastyczność cenowa",
         "|Ep| — wartość bezwzględna",
-        "Δ — wartość końcowa minus początkowa"
+        "Δ — wartość końcowa minus początkowa",
+        "cenobiorca — podmiot przyjmujący cenę rynkową",
+        "popyt doskonale elastyczny — pozioma krzywa popytu w określonym zakresie"
       ]
     },
     "arc": {
@@ -313,6 +333,10 @@ const ECON_CONTENT = {
         [
           "Struktura wydatków",
           "Przy stałych cenach i rosnącym dochodzie udział wydatków na dobra o EI<1 spada lokalnie; na dobra luksusowe rośnie. Klasyfikacja zależy od konsumenta i zakresu dochodu."
+        ],
+        [
+          "Dochód i optymalny koszyk",
+          "Ścieżka wzrostu dochodu łączy optima przy stałych cenach i zmiennym dochodzie. Krzywa Engla pokazuje ilość jednego dobra w zależności od dochodu (autorskie rozszerzenie terminologiczne). Dla U=X·Y przy stałych Px i Py optymalne X=I/(2Px), Y=I/(2Py); oba dobra są normalne w tym modelu."
         ]
       ],
       "case": [
@@ -322,7 +346,8 @@ const ECON_CONTENT = {
       "terms": [
         "EI — elastyczność dochodowa",
         "I — dochód",
-        "dobro niższego rzędu — popyt maleje ze wzrostem dochodu"
+        "dobro niższego rzędu — popyt maleje ze wzrostem dochodu",
+        "krzywa Engla — zależność ilości dobra od dochodu przy stałych cenach"
       ]
     },
     "cross": {
@@ -339,6 +364,10 @@ const ECON_CONTENT = {
         [
           "Efekty",
           "W modelu konsumenta reakcja na cenę innego dobra może zależeć od siły efektu substytucyjnego i dochodowego. Dodatni znak nie musi być symetryczny co do wartości po zamianie X i Y."
+        ],
+        [
+          "Efekty dla drugiego dobra",
+          "Wykład 4, slajdy 33–37: przy wzroście ceny X w przedstawionym modelu dwóch dóbr efekt substytucyjny zwiększa zapotrzebowanie na Y, a spadek realnego dochodu zmniejsza je, jeżeli Y jest normalne. Gdy substytucja jest słaba, a efekt dochodowy silny, reakcja netto Y może być ujemna. Przy bliższych substytutach i słabym efekcie dochodowym może być dodatnia. Znak netto zależy od sytuacji."
         ]
       ],
       "case": [
@@ -348,7 +377,8 @@ const ECON_CONTENT = {
       "terms": [
         "EXY — elastyczność mieszana",
         "X — dobro, którego popyt badamy",
-        "Y — dobro, którego cena się zmienia"
+        "Y — dobro, którego cena się zmienia",
+        "efekt netto — suma efektu substytucyjnego i dochodowego"
       ]
     },
     "supply": {
@@ -365,6 +395,10 @@ const ECON_CONTENT = {
         [
           "Podatek jednostkowy",
           "Pc−Ps=t. Pc to cena płacona przez kupującego, Ps otrzymywana przez sprzedawcę netto, t podatek od jednostki. Przy konkurencji mniej elastyczna strona ponosi większy ciężar; formalny podatnik nie przesądza o podziale."
+        ],
+        [
+          "Zmiana popytu przy różnej elastyczności podaży",
+          "Przy niezmienionej krzywej podaży wzrost popytu podnosi cenę i (z wyjątkiem pionowej podaży) ilość. Pionowa podaż oznacza dostosowanie przez cenę, pozioma — przez ilość przy stałej cenie w rozważanym zakresie. Czas na inwestycje w moce produkcyjne może zwiększać elastyczność podaży."
         ]
       ],
       "case": [
@@ -374,7 +408,8 @@ const ECON_CONTENT = {
       "terms": [
         "Es — elastyczność podaży",
         "Pc/Ps — ceny nabywcy/sprzedawcy",
-        "t — podatek na sztukę"
+        "t — podatek na sztukę",
+        "podaż sztywna — pionowa krzywa podaży, Es=0"
       ]
     },
     "budget": {
@@ -400,7 +435,8 @@ const ECON_CONTENT = {
       "terms": [
         "I — dochód",
         "Px, Py — ceny",
-        "koszyk — kombinacja ilości dóbr"
+        "koszyk — kombinacja ilości dóbr",
+        "linia budżetowa — koszyki wyczerpujące dostępny dochód"
       ]
     },
     "utility": {
@@ -1099,6 +1135,386 @@ const ECON_CONTENT = {
       ],
       0,
       "Ilość nie zmienia się w odpowiedzi na cenę."
+    ],
+    [
+      "basics",
+      "Dochód łączny 120 tys. zł przypada na 12 osób. Średni dochód?",
+      [
+        "10 tys. zł",
+        "12 tys. zł",
+        "120 tys. zł"
+      ],
+      0,
+      "120/12=10 tys. zł. Średnia nie mówi o rozkładzie."
+    ],
+    [
+      "systems",
+      "Model ekonomiczny jest:",
+      [
+        "Świadomym uproszczeniem rzeczywistości",
+        "Dokładną kopią każdej sytuacji",
+        "Zawsze sądem normatywnym"
+      ],
+      0,
+      "Model izoluje wybrane zależności."
+    ],
+    [
+      "market",
+      "Qd=100−2P. P=0 oznacza:",
+      [
+        "Qd=100 w modelu",
+        "Qd=0 zawsze",
+        "Pewną sprzedaż 100 sztuk"
+      ],
+      0,
+      "Zapotrzebowanie nie jest gwarantowaną sprzedażą."
+    ],
+    [
+      "market",
+      "Qd=100−2P. Jaka jest cena graniczna?",
+      [
+        "0 zł",
+        "50 zł",
+        "100 zł"
+      ],
+      1,
+      "0=100−2P."
+    ],
+    [
+      "shifts",
+      "Drożeje dobro komplementarne, pozostałe czynniki stałe.",
+      [
+        "D w lewo",
+        "D w prawo",
+        "Ruch po S"
+      ],
+      0,
+      "Popyt na analizowane dobro maleje."
+    ],
+    [
+      "shifts",
+      "Popyt i podaż rosną jednocześnie.",
+      [
+        "Q rośnie, P niejednoznaczna",
+        "P rośnie na pewno",
+        "Q maleje"
+      ],
+      0,
+      "Oba przesunięcia zwiększają ilość, wpływ na cenę jest przeciwny."
+    ],
+    [
+      "equilibrium",
+      "Przy cenie 20 zł Qd=60, Qs=10. Co występuje?",
+      [
+        "Nadwyżka 50",
+        "Niedobór 50",
+        "Niedobór 70"
+      ],
+      1,
+      "60−10=50."
+    ],
+    [
+      "controls",
+      "Cena minimalna dokładnie równa P*.",
+      [
+        "Nie zmienia wyniku równowagi",
+        "Tworzy nadwyżkę zawsze",
+        "Tworzy niedobór zawsze"
+      ],
+      0,
+      "Równowaga pozostaje dopuszczalna."
+    ],
+    [
+      "controls",
+      "Cena maksymalna poniżej P*. Czy sama regulacja przesuwa D?",
+      [
+        "Nie",
+        "Tak zawsze"
+      ],
+      0,
+      "Ogranicza cenę, nie musi zmieniać funkcji popytu."
+    ],
+    [
+      "price",
+      "Na liniowym popycie nachylenie jest stałe. Czy Ep jest stałe?",
+      [
+        "Tak",
+        "Nie"
+      ],
+      1,
+      "Ep zależy również od P/Q."
+    ],
+    [
+      "price",
+      "Pojedynczy cenobiorca na konkurencyjnym rynku zboża ma w modelu popyt:",
+      [
+        "Doskonale elastyczny",
+        "Pionowy",
+        "Taki sam jak całego rynku"
+      ],
+      0,
+      "Firma przyjmuje cenę rynkową."
+    ],
+    [
+      "arc",
+      "Odwrócenie punktów w metodzie łukowej:",
+      [
+        "Nie zmienia wyniku",
+        "Zmienia tylko znak E",
+        "Zawsze daje zero"
+      ],
+      0,
+      "Oba przyrosty zmieniają znak."
+    ],
+    [
+      "revenue",
+      "Cena wzrasta, łukowa elastyczność wynosi −1.",
+      [
+        "Utarg równy",
+        "Utarg rośnie",
+        "Utarg maleje"
+      ],
+      0,
+      "Przy dwóch punktach i Eł=−1 iloczyny P·Q są równe."
+    ],
+    [
+      "income",
+      "EI=0. Co mówi wynik?",
+      [
+        "Brak reakcji na badaną zmianę dochodu",
+        "Dobro zawsze Giffena",
+        "Dobro luksusowe"
+      ],
+      0,
+      "Nie klasyfikuj go jako luksusowego."
+    ],
+    [
+      "cross",
+      "EXY=0 oznacza:",
+      [
+        "Brak zaobserwowanej reakcji w badanym zakresie",
+        "Pewne komplementy",
+        "Pewne substytuty"
+      ],
+      0,
+      "Zerowy wynik nie dowodzi niezależności w każdym zakresie."
+    ],
+    [
+      "cross",
+      "Efekt substytucyjny na Y: +2, dochodowy: −5.",
+      [
+        "Netto −3",
+        "Netto +7",
+        "Netto +3"
+      ],
+      0,
+      "2−5=−3."
+    ],
+    [
+      "supply",
+      "Pionowa krzywa podaży. Wzrost popytu powoduje:",
+      [
+        "Wzrost ceny, ilość stała",
+        "Wzrost ilości, cena stała",
+        "Spadek ceny"
+      ],
+      0,
+      "Ilość oferowana jest stała."
+    ],
+    [
+      "supply",
+      "Pozioma podaż w analizowanym zakresie. Wzrost popytu?",
+      [
+        "Większa ilość przy tej samej cenie",
+        "Wyższa cena przy stałej ilości",
+        "Zawsze brak transakcji"
+      ],
+      0,
+      "Doskonale elastyczna podaż dostosowuje ilość."
+    ],
+    [
+      "budget",
+      "I=18, Px=2, Py=4. Koszyk (4;3) kosztuje:",
+      [
+        "20 zł, niedostępny",
+        "18 zł, dostępny",
+        "14 zł, dostępny"
+      ],
+      0,
+      "8+12=20>18."
+    ],
+    [
+      "utility",
+      "UK trzeciej sztuki jest 8, UC dwóch sztuk 28. UC trzech?",
+      [
+        "36",
+        "20",
+        "8"
+      ],
+      0,
+      "28+8=36."
+    ],
+    [
+      "optimum",
+      "Dwa dostępne koszyki mają identyczną najwyższą UC.",
+      [
+        "Oba są optymalne",
+        "Tylko droższy",
+        "Tylko tańszy zawsze"
+      ],
+      0,
+      "Maksymalna użyteczność może być osiągnięta w kilku koszykach."
+    ],
+    [
+      "indifference",
+      "U=X·Y. Koszyki (3;4) i (2;6).",
+      [
+        "Ta sama użyteczność",
+        "Ten sam koszt przy dowolnych cenach",
+        "Różna użyteczność"
+      ],
+      0,
+      "3·4=2·6=12."
+    ],
+    [
+      "effects",
+      "Efekt substytucyjny −3, dochodowy +1. Netto?",
+      [
+        "−2",
+        "−4",
+        "+4"
+      ],
+      0,
+      "−3+1=−2."
+    ],
+    [
+      "giffen",
+      "Cena spada, ale maleje ekskluzywność produktu. Czy ceteris paribus zachowano?",
+      [
+        "Nie",
+        "Tak zawsze"
+      ],
+      0,
+      "W modelu Veblena zmieniła się postrzegana cecha dobra."
+    ],
+    [
+      "producer",
+      "Podwajamy wszystkie nakłady, Q rośnie trzykrotnie.",
+      [
+        "Rosnące przychody skali",
+        "Malejące przychody skali",
+        "Stałe przychody skali"
+      ],
+      0,
+      "3Q>2Q."
+    ],
+    [
+      "costs",
+      "Q=0. Czy ATC=TC/Q jest zdefiniowane?",
+      [
+        "Nie",
+        "Tak, równe zero"
+      ],
+      0,
+      "Nie dzielimy przez zero."
+    ],
+    [
+      "profit",
+      "TR=300, TC=360. Zysk?",
+      [
+        "−60",
+        "60",
+        "660"
+      ],
+      0,
+      "300−360=−60."
+    ],
+    [
+      "competition",
+      "P=AVC minimum w standardowym krótkim okresie.",
+      [
+        "Obojętność między zawieszeniem i produkcją w punkcie minimum",
+        "Firma musi produkować z dodatnim zyskiem",
+        "Zysk zawsze równy zero"
+      ],
+      0,
+      "Przychód pokrywa koszty zmienne, ale niekoniecznie stałe."
+    ],
+    [
+      "monopoly",
+      "Po znalezieniu Q z MR=MC cenę odczytujemy z:",
+      [
+        "Popytu",
+        "MR",
+        "FC"
+      ],
+      0,
+      "MR nie jest ceną przy malejącym popycie."
+    ],
+    [
+      "welfare",
+      "Wpływy podatkowe to w standardowym rachunku dobrobytu:",
+      [
+        "Transfer",
+        "Zawsze w całości strata dobrobytu",
+        "Zysk monopolu"
+      ],
+      0,
+      "DWL dotyczy utraconej nadwyżki."
+    ],
+    [
+      "externalities",
+      "Dobra wspólne w typowym ujęciu są:",
+      [
+        "Rywalizacyjne i trudno wykluczalne",
+        "Nierywalizacyjne i zawsze prywatne",
+        "Zawsze bez kosztu"
+      ],
+      0,
+      "Zużycie przez jedną osobę ogranicza zasób dla innych."
+    ],
+    [
+      "information",
+      "Ubezpieczyciel nie zna typu klienta przed umową.",
+      [
+        "Selekcja negatywna",
+        "Pokusa nadużycia",
+        "Koszt krańcowy"
+      ],
+      0,
+      "Ukryty typ przed zawarciem umowy."
+    ],
+    [
+      "trade",
+      "A ma większą produkcję obu dóbr. Czy B może mieć przewagę komparatywną?",
+      [
+        "Tak",
+        "Nie"
+      ],
+      0,
+      "Liczą się relatywne koszty alternatywne."
+    ],
+    [
+      "risk",
+      "Wartość oczekiwana loterii jest:",
+      [
+        "Średnią ważoną możliwych wyników",
+        "Gwarantowaną wypłatą",
+        "Największą możliwą wygraną"
+      ],
+      0,
+      "Wagi to prawdopodobieństwa."
+    ],
+    [
+      "behavior",
+      "Początkowa cena wpływa na dalszą ocenę produktu.",
+      [
+        "Kotwiczenie",
+        "Izokwanta",
+        "Doskonała konkurencja"
+      ],
+      0,
+      "Pierwsza liczba staje się punktem odniesienia."
     ]
   ],
   "extensionDetails": {
@@ -1431,6 +1847,80 @@ const ECON_CONTENT = {
         "Pułapka",
         "Nie każda odmienna decyzja jest błędem poznawczym. Kontekst, preferencje i informacje mogą uzasadniać różnice."
       ]
+    ]
+  },
+  "extensionTerms": {
+    "producer": [
+      "AP — produkt przeciętny: Q/L",
+      "MP — produkt krańcowy: przyrost produkcji na jednostkę dodatkowego nakładu",
+      "przychody skali — reakcja Q na proporcjonalną zmianę wszystkich nakładów"
+    ],
+    "isoquant": [
+      "izokwanta — kombinacje nakładów o tej samej produkcji",
+      "izokoszta — kombinacje nakładów o tym samym koszcie",
+      "MRTS — krańcowa stopa technicznej substytucji"
+    ],
+    "costs": [
+      "FC — koszty stałe",
+      "VC — koszty zmienne",
+      "TC — koszty całkowite: FC+VC",
+      "ATC — przeciętny koszt całkowity",
+      "MC — koszt krańcowy",
+      "AVC — przeciętny koszt zmienny"
+    ],
+    "profit": [
+      "MR — przychód krańcowy",
+      "zysk ekonomiczny — TR−TC z uwzględnieniem kosztów alternatywnych"
+    ],
+    "competition": [
+      "cenobiorca — firma nie wpływająca na cenę rynkową",
+      "próg zawieszenia — minimum AVC w standardowym modelu krótkiego okresu"
+    ],
+    "monopoly": [
+      "monopol — struktura rynku z jednym sprzedawcą w zdefiniowanym rynku",
+      "strata dobrobytu — utrata łącznej nadwyżki"
+    ],
+    "oligopoly": [
+      "Nash — profil wzajemnych najlepszych odpowiedzi",
+      "Cournot — konkurencja ilościowa",
+      "Bertrand — konkurencja cenowa"
+    ],
+    "moncomp": [
+      "konkurencja monopolistyczna — wiele firm, zróżnicowany produkt i względnie swobodne wejście"
+    ],
+    "welfare": [
+      "CS — nadwyżka konsumenta",
+      "PS — nadwyżka producenta",
+      "DWL — strata dobrobytu"
+    ],
+    "externalities": [
+      "MEC — krańcowy koszt zewnętrzny",
+      "MSC — krańcowy koszt społeczny",
+      "dobro publiczne — niewykluczalne i nierywalizacyjne"
+    ],
+    "information": [
+      "selekcja negatywna — ukryty typ przed umową",
+      "pokusa nadużycia — ukryte działanie po umowie",
+      "screening — mechanizm ujawniania ukrytej informacji"
+    ],
+    "factors": [
+      "VMP — wartość produktu krańcowego przy cenobiorcy",
+      "MRP — krańcowy przychód z nakładu"
+    ],
+    "trade": [
+      "przewaga absolutna — większa produktywność",
+      "przewaga komparatywna — niższy koszt alternatywny"
+    ],
+    "risk": [
+      "EV — wartość oczekiwana",
+      "EU — oczekiwana użyteczność",
+      "CE — ekwiwalent pewności",
+      "premia za ryzyko — EV−CE"
+    ],
+    "behavior": [
+      "ramowanie — wpływ opisu równoważnych sytuacji",
+      "kotwiczenie — wpływ informacji początkowej",
+      "awersja do strat — większa waga straty względem punktu odniesienia niż równego zysku"
     ]
   }
 };

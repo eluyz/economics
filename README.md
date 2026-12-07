@@ -12,11 +12,11 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 ## Nauka
 
-- 20 rozbudowanych lekcji (64 sekcje) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
-- Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 52 rodziny bazowe i alternatywne (20 podstawowych + 17 dodatkowych + 15 rozszerzających); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: popyt, równowaga, GMP, budżet.
+- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
+- Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: popyt, równowaga, GMP, budżet.
 - 15 laboratoriów (w tym 7 nowych modeli): GMP, popyt/podaż, elastyczność łukowa, budżet, optimum dóbr niepodzielnych, krzywe obojętności, dekompozycja Hicksa, podatek, maksymalizacja utargu, dobrobyt, produkcja, koszty, monopol, preferencje i GMP z technologią.
 - Karta B i generowane testy 5 zadań / 10 pkt; klucz po zakończeniu.
-- 12 pytań wyboru metody, 25 pytań sytuacyjnych, 60 fiszek definicyjnych, dziennik błędów i podstawowe dowody opanowania różnych wariantów.
+- 12 pytań wyboru metody, 60 pytań sytuacyjnych, 110 fiszek definicyjnych, dziennik błędów i podstawowe dowody opanowania różnych wariantów.
 - Ściąga i lokalne postępy. Przeczytanie lekcji, odpowiedzi z pomocą i samodzielny sukces są rozdzielone. Powtórki 1/3/7/14 dni, następnie 30 dni; kolejne sukcesy przed terminem nie przyspieszają cyklu. Sesja 5 zadań według zaległości i postępów. Eksport/import kopii JSON z walidacją i potwierdzeniem zastąpienia danych.
 
 ## Kontrola
@@ -42,6 +42,14 @@ Testy silnika sprawdzają wzorcowe przypadki, walidację, warianty i podstawowe 
 ## Aktualizacja dydaktyczna 0.5 (etap 1)
 
 Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów liczbowych i teoretycznych). Prowadzenie nadal liczy się jako nauka z pomocą, nie jako samodzielny sukces. Pełny audyt źródeł i rozbudowa rodzin zadań pozostają otwarte.
+
+## Aktualizacja 0.5 — etap 2 (kandydat)
+
+- 70 rodzin ćwiczeń (52 wcześniejsze + 18 nowych), dodatkowe przypadki wiążących i niewiążących cen urzędowych, jednostkowej elastyczności, punktowej elastyczności, kosztów i dobrobytu. Nie oznacza to 70 odrębnych metod na każdym poziomie.
+- 35 tematów, 146 sekcji teorii (71 podstawowych + 75 uzupełniających), 140 prowadzonych kroków, 15 laboratoriów.
+- 110 kart definicyjnych i powtórka nieznanych w sesji; 60 scenariuszy, 12 pytań wyboru metody i 15 pytań rozdziałów rozszerzających (87 łącznie).
+- Adaptacja sesji do trzech ustawień trudności na podstawie historii. Wciąż nie każdy generator ma trzy jakościowo odmienne metody.
+- Raport: [ECO-AUDIT-001](docs/ECO-AUDIT-001.md). Niezależny audyt pełnej zawartości i skrajnych parametrów wszystkich wykresów pozostaje otwarty. Bez zmiany schematu danych postępu ani hostingu.
 
 ## Zarządzanie — kurs 1.0
 

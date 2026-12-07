@@ -75,3 +75,10 @@ M05–M08 to rozszerzenie z wiedzy ogólnopodręcznikowej, a nie deklaracja zakr
 ## Aktualizacja 0.5 — etap 1 (2026-12-07)
 - ECO-003: 26 nowych przykładów prowadzonych, 109 nowych ocenianych kroków, łącznie 35 tematów i 140 kroków. Obsługa pytań wyboru i liczbowych. Zachowano dziewięć dotychczasowych ścieżek.
 - Prowadzenie zawsze jest dowodem pracy z pomocą; przykłady nie są losowane. Testy pokrycia i Playwright wszystkich ścieżek dodane. Audyt źródłowy, rozbudowa generatorów, niezależna ocena dydaktyczna i końcowy release pozostają otwarte.
+
+## Aktualizacja 0.5 — etap 2 (kandydat, 2026-12-07)
+- ECO-AUDIT-001: [raport cząstkowy](ECO-AUDIT-001.md). Ponownie odczytano materiały W1–W4; 7 nowych sekcji teorii. Nie jest to ukończony audyt wszystkich slajdów i wykresów.
+- ECO-006: 70 rodzin (18 nowych), 3 ustawienia poziomu; pełna jakościowa różnorodność poziomów nadal otwarta.
+- ECO-009: 110 fiszek, 60 pytań sytuacyjnych + 12 metod + 15 pytań rozdziałów. Powtórka nieznanych fiszek w ramach sesji.
+- ECO-017: początkowa adaptacja trudności sesji na podstawie samodzielnych rozwiązań i etapu powtórki.
+- 25 grup asercji sprawdzonych w JS. Właściwe CI i browser pozostają bramkami akceptacji. Wdrożenie 0.5 etapu 1 zachowano na main do akceptacji kandydata.
