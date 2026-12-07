@@ -88,3 +88,6 @@ Kandydat: 29 modeli (15 wcześniejszych + 14 nowych); niezależne testy modeli i
 
 ## ECO-021 / egzaminowanie
 Kandydat: centrum egzaminacyjne (5/10/20 zadań, poprawa tematów błędów, zakres/dział, teoria/obliczenia, klucz po zakończeniu, druk pytań i klucza osobno). Karta B zachowana. Wyniki treningowe, nie oficjalne egzaminy. Licznik czasu w planie.
+
+## Słownik PL/EN
+Kandydat: 207 odrębnych haseł PL/EN z definicjami i odnośnikami do wszystkich 35 tematów. Fiszki wykorzystują nowy słownik (zastępują poprzedni bank 110 kart; dawne definicje pozostają w lekcjach). Nie jest to pełne tłumaczenie interfejsu ani kursu.
