@@ -58,3 +58,7 @@ Wszystkie 35 tematów otrzymało prowadzone przykłady (140 ocenianych etapów l
 ## Aktualizacja 0.6/0.8 — laboratoria, egzaminy, słownik i wykresy
 
 Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micro-labs.js`, `micro-assessment.js`, `micro-glossary.js`, `micro-draw.js` są osobnymi modułami. Zarządzanie zachowuje oddzielne postępy. Nie zmieniano hostingu, kluczy zapisu ani istniejących danych. Pełny audyt wizualny, merytoryczny, PWA i rozszerzenie generatorów pozostają otwarte. Wersja nie jest wydaniem 1.0.
+
+## Zarządzanie — kurs 2.0
+
+56 lekcji w siedmiu modułach, 159 sekcji teorii, 221 fiszek (w tym 62 zachowane karty poprzedniej wersji), 112 pytań ABCD, 63 pytania otwarte i 12 laboratoriów. Lekcje mają podsekcje, przykład, rozróżnienia, słownik i pytanie do samodzielnego przypomnienia. Tryb czytania ukrywa nawigację przedmiotową i boczną; ostatnia lekcja zapisywana lokalnie. Fiszki można filtrować po module/lekcji, wybrać wielkość sesji i wrócić do kart znanych lub wymagających powtórki. Istniejące ID lekcji, pytań i 62 kart zachowano. Klucz postępów bez zmian. Nowe laboratoria: koszt skali, produktywność, Lean push/pull, macierz decyzji, wartość oczekiwana, Vroom, Yerkes–Dodson, siatka kierownicza, budżet kontroli. Każdy model zawiera założenia i ograniczenia; symulacje nie są kopiami ćwiczeń. Rozszerzenia podręcznikowe są oznaczone. Brak kont i synchronizacji, kalendarza powtórek oraz gwarancji kompletności egzaminacyjnej.

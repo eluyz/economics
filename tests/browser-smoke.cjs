@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
 const server=http.createServer((req,res)=>{
- const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/micro-glossary.js','/micro-draw.js','/course-content.js','/extra-practice.js','/management-content.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
+ const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/micro-glossary.js','/micro-draw.js','/course-content.js','/extra-practice.js','/management-content.js','/management-labs.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
  if(!file){res.writeHead(404);res.end();return}
  res.setHeader('content-type',file.endsWith('.js')?'text/javascript; charset=utf-8':file.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8');res.end(fs.readFileSync(path.join(root,file)));
 });
@@ -46,19 +46,21 @@ const server=http.createServer((req,res)=>{
  await page.setViewportSize({width:1280,height:800});
  const microState=await page.evaluate(()=>localStorage.getItem('economics-focus-v1'));
  await click('#management');await has('Zarządzanie od podstaw');assert.equal(await page.locator('#management').getAttribute('aria-pressed'),'true');
- await click('#managementSidebar [data-mgmt-topic=org]');await has('Organizacja i zasoby');await click('#mgRead');
+ await click('#managementSidebar [data-mgmt-topic=org]');await has('Organizacja i zasoby');await click('#mgFocus');assert.equal(await page.locator('#nav').isVisible(),false);await click('#mgFocus');assert.equal(await page.locator('#nav').isVisible(),true);await click('#mgRead');
  await click('#mgTopicPractice');await click('#mgStart');
  for(let i=0;i<2;i++){const text=await page.locator('#view h3').innerText();const wrong=text.includes('atrybutowym')?'Konkretny podmiot':'Rzeczowy';await page.locator('[data-mg-answer]').filter({hasText:wrong}).click();await has('Niepoprawnie');await click('#mgNext')}
  await has('Wynik: 0/2');await click('#nav [data-mgmt-mode=review]');await has('Powtórka błędów');
  for(let i=0;i<2;i++){const text=await page.locator('#view h3').innerText();const correct=text.includes('atrybutowym')?'Cecha zorganizowania':'Informacyjny';await page.locator('[data-mg-answer]').filter({hasText:correct}).click();await has('Poprawnie');await click('#mgNext')}await has('Wynik: 2/2');
  await click('#nav [data-mgmt-mode=review]');await has('Nie ma jeszcze błędnych');
  await click('#nav [data-mgmt-mode=compendium]');await page.locator('#mgSearch').fill('Herzberg');await click('#mgResults [data-mgmt-topic=herzberg]');await has('Higiena');
- await click('#nav [data-mgmt-mode=flash]');assert.equal(await page.locator('#mgDefinition').isVisible(),false);await click('#mgReveal');assert.equal(await page.locator('#mgDefinition').isVisible(),true);await click('#mgKnown');
- await click('#nav [data-mgmt-mode=open]');await has('Pytania otwarte');assert.equal(await page.locator('#view details').count(),7);
+ await click('#nav [data-mgmt-mode=flash]');await page.locator('#mgFlashFilter').selectOption('tps');await has('w zakresie 3');assert.equal(await page.locator('#mgDefinition').isVisible(),false);await click('#mgReveal');assert.equal(await page.locator('#mgDefinition').isVisible(),true);await click('#mgKnown');
+ await click('#nav [data-mgmt-mode=open]');await has('Pytania otwarte');assert.equal(await page.locator('#view details').count(),63);
  await click('#nav [data-mgmt-mode=cases]');await click('#mgLabForm button[type=submit]');await has('80.00 szt./h');await page.locator('#mgLab').selectOption('span');await click('#mgLabForm button[type=submit]');await has('15 osób');await page.locator('#mgLab').selectOption('defects');await click('#mgLabForm button[type=submit]');await has('200.00 zł');
+ for(const [lab,expected] of [['scale','15.00 zł'],['productivity','23.75'],['pull','produkcja 35'],['matrix','wariant A'],['risk','4800.00 zł'],['expectancy','0.400'],['arousal','jednostki umowne'],['managergrid','(9, 9)'],['controlbudget','3500.00 zł']]){await page.locator('#mgLab').selectOption(lab);await click('#mgLabForm button[type=submit]');await has(expected);if(['arousal','managergrid'].includes(lab))assert.equal(await page.locator('#mgLabResult svg').count(),1)}
+ await page.locator('#mgLab').selectOption('productivity');await page.locator('#mgLab1').fill('101');await click('#mgLabForm button[type=submit]');await has('nie może przekraczać');
  await click('#nav [data-mgmt-mode=exam]');await page.locator('#mgFilter').selectOption('all');await click('#mgStart');
  for(let i=0;i<20;i++){await click('[data-mg-answer="0"]');assert.equal(await page.locator('[data-mg-answer].correct').count(),0);await click('#mgNext')}await has('/20');
- await page.reload();await click('#management');await click('#nav [data-mgmt-mode=stats]');await has('1/31');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('economics-management-v1')).exams.length),1);
+ await page.reload();await click('#management');await has('Herzberg');await click('#nav [data-mgmt-mode=stats]');await has('1/56');assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('economics-management-v1')).exams.length),1);
  for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const m of ['home','learn','practice','flash','exam','cases','open','compendium','stats']){await click('#nav [data-mgmt-mode='+m+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'management overflow '+width+' '+m)}}
  await click('#macro');await has('Kurs nie jest jeszcze dostępny');assert.equal(await page.locator('#managementSidebar').isVisible(),false);await click('#micro');await has('Mikroekonomia');assert.equal(await page.locator('#management').getAttribute('aria-pressed'),'false');assert.equal(await page.evaluate(()=>localStorage.getItem('economics-focus-v1')),microState);
  assert.deepEqual(errors,[]);console.log('PASS: navigation, subject switch, compendium, quizzes, guided steps, fifteen labs, daily session, supplementary exercises, card B, persistence and mobile widths');
