@@ -1,4 +1,4 @@
-/* Autorskie opracowanie wykładów 1–4; extension = uzupełnienie ogólnopodręcznikowe, nie oficjalny zakres. */
+/* Autorskie opracowanie wykładów 1–4; extension i extensionDetails = uzupełnienie ogólnopodręcznikowe, nie oficjalny zakres. */
 const ECON_CONTENT = {
   "core": {
     "basics": {
@@ -1100,6 +1100,338 @@ const ECON_CONTENT = {
       0,
       "Ilość nie zmienia się w odpowiedzi na cenę."
     ]
-  ]
+  ],
+  "extensionDetails": {
+    "producer": [
+      [
+        "Nakłady i okres analizy",
+        "Praca L, kapitał K, ziemia i surowce są przykładami nakładów. Krótki okres nie oznacza określonej liczby miesięcy: co najmniej jeden nakład nie może być zmieniony. W długim okresie wszystkie nakłady są zmienne."
+      ],
+      [
+        "Produkt całkowity, przeciętny i krańcowy",
+        "TP=Q, AP_L=Q/L dla L>0, MP_L=ΔQ/ΔL przy stałych pozostałych nakładach; w modelu ciągłym MP_L=∂Q/∂L. Dodatni malejący MP oznacza wzrost Q z coraz mniejszymi przyrostami."
+      ],
+      [
+        "Przychody skali",
+        "Porównaj f(tL,tK) z t·f(L,K), t>1. Większa wartość: rosnące przychody skali, równa: stałe, mniejsza: malejące. To zmiana wszystkich nakładów, a nie jednej jednostki pracy."
+      ],
+      [
+        "Przykład",
+        "Q=L^0,5·K^0,5. Podwojenie obu nakładów podwaja Q; przychody skali są stałe. Przy stałym K kolejne przyrosty L dają coraz mniejszy produkt krańcowy."
+      ],
+      [
+        "Pułapka",
+        "Malejący MP nie dowodzi malejących przychodów skali. Porównuj wielkości z właściwą jednostką."
+      ]
+    ],
+    "isoquant": [
+      [
+        "Izokwanta",
+        "Dla Q=L·K i Q=12: kombinacje (2;6), (3;4), (6;2) dają jednakową produkcję. K=12/L, a MRTS=K/L jest dodatnią miarą rezygnacji z K na dodatkowe L."
+      ],
+      [
+        "Izokoszta",
+        "C=wL+rK, w i r dodatnie. Przecięcia osi to C/w oraz C/r. Wzrost w obraca izokosztę wokół przecięcia osi K, jeśli C i r są stałe."
+      ],
+      [
+        "Minimalizacja kosztu",
+        "W gładkim wewnętrznym optimum dla wypukłej izokwanty MRTS=w/r. Równocześnie trzeba spełnić warunek wymaganej produkcji. Przy doskonałych substytutach optimum może być narożne."
+      ],
+      [
+        "Przykład",
+        "Q=8, w=20, r=10. K/L=2 → K=2L. L·2L=8 → L=2, K=4. Koszt=20·2+10·4=80. Inny koszyk (1;8) kosztuje 100."
+      ],
+      [
+        "Pułapka",
+        "Izokwanta to ta sama produkcja, izokoszta to ten sam koszt. Nie zamieniaj ich."
+      ]
+    ],
+    "costs": [
+      [
+        "Koszt całkowity",
+        "FC nie zależy od produkcji w rozpatrywanym krótkim okresie; VC zmienia się z Q. TC=FC+VC. Koszty utopione są nieodwracalne i nie wpływają na decyzję o dalszym działaniu, jeśli nie można ich odzyskać."
+      ],
+      [
+        "Koszty przeciętne",
+        "AFC=FC/Q, AVC=VC/Q, ATC=AFC+AVC. Przy Q=0 ilorazy nie są zdefiniowane. AFC maleje wraz z Q, gdy FC>0."
+      ],
+      [
+        "Koszt krańcowy",
+        "MC=ΔTC/ΔQ lub dTC/dQ. Gdy FC jest stały, przyrost TC jest przyrostem VC. W gładkich krzywych MC przecina AVC i ATC w ich wewnętrznych minimach (jeśli takie istnieją)."
+      ],
+      [
+        "Przykład",
+        "TC=60+2Q+0,2Q². Dla Q=10: FC=60, VC=40, TC=100, AFC=6, AVC=4, ATC=10, MC=2+0,4·10=6 zł/szt."
+      ],
+      [
+        "Pułapka",
+        "MC nie oznacza kosztu przeciętnego. Koszt ekonomiczny obejmuje również utracone alternatywy."
+      ]
+    ],
+    "profit": [
+      [
+        "Cel przedsiębiorstwa",
+        "W modelu maksymalizacji zysku firma porównuje wszystkie dostępne decyzje o ilości. Zysk ekonomiczny π=TR−TC, a nie sam utarg. TR=P(Q)·Q przy sprzedaży całej ilości po jednej cenie."
+      ],
+      [
+        "Warunek krańcowy",
+        "MR=ΔTR/ΔQ lub dTR/dQ; MC analogicznie dla TC. W typowym maksimum wewnętrznym MR=MC, ale sam warunek równości nie wystarcza: sprawdzamy znak zmiany zysku i granice."
+      ],
+      [
+        "Koszt utopiony a decyzja",
+        "Jeśli koszt stały jest nieunikniony w krótkim okresie, porównujemy stratę przy produkcji ze stratą przy Q=0. Decyzja o zamknięciu w długim okresie może być inna."
+      ],
+      [
+        "Przykład",
+        "TR=12Q, TC=50+2Q+Q². MR=12, MC=2+2Q. 12=2+2Q → Q=5. TR=60, TC=85, π=−25. Przy Q=0 strata wynosi 50, więc produkcja ogranicza stratę."
+      ],
+      [
+        "Pułapka",
+        "Ujemny zysk nie oznacza automatycznie, że firma powinna natychmiast przestać produkować."
+      ]
+    ],
+    "competition": [
+      [
+        "Założenia",
+        "Dużo małych firm, jednorodny produkt, informacja i swoboda wejścia/wyjścia. Firma nie wpływa na rynkową cenę; jej krzywa popytu jest pozioma w cenie rynkowej."
+      ],
+      [
+        "Krótki okres",
+        "P=MR. Wewnętrzny wybór na rosnącym MC spełnia P=MC, o ile produkcja jest opłacalna w sensie pokrycia kosztów zmiennych. P<min AVC → zawieszenie; P=min AVC → w standardowym modelu obojętność."
+      ],
+      [
+        "Długi okres",
+        "Jeśli wszystkie koszty są możliwe do uniknięcia, firma potrzebuje pokrycia kosztów ekonomicznych. Wejście przy zyskach i wyjście przy stratach prowadzi w standardowym modelu do P=min ATC."
+      ],
+      [
+        "Przykład",
+        "P=10, Q=20, AVC=8, ATC=12. TR=200, VC=160, TC=240. Strata=40; nieprodukowanie przy FC=80 daje stratę 80. Produkcja jest lepsza w krótkim okresie."
+      ],
+      [
+        "Pułapka",
+        "Warunek P=MC nie wystarcza bez sprawdzenia opłacalności i właściwej gałęzi MC."
+      ]
+    ],
+    "monopoly": [
+      [
+        "Źródło siły rynkowej",
+        "Bariery wejścia, kontrola zasobów, korzyści skali, prawa wyłączne. Monopol nie oznacza braku jakiegokolwiek substytutu; istotna jest definicja rynku."
+      ],
+      [
+        "Popyt a MR",
+        "Dla P=a−bQ i b>0: TR=aQ−bQ², MR=a−2bQ. Monopolista jednolitej ceny musi obniżyć cenę na wszystkie sprzedawane jednostki, aby sprzedać więcej; MR<P przy Q>0."
+      ],
+      [
+        "Optimum i dobrobyt",
+        "Przy stałym MC=c<a: Qm=(a−c)/(2b), Pm=(a+c)/2. Konkurencyjne Qc=(a−c)/b. W modelu bez innych zawodności rynku strata dobrobytu to ½(Qc−Qm)(Pm−c)."
+      ],
+      [
+        "Przykład",
+        "P=100−Q, MC=20: Qm=40, Pm=60, Qc=80. Zysk przy FC=0 wynosi 1600; strata dobrobytu=½·40·40=800."
+      ],
+      [
+        "Pułapka",
+        "Po obliczeniu MR=MC cenę odczytaj z popytu, nie z MR."
+      ]
+    ],
+    "oligopoly": [
+      [
+        "Współzależność",
+        "Każda firma uwzględnia możliwe reakcje konkurentów. Strategia może określać cenę, ilość lub inną decyzję. Wypłata zależy od całego profilu strategii."
+      ],
+      [
+        "Najlepsza odpowiedź i Nash",
+        "Najlepsza odpowiedź maksymalizuje własną wypłatę przy strategii innych. Nash to profil wzajemnych najlepszych odpowiedzi. Strategia dominująca jest najlepsza niezależnie od decyzji rywala, ale nie każda gra ją ma."
+      ],
+      [
+        "Modele",
+        "Cournot: firmy wybierają ilości; Bertrand: ceny, przy różnych założeniach o produkcie, kosztach i zdolnościach produkcyjnych. Zmiana założeń zmienia wynik; nie ma jednej reguły dla każdego oligopolu."
+      ],
+      [
+        "Przykład",
+        "W grze wysokiej/niskiej ceny z wypłatami (4,4), (6,1), (1,6), (2,2), każda firma wybiera niską cenę: 6>4 i 2>1. Nash (2,2) nie maksymalizuje sumy wypłat, bo (4,4) daje 8."
+      ],
+      [
+        "Pułapka",
+        "Nash nie oznacza porozumienia ani najlepszej łącznej wypłaty."
+      ]
+    ],
+    "moncomp": [
+      [
+        "Różnicowanie produktu",
+        "Marka, jakość, lokalizacja i obsługa różnicują oferty. Firma ma malejący popyt, ale obecność substytutów ogranicza jej siłę cenową."
+      ],
+      [
+        "Krótki okres",
+        "W standardowym modelu wybór ilości MR=MC, cena z krzywej popytu. Możliwy zysk lub strata zależnie od ceny i ATC."
+      ],
+      [
+        "Długi okres",
+        "Swobodne wejście przesuwa popyt poszczególnej firmy. Przy standardowych założeniach P=ATC w optimum i zysk ekonomiczny jest zerowy, ale P>MC i ilość może być mniejsza niż przy min ATC."
+      ],
+      [
+        "Przykład",
+        "Kawiarnia sprzedaje 100 kaw po 12 zł, ATC=12 zł, MC=8 zł. Zysk ekonomiczny zero, ale cena jest powyżej MC: model nie jest konkurencją doskonałą."
+      ],
+      [
+        "Pułapka",
+        "Zysk ekonomiczny zero nie oznacza braku wynagrodzenia właściciela ani zerowego utargu."
+      ]
+    ],
+    "welfare": [
+      [
+        "Nadwyżka konsumenta",
+        "Różnica między gotowością do zapłaty a rzeczywistą ceną; obszar pod popytem i nad ceną dla sprzedanych jednostek."
+      ],
+      [
+        "Nadwyżka producenta",
+        "Różnica między ceną a krańcowym kosztem reprezentowanym przez krzywą podaży; w standardowym krótkim okresie PS=TR−VC, niekoniecznie zysk."
+      ],
+      [
+        "Podatek i subsydium",
+        "Podatek jednostkowy tworzy klin Pc−Ps=t. Łączna nadwyżka po podatku uwzględnia wpływy podatkowe; utracone transakcje powodują DWL. Subsydium tworzy przeciwny klin Ps−Pc=s, a koszt budżetowy odejmuje się od dobrobytu. Zakładamy brak efektów zewnętrznych."
+      ],
+      [
+        "Przykład",
+        "P=50−Q/2 i P=(Q+50)/3. P*=30, Q*=40. CS=½·40·20=400, PS=½·40·(30−50/3)=266,67. Łącznie 666,67."
+      ],
+      [
+        "Pułapka",
+        "Nie myl utraty dobrobytu z całym wpływem podatkowym: wpływ jest transferem, strata dotyczy utraconej nadwyżki."
+      ]
+    ],
+    "externalities": [
+      [
+        "Koszt i korzyść społeczna",
+        "MSC=MPC+MEC: koszt krańcowy społeczny to prywatny plus zewnętrzny. MSB=MPB+MEB dla korzyści. Przy optimum społecznym MSB=MSC w standardowym modelu."
+      ],
+      [
+        "Instrumenty",
+        "Podatek Pigou w wysokości krańcowej szkody przy optimum, regulacje, uprawnienia do emisji, negocjacje przy niskich kosztach transakcyjnych i dobrze określonych prawach. Rozwiązanie zależy od informacji i instytucji."
+      ],
+      [
+        "Dobra publiczne i wspólne",
+        "Czyste dobro publiczne jest niewykluczalne i nierywalizacyjne; problem gapowicza ogranicza dobrowolne finansowanie. Zasób wspólny jest rywalizacyjny, lecz trudny do wykluczenia; grozi nadmierne wykorzystanie."
+      ],
+      [
+        "Przykład",
+        "Popyt P=40−Q, MPC=10+Q, MEC=6. Prywatne optimum: 40−Q=10+Q → Q=15. Społeczne: 40−Q=16+Q → Q=12. Podatek 6 zł na sztukę osiąga Q=12 w tym modelu."
+      ],
+      [
+        "Pułapka",
+        "Dobro publiczne nie oznacza po prostu dobra dostarczanego przez państwo."
+      ]
+    ],
+    "information": [
+      [
+        "Selekcja negatywna",
+        "Ukryty typ lub jakość przed transakcją. Kupujący nie może łatwo odróżnić ofert wysokiej i niskiej jakości; cena może wypierać dobre oferty."
+      ],
+      [
+        "Pokusa nadużycia",
+        "Po zawarciu umowy działanie jest trudne do obserwacji, a część konsekwencji ponosi inna strona. Zmienia to bodźce do działania."
+      ],
+      [
+        "Mechanizmy",
+        "Sygnały (np. wiarygodna gwarancja), screening (np. różne warianty umowy), udział własny, monitoring, kontrakty motywacyjne. Mają koszty i nie gwarantują usunięcia asymetrii."
+      ],
+      [
+        "Przykład",
+        "Ubezpieczyciel nie zna poziomu ryzyka klienta przed umową: selekcja negatywna. Klient po podpisaniu polisy mniej dba o zabezpieczenia: pokusa nadużycia."
+      ],
+      [
+        "Pułapka",
+        "Kluczowy jest moment i rodzaj ukrytej informacji: typ przed umową, działanie po umowie."
+      ]
+    ],
+    "factors": [
+      [
+        "Popyt pochodny",
+        "Praca i inne nakłady są potrzebne, aby wytwarzać dobra. Popyt na nakład zależy od produktywności krańcowej i wartości dodatkowej sprzedaży."
+      ],
+      [
+        "Decyzja o zatrudnieniu",
+        "Przy konkurencji na rynku produktu VMP_L=P·MP_L, a ogólniej MRP_L=MR·MP_L. Jeśli firma jest cenobiorcą na rynku pracy, w wewnętrznym optimum MRP_L=w (przy odpowiednich warunkach)."
+      ],
+      [
+        "Płaca a dochody",
+        "Płace, renty i dochody z kapitału zależą od podaży i popytu, instytucji, kwalifikacji i siły negocjacyjnej. Prosty model konkurencyjny jest punktem odniesienia, nie pełnym opisem."
+      ],
+      [
+        "Przykład",
+        "P=5, MP_L=8 szt./h, w=30 zł/h. Dodatkowy przychód=40 zł, dodatkowy koszt pracy=30 zł, przyrost zysku=10 zł przy pozostałych warunkach stałych."
+      ],
+      [
+        "Pułapka",
+        "Przy sile rynkowej nie zastępuj MR ceną P bez uzasadnienia."
+      ]
+    ],
+    "trade": [
+      [
+        "Przewaga absolutna",
+        "Większa produkcja z tych samych zasobów albo mniejszy nakład do tej samej produkcji. Nie rozstrzyga jeszcze o specjalizacji."
+      ],
+      [
+        "Przewaga komparatywna",
+        "Niższy koszt alternatywny produkcji danego dobra. Dla liniowej GMP koszt X w Y to maks. Y/maks. X; koszt Y w X to odwrotność."
+      ],
+      [
+        "Warunki wymiany",
+        "Przy różnych kosztach alternatywnych relacja wymiany między nimi może pozwolić obu stronom uzyskać korzyść. Rozkład korzyści zależy od cen, kosztów handlu i instytucji."
+      ],
+      [
+        "Przykład",
+        "A: 10X albo 20Y, B: 10X albo 10Y. Koszt X: 2Y w A, 1Y w B. A ma niższy koszt Y (0,5X), B niższy koszt X. Przy 1X za 1,5Y wymiana może być korzystna dla obu."
+      ],
+      [
+        "Pułapka",
+        "Nie wyciągaj wniosków o kosztach alternatywnych z samej liczby wyprodukowanych sztuk."
+      ]
+    ],
+    "risk": [
+      [
+        "Ryzyko i niepewność",
+        "W modelu ryzyka przypisujemy prawdopodobieństwa możliwym wynikom. Przy niepewności takie prawdopodobieństwa mogą być nieznane lub trudne do oszacowania."
+      ],
+      [
+        "Wartość oczekiwana",
+        "EV=Σpᵢxᵢ, gdzie pᵢ≥0 i suma pᵢ=1. EV jest ważoną średnią, a nie gwarantowanym wynikiem pojedynczej próby."
+      ],
+      [
+        "Użyteczność oczekiwana",
+        "EU=Σpᵢu(xᵢ). Przy wklęsłej u i standardowych założeniach decydent niechętny ryzyku może preferować pewny EV. Ekwiwalent pewności CE spełnia u(CE)=EU; premia za ryzyko=EV−CE."
+      ],
+      [
+        "Przykład",
+        "50% szans na 100 zł i 50% na 0 zł. EV=50. Przy u(x)=√x: EU=0,5·10+0,5·0=5, CE=25, premia za ryzyko=25 zł."
+      ],
+      [
+        "Pułapka",
+        "Nie utożsamiaj oczekiwanej użyteczności z użytecznością wartości oczekiwanej."
+      ]
+    ],
+    "behavior": [
+      [
+        "Punkt odniesienia",
+        "Standardowe modele są użyteczne, ale decyzje mogą zależeć od sposobu prezentacji informacji, punktów odniesienia i ograniczeń uwagi."
+      ],
+      [
+        "Ramowanie, kotwiczenie, awersja do strat",
+        "Ramowanie: różne opisy równoważnych sytuacji wpływają na wybór. Kotwiczenie: początkowa informacja wpływa na późniejszą ocenę. Awersja do strat: strata względem odniesienia może mieć większą wagę niż równy zysk."
+      ],
+      [
+        "Bodźce i projektowanie decyzji",
+        "Opcje domyślne, uproszczenie informacji i przypomnienia mogą zmieniać wybory; ich ocena wymaga uwzględnienia autonomii, kosztów i empirycznych danych."
+      ],
+      [
+        "Przykład",
+        "Ten sam produkt przedstawiono jako kosztujący 100 zł zamiast wcześniej pokazanych 200 zł. Cena początkowa może zakotwiczyć ocenę, chociaż wartość produktu nie musi się zmienić."
+      ],
+      [
+        "Pułapka",
+        "Nie każda odmienna decyzja jest błędem poznawczym. Kontekst, preferencje i informacje mogą uzasadniać różnice."
+      ]
+    ]
+  }
 };
 if(typeof module!=="undefined") module.exports=ECON_CONTENT;
