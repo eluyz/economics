@@ -349,6 +349,18 @@ const MANAGEMENT_TOPICS = [
           "Hierarchia"
         ],
         "explanation": "Informacja o wyniku pozwala skorygować proces."
+      },
+      {
+        "id": "system-2",
+        "prompt": "Który element stanowi otoczenie bliższe?",
+        "answer": "Dostawca",
+        "options": [
+          "Dostawca",
+          "Inflacja w całej gospodarce",
+          "Ogólna polityka fiskalna",
+          "Globalny trend demograficzny"
+        ],
+        "explanation": "Dostawca jest bezpośrednio związany z działalnością organizacji."
       }
     ],
     "legacyRecall": false
@@ -422,6 +434,18 @@ const MANAGEMENT_TOPICS = [
           "Produkcja, marketing, księgowość"
         ],
         "explanation": "To obszary odpowiedzialności, nie lista funkcji."
+      },
+      {
+        "id": "drucker-2",
+        "prompt": "Na czym opiera się ocena w zarządzaniu przez cele?",
+        "answer": "Realizacji uzgodnionych celów",
+        "options": [
+          "Realizacji uzgodnionych celów",
+          "Liczbie wydanych poleceń",
+          "Liczbie szczebli",
+          "Czasie pracy bez względu na wynik"
+        ],
+        "explanation": "Rezultat jest oceniany wobec celu."
       }
     ],
     "legacyRecall": false
@@ -485,6 +509,18 @@ const MANAGEMENT_TOPICS = [
           "Nagradzania"
         ],
         "explanation": "Źródłem wpływu są kompetencje."
+      },
+      {
+        "id": "authority-2",
+        "prompt": "Władza nagradzania opiera się na:",
+        "answer": "Możliwości przyznawania korzyści",
+        "options": [
+          "Możliwości przyznawania korzyści",
+          "Wiedzy specjalistycznej",
+          "Identyfikacji z liderem",
+          "Możliwości stosowania sankcji"
+        ],
+        "explanation": "Źródłem wpływu jest przyznanie korzyści."
       }
     ],
     "legacyRecall": false
@@ -548,6 +584,18 @@ const MANAGEMENT_TOPICS = [
           "(1,9)"
         ],
         "explanation": "Obie osie osiągają wysoką wartość."
+      },
+      {
+        "id": "grid-2",
+        "prompt": "Które umiejętności dotyczą ujmowania firmy jako całości?",
+        "answer": "Koncepcyjne",
+        "options": [
+          "Koncepcyjne",
+          "Techniczne",
+          "Manualne",
+          "Wyłącznie interpersonalne"
+        ],
+        "explanation": "Koncepcyjne pozwalają dostrzec zależności systemowe."
       }
     ],
     "legacyRecall": false
@@ -621,6 +669,18 @@ const MANAGEMENT_TOPICS = [
           "Oceniać tylko szybkość działania"
         ],
         "explanation": "Nadzór pozwala wykryć błędy i ograniczyć ryzyko."
+      },
+      {
+        "id": "modern-2",
+        "prompt": "Według Byrne’a współczesna organizacja powinna akcentować:",
+        "answer": "Procesy, zespoły i potrzeby klientów",
+        "options": [
+          "Procesy, zespoły i potrzeby klientów",
+          "Wyłącznie pojedyncze zadania",
+          "Rozbudowę szczebli jako cel",
+          "Wyłącznie nagrody indywidualne"
+        ],
+        "explanation": "Cechy Byrne’a koncentrują się na całości procesu i współpracy."
       }
     ],
     "legacyRecall": false
@@ -1019,6 +1079,18 @@ const MANAGEMENT_TOPICS = [
           "20 zł"
         ],
         "explanation": "(1000 + 5 × 200) / 200 = 10."
+      },
+      {
+        "id": "scale-2",
+        "prompt": "Co może być skutkiem nadmiernej specjalizacji?",
+        "answer": "Większa potrzeba koordynacji",
+        "options": [
+          "Większa potrzeba koordynacji",
+          "Zanik kosztów stałych",
+          "Brak potrzeby kontroli",
+          "Automatyczna poprawa jakości"
+        ],
+        "explanation": "Wyspecjalizowane etapy wymagają synchronizacji."
       }
     ],
     "legacyRecall": false
@@ -1082,6 +1154,18 @@ const MANAGEMENT_TOPICS = [
           "Partiowanie"
         ],
         "explanation": "Jidoka pozwala reagować na nieprawidłowość u źródła."
+      },
+      {
+        "id": "tps-2",
+        "prompt": "Która praktyka odpowiada systemowi ssącemu?",
+        "answer": "Uzupełnianie po sygnale popytu",
+        "options": [
+          "Uzupełnianie po sygnale popytu",
+          "Produkcja maksymalnej partii bez sygnału",
+          "Stałe zwiększanie zapasów",
+          "Produkcja bez uwzględnienia odbiorcy"
+        ],
+        "explanation": "Popyt uruchamia uzupełnianie."
       }
     ],
     "legacyRecall": false
@@ -1145,6 +1229,18 @@ const MANAGEMENT_TOPICS = [
           "Pojęcia są synonimami"
         ],
         "explanation": "Samozarządzanie może istnieć w różnych formach."
+      },
+      {
+        "id": "teal-2",
+        "prompt": "Który element należy do wyróżników turkusu u Laloux?",
+        "answer": "Ewolucyjny cel",
+        "options": [
+          "Ewolucyjny cel",
+          "Jedność rozkazodawstwa",
+          "Akord indywidualny",
+          "Centralny plan produkcji"
+        ],
+        "explanation": "Laloux akcentuje samozarządzanie, pełnię i ewolucyjny cel."
       }
     ],
     "legacyRecall": false
@@ -1218,6 +1314,18 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie kulturowy"
         ],
         "explanation": "Modele ilościowe pozwalają porównywać warianty."
+      },
+      {
+        "id": "history-2",
+        "prompt": "Które podejście odrzuca jeden najlepszy sposób zarządzania?",
+        "answer": "Sytuacyjne",
+        "options": [
+          "Sytuacyjne",
+          "Uniwersalne",
+          "Wyłącznie klasyczne",
+          "Wyłącznie administracyjne"
+        ],
+        "explanation": "Rozwiązanie zależy od cech sytuacji."
       }
     ],
     "legacyRecall": false
@@ -1571,6 +1679,18 @@ const MANAGEMENT_TOPICS = [
           "W obu znaczeniach z definicji"
         ],
         "explanation": "Metodologiczna dotyczy sposobu wyboru."
+      },
+      {
+        "id": "rationality-2",
+        "prompt": "Co ocenia racjonalność rzeczowa?",
+        "answer": "Czy realizacja wariantu prowadzi do celu",
+        "options": [
+          "Czy realizacja wariantu prowadzi do celu",
+          "Wyłącznie liczbę informacji",
+          "Wyłącznie czas analizy",
+          "Formalny szczebel decydenta"
+        ],
+        "explanation": "Rzeczowa dotyczy wyniku względem celu."
       }
     ],
     "legacyRecall": false
@@ -1634,6 +1754,18 @@ const MANAGEMENT_TOPICS = [
           "Trafność"
         ],
         "explanation": "Legalność jest warunkiem zgodności działania z prawem."
+      },
+      {
+        "id": "criteria-2",
+        "prompt": "Które kryterium dotyczy dopasowania wariantu do warunków wykonania?",
+        "answer": "Łatwość realizacji",
+        "options": [
+          "Łatwość realizacji",
+          "Legalność",
+          "Szybkość",
+          "Trafność"
+        ],
+        "explanation": "Chodzi o wykonalność w danych warunkach."
       }
     ],
     "legacyRecall": false
@@ -1697,6 +1829,18 @@ const MANAGEMENT_TOPICS = [
           "Zakaz informacji zwrotnej"
         ],
         "explanation": "Przeglądy pozwalają dostosować cele do zmian."
+      },
+      {
+        "id": "goals-2",
+        "prompt": "Która funkcja celów umożliwia porównanie wyniku z oczekiwaniem?",
+        "answer": "Ocena i kontrola",
+        "options": [
+          "Ocena i kontrola",
+          "Wyłącznie integracja",
+          "Wyłącznie komunikacja",
+          "Wyłącznie podział pracy"
+        ],
+        "explanation": "Cel stanowi punkt odniesienia do oceny."
       }
     ],
     "legacyRecall": false
@@ -2085,6 +2229,18 @@ const MANAGEMENT_TOPICS = [
           "Właścicielskie"
         ],
         "explanation": "Sztab pełni funkcję doradczą."
+      },
+      {
+        "id": "design-rules-2",
+        "prompt": "Która zasada wymaga dopasowania zakresu decyzji do zadań?",
+        "answer": "Równowaga zadań, uprawnień i odpowiedzialności",
+        "options": [
+          "Równowaga zadań, uprawnień i odpowiedzialności",
+          "Maksymalna specjalizacja",
+          "Maksymalna liczba szczebli",
+          "Całkowita centralizacja"
+        ],
+        "explanation": "Odpowiedzialność wymaga odpowiednich możliwości działania."
       }
     ],
     "legacyRecall": false
@@ -2148,6 +2304,18 @@ const MANAGEMENT_TOPICS = [
           "Brak łączności z centrum"
         ],
         "explanation": "Stabilność może ułatwiać jednolite decyzje."
+      },
+      {
+        "id": "structure-context-2",
+        "prompt": "Przepisy określają limity samodzielnych decyzji oddziałów. To połączenie:",
+        "answer": "Formalizacji i decentralizacji",
+        "options": [
+          "Formalizacji i decentralizacji",
+          "Formalizacji i całkowitej centralizacji",
+          "Braku formalizacji i centralizacji",
+          "Braku odpowiedzialności i kontroli"
+        ],
+        "explanation": "Reguły mogą formalnie delegować uprawnienia."
       }
     ],
     "legacyRecall": false
@@ -2221,6 +2389,18 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie sztabowa"
         ],
         "explanation": "Dwa wymiary są charakterystyczne dla macierzy."
+      },
+      {
+        "id": "new-forms-2",
+        "prompt": "Co może być wadą dywizjonalizacji?",
+        "answer": "Powielanie funkcji w dywizjach",
+        "options": [
+          "Powielanie funkcji w dywizjach",
+          "Brak odpowiedzialności za produkty z definicji",
+          "Zawsze brak autonomii",
+          "Brak podziału organizacji"
+        ],
+        "explanation": "Dywizje mogą utrzymywać własne podobne funkcje."
       }
     ],
     "legacyRecall": false
@@ -2684,6 +2864,18 @@ const MANAGEMENT_TOPICS = [
           "Vroom"
         ],
         "explanation": "ERG dopuszcza powrót do większej wagi potrzeb niższych."
+      },
+      {
+        "id": "erg-2",
+        "prompt": "Który zestaw odpowiada McClellandowi?",
+        "answer": "Osiągnięcia, afiliacja, władza",
+        "options": [
+          "Osiągnięcia, afiliacja, władza",
+          "Egzystencja, relacje, rozwój",
+          "Higiena, motywatory, kara",
+          "Oczekiwanie, instrumentalność, wartościowość"
+        ],
+        "explanation": "To trzy nabyte potrzeby."
       }
     ],
     "legacyRecall": false
@@ -2747,6 +2939,18 @@ const MANAGEMENT_TOPICS = [
           "Potrzeba afiliacji"
         ],
         "explanation": "Problem dotyczy związku wyniku z nagrodą."
+      },
+      {
+        "id": "expectancy-2",
+        "prompt": "W uproszczonym modelu E × I × V, E=0,8, I=0,5, V=1. Wynik wynosi:",
+        "answer": "0,4",
+        "options": [
+          "0,4",
+          "0,8",
+          "0,5",
+          "1,3"
+        ],
+        "explanation": "0,8 × 0,5 × 1 = 0,4."
       }
     ],
     "legacyRecall": false
@@ -2820,6 +3024,18 @@ const MANAGEMENT_TOPICS = [
           "Zmiana nazwy stanowiska"
         ],
         "explanation": "Brak umiejętności wymaga rozwoju kompetencji."
+      },
+      {
+        "id": "reward-system-2",
+        "prompt": "Który przykład to nagroda niematerialna?",
+        "answer": "Uznanie za osiągnięcie",
+        "options": [
+          "Uznanie za osiągnięcie",
+          "Premia pieniężna",
+          "Voucher zakupowy",
+          "Samochód służbowy"
+        ],
+        "explanation": "Uznanie nie jest materialnym świadczeniem."
       }
     ],
     "legacyRecall": false
@@ -3098,6 +3314,18 @@ const MANAGEMENT_TOPICS = [
           "6 zamówień/h"
         ],
         "explanation": "120 / 6 = 20."
+      },
+      {
+        "id": "efficiency-2",
+        "prompt": "Zysk 20 tys. zł, przychody 200 tys. zł. Rentowność sprzedaży wynosi:",
+        "answer": "10%",
+        "options": [
+          "10%",
+          "20%",
+          "0,1%",
+          "100%"
+        ],
+        "explanation": "20/200 × 100% = 10%."
       }
     ],
     "legacyRecall": false
@@ -3171,6 +3399,18 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie wstępna"
         ],
         "explanation": "Przedmiotem jest strategia i jej cele."
+      },
+      {
+        "id": "strategic-control-2",
+        "prompt": "Które narzędzie jest podstawowym instrumentem badawczym kontroli strategicznej w tym ujęciu?",
+        "answer": "Analiza strategiczna",
+        "options": [
+          "Analiza strategiczna",
+          "Wyłącznie ewidencja czasu",
+          "Wyłącznie lista obecności",
+          "Wyłącznie pomiar liczby sztuk"
+        ],
+        "explanation": "Analiza strategiczna pozwala ocenić zasadność strategii."
       }
     ],
     "legacyRecall": false
@@ -3524,6 +3764,18 @@ const MANAGEMENT_TOPICS = [
           "Wartość księgowa"
         ],
         "explanation": "Rytuał jest powtarzalnym zachowaniem o znaczeniu symbolicznym."
+      },
+      {
+        "id": "culture-symbols-2",
+        "prompt": "Które podejście bada władzę i dominację w kulturze?",
+        "answer": "Krytyczne",
+        "options": [
+          "Krytyczne",
+          "Wyłącznie ilościowe",
+          "Wyłącznie techniczne",
+          "Wyłącznie klasyczne"
+        ],
+        "explanation": "Perspektywa krytyczna analizuje relacje władzy."
       }
     ],
     "legacyRecall": false
@@ -3597,6 +3849,18 @@ const MANAGEMENT_TOPICS = [
           "Władzy"
         ],
         "explanation": "Procedury i stanowiska są charakterystyczne dla kultury roli."
+      },
+      {
+        "id": "typologies-2",
+        "prompt": "Któremu typowi w macierzy Harrisona i Handy’ego odpowiada Zeus?",
+        "answer": "Władzy",
+        "options": [
+          "Władzy",
+          "Roli",
+          "Zadania",
+          "Osoby"
+        ],
+        "explanation": "Zeus reprezentuje kulturę władzy."
       }
     ],
     "legacyRecall": false
@@ -3670,6 +3934,18 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie formalny schemat"
         ],
         "explanation": "Normy poznaje się również w codziennym współdziałaniu."
+      },
+      {
+        "id": "socialization-2",
+        "prompt": "Który etap socjalizacji wiąże się z identyfikacją z kulturą?",
+        "answer": "Metamorfoza",
+        "options": [
+          "Metamorfoza",
+          "Przedwstępny",
+          "Wyłącznie selekcja",
+          "Wyłącznie kontakt rekrutacyjny"
+        ],
+        "explanation": "Metamorfoza dotyczy identyfikacji i wzmacniania wzorców."
       }
     ],
     "legacyRecall": false
@@ -3743,6 +4019,18 @@ const MANAGEMENT_TOPICS = [
           "Odrzucenie planu"
         ],
         "explanation": "Zamrożenie utrwala nowy sposób działania."
+      },
+      {
+        "id": "change-course-2",
+        "prompt": "Która strategia Gagliardiego oznacza stopniowe rozwijanie istniejących wzorców?",
+        "answer": "Ewolucja kulturowa",
+        "options": [
+          "Ewolucja kulturowa",
+          "Rewolucja kulturowa",
+          "Błędne koło",
+          "Zamrożenie struktury"
+        ],
+        "explanation": "Ewolucja wprowadza stopniowe zmiany."
       }
     ],
     "legacyRecall": false
@@ -3806,6 +4094,18 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie emocjonalny"
         ],
         "explanation": "Utrata pozycji i wpływu jest źródłem politycznym."
+      },
+      {
+        "id": "resistance-2",
+        "prompt": "Które działanie może ograniczyć opór wynikający z braku umiejętności?",
+        "answer": "Szkolenie i wsparcie",
+        "options": [
+          "Szkolenie i wsparcie",
+          "Ukrywanie informacji",
+          "Zwiększenie presji bez diagnozy",
+          "Ignorowanie zgłoszeń"
+        ],
+        "explanation": "Szkolenie odpowiada na brak kompetencji."
       }
     ],
     "legacyRecall": false
