@@ -33,3 +33,29 @@ test('income classifications include normal, inferior and luxury',()=>{
  const c=new Set(Array.from({length:70},(_,i)=>E.make('income',1,i+1).fields[1].answer));
  for(const x of ['Normalne podstawowe','Normalne proporcjonalne','Niższego rzędu','Luksusowe'])assert.ok(c.has(x));
 });
+
+
+test('integer answers are exact; rounded decimals and fractions work',()=>{
+ assert.equal(E.match('29.999',30),false);
+ assert.equal(E.match('30',30),true);
+ assert.equal(E.match('0,33',1/3),true);
+});
+test('tax incidence, market clearing and tax revenue for all slider combinations',()=>{
+ for(let b=1;b<=4;b++)for(let d=1;d<=5;d++)for(let t=0;t<=15;t++){
+  const z=E.tax(b,d,t);
+  assert.ok(z.q>0);
+  assert.ok(Math.abs(z.buyer-z.seller-t)<1e-8);
+  assert.ok(Math.abs(60+30*b-b*z.buyer-z.q)<1e-8);
+  assert.ok(Math.abs(60-30*d+d*z.seller-z.q)<1e-8);
+  assert.ok(Math.abs(z.revenue-t*z.q)<1e-8);
+ }
+});
+test('Hicks compensation retains utility and final budget clears',()=>{
+ for(let p=2;p<=6;p++){
+  const z=E.consumer(24,2,3,p);
+  assert.ok(Math.abs(z.B[0]*z.B[1]-z.u)<1e-8);
+  assert.ok(Math.abs(z.sub+z.income-z.total)<1e-8);
+  assert.ok(Math.abs(p*z.C[0]+3*z.C[1]-24)<1e-8);
+  assert.ok(Math.abs(p*z.B[0]+3*z.B[1]-z.comp)<1e-8);
+ }
+});
