@@ -34,6 +34,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Dane dostarczają informacji niezbędnej do decyzji."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Organizacja to ludzie współdziałający w uporządkowany sposób dla wspólnych celów. Zarządzanie obejmuje działania na zasobach ludzkich, finansowych, rzeczowych i informacyjnych, aby realizować cele sprawnie i skutecznie. Organizacja w znaczeniu rzeczowym to podmiot, czynnościowym — proces organizowania, a atrybutowym — cecha zorganizowania."
+      ],
+      [
+        "Trzy znaczenia organizacji",
+        "W znaczeniu rzeczowym organizacja jest określonym podmiotem (np. firma), w czynnościowym — procesem organizowania, a w atrybutowym — cechą zorganizowania. Zasoby obejmują ludzi, środki finansowe, rzeczy oraz informacje. Zasoby same nie tworzą wyniku: potrzebna jest koordynacja, cel i odpowiedzialność."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "org-f1",
+        "prompt": "Organizacja rzeczowa",
+        "answer": "Podmiot o określonych celach i strukturze.",
+        "explanation": ""
+      },
+      {
+        "id": "org-f2",
+        "prompt": "Organizacja czynnościowa",
+        "answer": "Proces porządkowania i koordynowania działań.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij trzy znaczenia organizacji na jednym przykładzie.",
+      "Firma jako podmiot, projektowanie jej pracy jako czynność, uporządkowanie jako cecha."
     ]
   },
   {
@@ -70,6 +98,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Rozdzielono proces na wyspecjalizowane czynności."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Skuteczność oznacza osiąganie zamierzonych celów, a sprawność — rozsądne wykorzystanie zasobów bez marnotrawstwa. Podział pracy rozdziela zadania na prostsze czynności; koncentracja łączy wyspecjalizowane komórki we współdziałający układ."
+      ],
+      [
+        "Ocena wyniku i nakładów",
+        "Rozróżnij skuteczność od oszczędności zasobów. Można osiągnąć cel, ponosząc nadmierne koszty, albo działać oszczędnie, lecz wytworzyć niepotrzebny rezultat. Podział pracy i koncentracja wspierają sprawność, jeśli przepływ między stanowiskami jest skoordynowany."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "eff-f1",
+        "prompt": "Skuteczność",
+        "answer": "Stopień osiągnięcia celu.",
+        "explanation": ""
+      },
+      {
+        "id": "eff-f2",
+        "prompt": "Koncentracja pracy",
+        "answer": "Skupianie podobnych czynności i zasobów.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Podaj przykład działania skutecznego, lecz mało sprawnego.",
+      "Cel osiągnięty, ale kosztem nadmiernego czasu, materiału lub pieniędzy."
     ]
   },
   {
@@ -106,6 +162,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Organizowanie ustala podział pracy i koordynację."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Współczesne funkcje: planowanie i decyzje, organizowanie, przewodzenie (kierowanie i motywowanie), kontrolowanie. Cykl działania zorganizowanego: ustalenie celu → zbadanie środków i metod → zgromadzenie zasobów → wykonanie → kontrola wyników."
+      ],
+      [
+        "Funkcje tworzą cykl",
+        "Planowanie wskazuje cel i sposób działania. Organizowanie rozdziela zadania i zasoby. Motywowanie wspiera gotowość ludzi do pracy. Kontrolowanie porównuje wynik z planem i inicjuje korekty. Klasyczny cykl Le Chateliera rozpoczyna się od celu, kończy kontrolą wyników i może prowadzić do kolejnego cyklu."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "functions-f1",
+        "prompt": "Organizowanie",
+        "answer": "Podział zadań, zasobów i koordynacja.",
+        "explanation": ""
+      },
+      {
+        "id": "functions-f2",
+        "prompt": "Kontrolowanie",
+        "answer": "Porównanie wyników z założeniami i korekta.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij, jak cztery funkcje wspierają się wzajemnie.",
+      "Cel → przydział zadań → zaangażowanie → pomiar i korekta planu."
     ]
   },
   {
@@ -142,6 +226,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Styl rzeczywisty zależy od aktualnych celów i warunków."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Styl potencjalny to preferowany sposób kierowania; rzeczywisty uwzględnia warunki. Style: autokratyczny, paternalistyczny, demokratyczny, leseferystyczny. Mintzberg: interpersonalne (reprezentant, przywódca, łącznik), informacyjne (obserwator, propagator, rzecznik), decyzyjne (przedsiębiorca, przeciwdziałający zakłóceniom, dysponent zasobów, negocjator). Umiejętności techniczne, społeczne, koncepcyjne; siatka Blake’a i Mouton łączy orientację na ludzi i zadania."
+      ],
+      [
+        "Style i role to różne wymiary",
+        "Styl autokratyczny akcentuje decyzję kierownika, paternalistyczny łączy jego dominację z opieką, demokratyczny angażuje grupę, leseferystyczny pozostawia dużą swobodę. Mintzberg opisuje role interpersonalne, informacyjne i decyzyjne, nie style kierowania. Kierownik może w różnych sytuacjach wykonywać wiele ról."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "manager-f1",
+        "prompt": "Role informacyjne Mintzberga",
+        "answer": "Obserwator, propagator informacji, rzecznik.",
+        "explanation": ""
+      },
+      {
+        "id": "manager-f2",
+        "prompt": "Styl demokratyczny",
+        "answer": "Udział zespołu w procesie podejmowania decyzji.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj trzy grupy ról Mintzberga.",
+      "Interpersonalne — relacje; informacyjne — informacje; decyzyjne — wybory i zasoby."
     ]
   },
   {
@@ -488,6 +600,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Dobór odnosi się do dopasowania elementów; działanie do ich synchronizacji."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Smith akcentował podział pracy i specjalizację. Taylor: naukowe badanie pracy, dobór i szkolenie pracowników, standaryzacja, rozdzielenie planowania i wykonania, bodźcowe wynagrodzenia. Adamiecki: prawa podziału, koncentracji i harmonii; chronometraż. Harmonia doboru dotyczy dopasowania możliwości stanowisk, harmonia działania — synchronizacji w czasie."
+      ],
+      [
+        "Praktyczne skutki naukowego zarządzania",
+        "Pomiar czasu i standard pracy pozwalają porównywać metody. Dobór i szkolenie pracowników umożliwiają realizację standardu. Taylor rozdzielał planowanie od wykonania, natomiast Adamiecki akcentował dopasowanie i synchronizację współpracujących elementów. Współczesna ocena musi uwzględnić również bezpieczeństwo, jakość i warunki pracy."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "taylor-f1",
+        "prompt": "Harmonia doboru",
+        "answer": "Dopasowanie zdolności elementów.",
+        "explanation": ""
+      },
+      {
+        "id": "taylor-f2",
+        "prompt": "Harmonia działania",
+        "answer": "Synchronizacja pracy elementów w czasie.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj Taylora i Adamieckiego.",
+      "Naukowe badanie i standaryzacja pracy kontra harmonizacja współdziałających elementów."
     ]
   },
   {
@@ -524,6 +664,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Fayol wymienia koordynowanie osobno."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Fayol wyróżniał planowanie, organizowanie, kierowanie, koordynowanie i kontrolowanie. Czternaście zasad: podział pracy, autorytet, dyscyplina, jedność rozkazodawstwa, jedność kierownictwa, podporządkowanie interesu osobistego ogółowi, wynagrodzenie, centralizacja, hierarchia, ład, sprawiedliwość, stabilizacja personelu, inicjatywa, harmonia zespołu (esprit de corps)."
+      ],
+      [
+        "Zasady i funkcje",
+        "Fayol analizował zarządzanie na poziomie całego przedsiębiorstwa. Jedność rozkazodawstwa dotyczy poleceń dla pracownika, jedność kierownictwa wspólnego celu i planu. Koordynowanie synchronizuje działania, dlatego w pięciu funkcjach Fayola występuje jako odrębna funkcja."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "fayol-f1",
+        "prompt": "Jedność rozkazodawstwa",
+        "answer": "Jeden przełożony wydaje polecenia podwładnemu.",
+        "explanation": ""
+      },
+      {
+        "id": "fayol-f2",
+        "prompt": "Jedność kierownictwa",
+        "answer": "Jeden plan i kierownictwo dla wspólnego celu.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj pięć funkcji Fayola z czterema współczesnymi.",
+      "Planowanie, organizowanie, kierowanie, koordynowanie, kontrolowanie; koordynowanie współcześnie zwykle nie jest odrębną funkcją."
     ]
   },
   {
@@ -560,6 +728,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Formalne reguły mogą utrudniać szybką adaptację."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Idealny typ biurokracji opiera się na formalnej hierarchii, jasno wyznaczonych kompetencjach, specjalizacji, bezosobowym stosowaniu reguł, kwalifikacjach przy naborze, ustalonych zasadach awansu i wynagrodzenia oraz dokumentowaniu działań. Zaletą jest przewidywalność, wadą może być sztywność."
+      ],
+      [
+        "Biurokracja jako idealny typ",
+        "Formalna hierarchia, kwalifikacje i bezosobowość reguł mają ograniczać arbitralność. Dokumentowanie ułatwia ciągłość działania i kontrolę. Wadą może być nadmierne przywiązanie do procedur mimo zmiany warunków. Idealny typ służy analizie, nie oznacza doskonałej organizacji."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "weber-f1",
+        "prompt": "Bezosobowość",
+        "answer": "Stosowanie reguł niezależnie od osobistych sympatii.",
+        "explanation": ""
+      },
+      {
+        "id": "weber-f2",
+        "prompt": "Idealny typ",
+        "answer": "Model analityczny uwydatniający charakterystyczne cechy.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Dlaczego Weber nie utożsamiał biurokracji z papierologią?",
+      "Formalne kompetencje, reguły i kwalifikacje zwiększają przewidywalność; sztywność jest możliwą wadą."
     ]
   },
   {
@@ -596,6 +792,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Rozwiązanie zależy od okoliczności."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Nurt behawioralny bada postawy, zachowania i grupy; Hawthorne/Mayo podkreśla relacje społeczne. Maslow bada potrzeby, McGregor założenia X i Y. Nurt ilościowy wykorzystuje modele matematyczne, efektywność i zarządzanie operacyjne. Systemowy traktuje organizację jako powiązaną całość: wejścia, transformacja, wyjścia i sprzężenie zwrotne. Sytuacyjny dobiera rozwiązanie do warunków."
+      ],
+      [
+        "Jak wybrać podejście",
+        "Problem monotonii można badać behawioralnie, rozkład pracy optymalizować ilościowo, przepływ między działami analizować systemowo. Podejście sytuacyjne pomaga zdecydować, które z tych metod pasują do danego otoczenia, technologii i pracowników. Wyniki badań Hawthorne nie dowodzą, że sama obserwacja zawsze podnosi wydajność."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "schools-f1",
+        "prompt": "Podejście systemowe",
+        "answer": "Organizacja jako powiązana całość.",
+        "explanation": ""
+      },
+      {
+        "id": "schools-f2",
+        "prompt": "Podejście sytuacyjne",
+        "answer": "Dobór rozwiązania do warunków.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj podejście systemowe i sytuacyjne.",
+      "Systemowe bada współzależności; sytuacyjne dobiera rozwiązanie do konkretnych warunków."
     ]
   },
   {
@@ -632,6 +856,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Najdłuższy czas cyklu (45 s) ogranicza przepustowość."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Prawo podziału pracy: specjalizacja może ograniczać nakłady. Prawo koncentracji: połączenie podobnych czynności ułatwia wykorzystanie zasobów. Prawo harmonii: dopasowanie i synchronizacja elementów. Prawo wzrastającej produkcji: koszt jednostkowy może maleć do optimum. Prawo przekory: układ reaguje na zakłócenie dążeniem do ograniczenia jego skutków."
+      ],
+      [
+        "Przepustowość i synchronizacja",
+        "Przy pracy potokowej o zdolności całego układu decyduje najwolniejszy etap. Dostosowanie zdolności produkcyjnych to harmonia doboru, ustalenie kolejności i czasu współpracy to harmonia działania. Poprawa etapu, który nie ogranicza przepływu, może jedynie zwiększyć zapasy przed ograniczeniem."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "laws-f1",
+        "prompt": "Wąskie gardło",
+        "answer": "Etap ograniczający przepustowość układu.",
+        "explanation": ""
+      },
+      {
+        "id": "laws-f2",
+        "prompt": "Prawo harmonii",
+        "answer": "Dopasowanie i synchronizacja współpracujących elementów.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij, dlaczego poprawa szybkiego stanowiska może nie zwiększyć przepustowości.",
+      "Najwolniejszy etap pozostaje ograniczeniem; szybszy etap może wytwarzać zapas."
     ]
   },
   {
@@ -916,6 +1168,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Cele są uszczegóławiane od ogólnych do konkretnych."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Planowanie to świadome określanie przyszłych celów i sposobów ich osiągania. Misja wyznacza kierunek i przesłanki istnienia. Cele strategiczne dotyczą całej organizacji, taktyczne przekładają strategię na działania jednostek, operacyjne dotyczą realizacji zadań. Plany powinny się wzajemnie wspierać."
+      ],
+      [
+        "Od misji do harmonogramu",
+        "Misja opisuje powód istnienia i ogólny kierunek, strategia określa priorytety i alokację zasobów, plany taktyczne przekładają strategię na działania jednostek, a operacyjne wyznaczają konkretne czynności. Horyzont jest pomocniczy: plan klasyfikujemy także według zakresu i poziomu odpowiedzialności."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "plans-f1",
+        "prompt": "Plan strategiczny",
+        "answer": "Priorytety i alokacja zasobów dla celów całej organizacji.",
+        "explanation": ""
+      },
+      {
+        "id": "plans-f2",
+        "prompt": "Plan taktyczny",
+        "answer": "Realizacja elementów strategii przez jednostki.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Zbuduj hierarchię planów dla poprawy obsługi klienta.",
+      "Misja, strategiczna poprawa jakości, taktyczny projekt działu, operacyjne zadania i mierniki."
     ]
   },
   {
@@ -952,6 +1232,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Jest to funkcja każdego menedżera, nie tylko zarządu."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Etapy: ustalenie celów, identyfikacja problemu, poszukiwanie alternatyw, ocena konsekwencji, wybór, wdrażanie, kontrola. Zasady: celowość, prymat planowania, kompletność (każdy menedżer), skuteczność wdrożenia. Sporządzanie planów wymaga chronologii, hierarchii, współdziałania, poparcia kierownictwa, integracji z kontrolą i adekwatności do warunków."
+      ],
+      [
+        "Planowanie wymaga aktualizacji",
+        "Prymat planowania oznacza, że pozostałe funkcje odnoszą się do planu. Kompletność dotyczy wszystkich szczebli. Celowość wymaga podporządkowania działań celowi, a skuteczność wdrożenia oceny wyniku i skutków ubocznych. Gdy warunki się zmieniają, korekta planu może być racjonalna."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "planning-f1",
+        "prompt": "Prymat planowania",
+        "answer": "Planowanie stanowi podstawę pozostałych funkcji.",
+        "explanation": ""
+      },
+      {
+        "id": "planning-f2",
+        "prompt": "Kompletność planowania",
+        "answer": "Planowanie jest funkcją każdego menedżera.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów siedem etapów planowania na przykładzie spóźnionych raportów.",
+      "Cel, diagnoza problemu, alternatywy, konsekwencje, wybór, wdrożenie, kontrola."
     ]
   },
   {
@@ -988,6 +1296,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Komunikacja, spójność i przeglądy wspierają realizację."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "ZPC/MBO przekształca cele ogólne w cele jednostek i pracowników. Kaskada: organizacja → zakłady → działy → pracownicy. Cele powinny być konkretne, uzgadniane, możliwe do oceny, wspierane informacją zwrotną. Bariery: niejasne cele, nieodpowiednie nagrody, opór, ograniczenia i zmienne otoczenie. Pomagają uczestnictwo, przeglądy i korekty."
+      ],
+      [
+        "ZPC w codziennej pracy",
+        "Wspólne uzgodnienie celów i planów zwiększa jasność odpowiedzialności. Pracownik potrzebuje zasobów oraz sprawdzalnych kryteriów. Przeglądy służą ocenie i korekcie, a nie tylko rozliczeniu. Nagradzać należy działania zgodne z celem, aby nie promować obchodzenia miernika."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "mbo-f1",
+        "prompt": "ZPC / MBO",
+        "answer": "Zarządzanie przez cele.",
+        "explanation": ""
+      },
+      {
+        "id": "mbo-f2",
+        "prompt": "Kaskada celów",
+        "answer": "Przekładanie celów ogólnych na cele niższych poziomów.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Co musi wystąpić oprócz kaskady w ZPC?",
+      "Udział pracowników, zasoby, jasne mierniki, przeglądy i informacja zwrotna."
     ]
   },
   {
@@ -1024,6 +1360,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Ograniczenia informacji i czasu uzasadniają wybór wystarczająco dobry."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Decyzja jest celowym wyborem co najmniej jednej z dwóch lub więcej alternatyw. Decyzje programowane dotyczą powtarzalnych sytuacji; nieprogramowane — nowych problemów. Pewność: znane skutki; ryzyko: można oszacować prawdopodobieństwa; niepewność: brak wystarczających podstaw do ich ustalenia. Simon: ograniczona racjonalność, poziom aspiracji i rozwiązanie satysfakcjonujące."
+      ],
+      [
+        "Warunki decyzji i ograniczenia",
+        "Decyzje programowane można powtarzać zgodnie z procedurą. Nieprogramowane wymagają diagnozy nowego problemu. Ryzyko oznacza możliwość oszacowania prawdopodobieństw, niepewność brak odpowiedniej podstawy do takiej oceny. Simon wyjaśnia wybór wariantu satysfakcjonującego przy ograniczeniach informacji i czasu."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "decision-f1",
+        "prompt": "Decyzja programowana",
+        "answer": "Powtarzalna sytuacja obsługiwana ustaloną procedurą.",
+        "explanation": ""
+      },
+      {
+        "id": "decision-f2",
+        "prompt": "Decyzja satysfakcjonująca",
+        "answer": "Wariant spełniający przyjęty poziom wymagań.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Rozróżnij pewność, ryzyko i niepewność.",
+      "Znane skutki, szacowalne prawdopodobieństwa, brak podstaw do ich wiarygodnego szacowania."
     ]
   },
   {
@@ -1246,6 +1610,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Schemat przedstawia części i zależności organizacji."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Struktura to układ elementów i więzi koordynujących podział zadań. Schemat jest graficznym modelem, nie całą rzeczywistością. Więzi: hierarchiczne (podległość), specjalistyczne (wiedza i doradztwo), techniczne (zależność procesu), informacyjne (przepływ danych), przestrzenne (rozmieszczenie)."
+      ],
+      [
+        "Więzi formalne i rzeczywiste",
+        "Więź hierarchiczna opisuje podległość, specjalistyczna współpracę opartą na kompetencjach, techniczna zależność etapów, informacyjna przepływ danych, przestrzenna rozmieszczenie. Jedno powiązanie może mieć kilka aspektów. Schemat formalny nie pokazuje wszystkich relacji nieformalnych."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "structure-f1",
+        "prompt": "Więź techniczna",
+        "answer": "Zależność wynikająca z przebiegu procesu pracy.",
+        "explanation": ""
+      },
+      {
+        "id": "structure-f2",
+        "prompt": "Więź specjalistyczna",
+        "answer": "Powiązanie wynikające z kompetencji i specjalizacji.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Podaj pięć rodzajów więzi z przykładami.",
+      "Hierarchiczna, specjalistyczna, techniczna, informacyjna, przestrzenna."
     ]
   },
   {
@@ -1282,6 +1674,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Zasięg to 2 kierowników i 10 pracowników."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Hierarchia służbowa porządkuje podległość i odpowiedzialność. Jedność kierownictwa ogranicza sprzeczność kierowania. Rozpiętość kierowania to liczba bezpośrednich podwładnych, zasięg — liczba bezpośrednich i pośrednich. Rozpiętość formalna wynika ze struktury, rzeczywista z praktyki, potencjalna z możliwości kierownika."
+      ],
+      [
+        "Rozpiętość w praktyce",
+        "Rozpiętość formalna wynika z dokumentów, rzeczywista z realnej podległości, potencjalna opisuje liczbę osób, którymi kierownik może sprawnie kierować. Zasięg obejmuje też podwładnych pośrednich. Szeroka rozpiętość nie zawsze jest lepsza: zależy od samodzielności zespołu, trudności zadań i informacji."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "span-f1",
+        "prompt": "Rozpiętość formalna",
+        "answer": "Liczba podwładnych określona strukturą.",
+        "explanation": ""
+      },
+      {
+        "id": "span-f2",
+        "prompt": "Zasięg kierowania",
+        "answer": "Podwładni bezpośredni i pośredni.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Dyrektor ma 4 kierowników po 6 pracowników. Oblicz rozpiętość i zasięg.",
+      "Rozpiętość 4; zasięg 4 + 24 = 28, przy rozłącznych zespołach."
     ]
   },
   {
@@ -1318,6 +1738,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Jednostki są grupowane według specjalizacji funkcjonalnej."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Organizowanie: ustalenie zadań, podział czynności, grupowanie komórek, przydział zasobów, koordynacja, dobór kadry, kontrola. Grupowanie funkcjonalne według wiedzy, procesów lub funkcji; rynkowe według produktu, klienta, regionu lub czasu. Centralizacja skupia decyzje wyżej, decentralizacja je deleguje. Formalizacja określa pisemnie zadania, uprawnienia, odpowiedzialność i wzorce działania."
+      ],
+      [
+        "Od zadań do struktury",
+        "Najpierw ustala się zadania i dzieli pracę, potem grupuje czynności, przydziela zasoby, ustala koordynację, dobiera kierowników i koryguje strukturę. Grupowanie funkcjonalne akcentuje wspólne kompetencje lub funkcje, rynkowe produkty, klientów i regiony. Centralizacja i formalizacja są odrębnymi wymiarami."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "design-f1",
+        "prompt": "Departamentalizacja",
+        "answer": "Grupowanie stanowisk w komórki organizacyjne.",
+        "explanation": ""
+      },
+      {
+        "id": "design-f2",
+        "prompt": "Decentralizacja",
+        "answer": "Przenoszenie uprawnień decyzyjnych niżej.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij etapy projektowania struktury.",
+      "Zadania, podział, grupowanie, zasoby, koordynacja, kadra, kontrola i poprawki."
     ]
   },
   {
@@ -1354,6 +1802,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Płaskość opisuje liczbę szczebli i rozpiętość, a nie rodzaj więzi."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Liniowa: jeden przełożony w łańcuchu hierarchii. Funkcjonalna: specjalistyczne kierownictwo. Liniowo-sztabowa: linia z doradczymi sztabami. Dywizjonalna: jednostki według produktów lub rynków. Macierzowa: dwa wymiary, np. funkcja i projekt; hybrydowa łączy rozwiązania. Smukła ma więcej szczebli i małą rozpiętość, płaska odwrotnie. Organizacja wirtualna i ucząca się to nowe formy."
+      ],
+      [
+        "Porównanie struktur",
+        "Liniowa zapewnia jasną podległość, ale może przeciążać kierownika. Funkcjonalna wykorzystuje specjalistów, lecz może tworzyć konflikt poleceń. Liniowo-sztabowa łączy linię z doradztwem. Dywizjonalna zbliża decyzje do rynku kosztem powielania funkcji. Macierzowa łączy dwa wymiary, co zwiększa potrzebę uzgodnień."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "types-f1",
+        "prompt": "Struktura liniowo-sztabowa",
+        "answer": "Linia hierarchiczna wspierana przez sztaby doradcze.",
+        "explanation": ""
+      },
+      {
+        "id": "types-f2",
+        "prompt": "Struktura płaska",
+        "answer": "Mało szczebli, zwykle szersza rozpiętość.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj zalety i wady struktur liniowej i macierzowej.",
+      "Jasna podległość kontra elastyczne wykorzystanie kompetencji i większa potrzeba koordynacji."
     ]
   },
   {
@@ -1390,6 +1866,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "To cztery czynniki wymienione w wykładzie."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Model biurokratyczny opiera się na formalnych uprawnieniach. Likert: system 1 — brak zaufania, decyzje na szczycie, scentralizowana kontrola; system 4 — partycypacja, zaufanie, komunikacja w obie strony i samokontrola. Osiem procesów: przywództwo, motywacja, komunikacja, interakcje, decyzje, cele, kontrola, wyniki. Podejście sytuacyjne uwzględnia technikę, otoczenie, rozmiary i cykl życia."
+      ],
+      [
+        "Osiem procesów Likerta",
+        "Przywództwo, motywacja, komunikacja, interakcje, decyzje, cele, kontrola i wyniki. System 1 akcentuje niski poziom zaufania i koncentrację decyzji; system 4 zaufanie, uczestnictwo, obieg informacji w obu kierunkach i samokontrolę. Model sytuacyjny nie zakłada wyższości jednego systemu we wszystkich okolicznościach."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "likert-f1",
+        "prompt": "System 1 Likerta",
+        "answer": "Niskie zaufanie, decyzje na szczycie.",
+        "explanation": ""
+      },
+      {
+        "id": "likert-f2",
+        "prompt": "System 4 Likerta",
+        "answer": "Partycypacja, zaufanie i samokontrola.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj system 1 i system 4 w czterech procesach.",
+      "Np. przywództwo, komunikacja, decyzje i kontrola: centralizacja kontra udział i zaufanie."
     ]
   },
   {
@@ -1612,6 +2116,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Trudne zadania mają niższe optimum."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Wynik pracy zależy od motywacji (chęci), możliwości (zdolności) i środowiska (zasobów). Schemat: potrzeba → poszukiwanie sposobu → wybór zachowania → ocena zaspokojenia → kolejne potrzeby. Pierwsze prawo: wykonanie rośnie do optimum pobudzenia, potem spada. Drugie: optimum jest niższe przy trudnych zadaniach niż przy łatwych."
+      ],
+      [
+        "Motywacja nie zastąpi możliwości",
+        "Wynik pracy zależy również od umiejętności i środowiska. Prawa Yerkesa–Dodsona opisują schematyczną zależność pobudzenia od wykonania: po przekroczeniu optimum wynik może się pogarszać, a optimum przy zadaniu trudnym jest zwykle niższe. Nie jest to uniwersalny liczbowy wzór motywacji."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "motivation-f1",
+        "prompt": "Pierwsze prawo Yerkesa–Dodsona",
+        "answer": "Wykonanie rośnie do optimum pobudzenia, następnie spada.",
+        "explanation": ""
+      },
+      {
+        "id": "motivation-f2",
+        "prompt": "Drugie prawo Yerkesa–Dodsona",
+        "answer": "Optimum pobudzenia jest niższe dla trudniejszych zadań.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij, dlaczego zwiększenie presji nie zawsze poprawia wynik.",
+      "Pobudzenie może przekroczyć optimum, a wynik zależy też od możliwości i zasobów."
     ]
   },
   {
@@ -1648,6 +2180,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "ERG grupuje potrzeby w trzy kategorie."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Maslow: potrzeby fizjologiczne → bezpieczeństwa → przynależności → uznania → samorealizacji. ERG Alderfera: egzystencja, kontakty społeczne, wzrost/rozwój. McClelland: nabywane potrzeby osiągnięć, przynależności, władzy. Teorie treści pytają, co motywuje."
+      ],
+      [
+        "Teorie treści: co motywuje?",
+        "Maslow porządkuje pięć kategorii potrzeb. Alderfer grupuje je w trzy kategorie, dopuszczając równoczesne oddziaływanie. McClelland zwraca uwagę na nabyte potrzeby osiągnięć, afiliacji i władzy. Teorie te pomagają diagnozować potrzeby, ale nie pozwalają automatycznie przypisać każdej osobie identycznego porządku motywacji."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "needs-f1",
+        "prompt": "Potrzeba afiliacji",
+        "answer": "Dążenie do bliskich relacji i akceptacji.",
+        "explanation": ""
+      },
+      {
+        "id": "needs-f2",
+        "prompt": "Potrzeba osiągnięć",
+        "answer": "Dążenie do realizacji wyzwań i poprawy wyników.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Podaj przykład wsparcia trzech potrzeb McClellanda.",
+      "Wyzwania i feedback, współpraca i relacje, odpowiedzialność i wpływ."
     ]
   },
   {
@@ -1684,6 +2244,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Higiena ogranicza niezadowolenie, nie zastępuje motywatorów."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Czynniki higieny: płaca, warunki pracy, polityka firmy, bezpieczeństwo, relacje i nadzór; ich braki powodują niezadowolenie. Motywatory: osiągnięcia, uznanie, treść pracy, odpowiedzialność, rozwój i awans — budują satysfakcję. Są to dwa różne zestawy czynników."
+      ],
+      [
+        "Dwa niezależne zestawy czynników",
+        "Czynniki higieny dotyczą warunków otaczających pracę: płacy, bezpieczeństwa, polityki i relacji. Motywatory dotyczą treści pracy, odpowiedzialności, uznania i rozwoju. Poprawa warunków może usunąć niezadowolenie, ale w modelu nie jest tym samym co budowanie satysfakcji. To nie oznacza, że płaca nie wpływa na rzeczywiste zachowania."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "herzberg-f1",
+        "prompt": "Czynniki higieny",
+        "answer": "Warunki pracy, płaca, polityka i bezpieczeństwo.",
+        "explanation": ""
+      },
+      {
+        "id": "herzberg-f2",
+        "prompt": "Motywatory Herzberga",
+        "answer": "Osiągnięcia, uznanie, treść pracy, odpowiedzialność i rozwój.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Wyjaśnij różnicę między brakiem niezadowolenia a satysfakcją.",
+      "Higiena ogranicza niezadowolenie; motywatory wspierają zadowolenie i zaangażowanie."
     ]
   },
   {
@@ -1720,6 +2308,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Mayo podkreślał znaczenie relacji społecznych."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Model tradycyjny: bodźce finansowe i kontrola. Model stosunków międzyludzkich: relacje i zadowolenie. Model zasobów ludzkich: samodzielność i wykorzystanie potencjału. Teoria X zakłada unikanie pracy i potrzebę nadzoru; Y zakłada możliwość samokierowania i przyjmowania odpowiedzialności."
+      ],
+      [
+        "Założenia kierownika kształtują praktykę",
+        "Teoria X zakłada konieczność zewnętrznego nadzoru, teoria Y możliwość samokierowania i odpowiedzialności przy właściwych warunkach. Nie są to trwałe typy pracowników. Model tradycyjny akcentował bodźce finansowe, stosunków międzyludzkich relacje, zasobów ludzkich wykorzystanie potencjału."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "xy-f1",
+        "prompt": "Teoria X",
+        "answer": "Założenie potrzeby nadzoru i kontroli.",
+        "explanation": ""
+      },
+      {
+        "id": "xy-f2",
+        "prompt": "Teoria Y",
+        "answer": "Założenie możliwości samokierowania i odpowiedzialności.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj trzy dawne podejścia do motywowania.",
+      "Tradycyjne — płaca; stosunki międzyludzkie — relacje; zasoby ludzkie — potencjał i udział."
     ]
   },
   {
@@ -1756,6 +2372,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Pracownik porównuje proporcje, nie tylko płacę."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Vroom: oczekiwanie (wysiłek → wynik), instrumentalność (wynik → nagroda), wartościowość (atrakcyjność nagrody). Adams: porównanie relacji korzyści do wkładu własnego i innych. Teoria wyznaczania celów: konkretne, ambitne i akceptowane cele, informacja zwrotna oraz odpowiednie warunki."
+      ],
+      [
+        "Trzy mechanizmy procesu",
+        "Vroom analizuje oczekiwanie, instrumentalność i wartościowość. Adams bada ocenę proporcji korzyści do wkładu. Teoria celów podkreśla konkretność, wyzwanie, akceptację i informację zwrotną. Teorie procesu pytają, w jaki sposób dochodzi do wyboru zachowania, a nie tylko, jaka potrzeba je inicjuje."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "process-f1",
+        "prompt": "Instrumentalność",
+        "answer": "Przekonanie, że wynik doprowadzi do nagrody.",
+        "explanation": ""
+      },
+      {
+        "id": "process-f2",
+        "prompt": "Teoria sprawiedliwości",
+        "answer": "Porównywanie proporcji korzyści do wkładu.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Co odróżnia teorię treści od teorii procesu?",
+      "Treść — co motywuje; proces — jak powstaje wybór działania i ocena jego konsekwencji."
     ]
   },
   {
@@ -1792,6 +2436,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Bodźce mogą przesuwać wysiłek na premiowany miernik."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Wzmocnienie pozytywne dodaje pożądaną konsekwencję; negatywne usuwa lub pozwala uniknąć nieprzyjemnego bodźca. Oba zwiększają prawdopodobieństwo zachowania. Kara ma je zmniejszyć, wygaszanie polega na zaprzestaniu wzmacniania. Nagrody finansowe i pozafinansowe (materialne lub niematerialne) powinny wspierać cele i uwzględniać potrzeby pracowników."
+      ],
+      [
+        "Cztery sposoby oddziaływania",
+        "Wzmocnienie pozytywne dodaje pożądaną konsekwencję, negatywne usuwa nieprzyjemną; oba zwiększają częstość zachowania. Kara zmniejsza zachowanie przez konsekwencję, wygaszanie usuwa dotychczasowe wzmocnienie. Klasyfikacja zależy od funkcji konsekwencji, nie od intencji kierownika."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "reinforcement-f1",
+        "prompt": "Wzmocnienie negatywne",
+        "answer": "Usunięcie nieprzyjemnego bodźca zwiększające zachowanie.",
+        "explanation": ""
+      },
+      {
+        "id": "reinforcement-f2",
+        "prompt": "Wygaszanie",
+        "answer": "Zaprzestanie dotychczasowego wzmacniania zachowania.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj wzmocnienie negatywne z karą.",
+      "Wzmocnienie zwiększa, kara zmniejsza prawdopodobieństwo zachowania."
     ]
   },
   {
@@ -2014,6 +2686,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Profilaktyka polega na zapobieganiu nieprawidłowościom."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Kontrola identyfikuje odchylenia między stanem założonym a rzeczywistym. Etapy: normy i metody pomiaru → pomiar → porównanie → ocena i ewentualna korekta. Funkcje: ochronna, kreatywna, informacyjna, profilaktyczna, instruktażowa, pobudzająca. Węższe ujęcie koncentruje się na pomiarze, porównaniu i zaleceniach; szersze obejmuje działania regulacyjne."
+      ],
+      [
+        "Cztery etapy i sześć funkcji",
+        "Norma i metoda pomiaru określają oczekiwany wynik; następnie mierzymy, porównujemy, oceniamy i korygujemy. Funkcja ochronna zabezpiecza zasoby, kreatywna wskazuje usprawnienia, informacyjna dostarcza danych, profilaktyczna zapobiega błędom, instruktażowa wspiera wykonawców, pobudzająca mobilizuje."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "control-f1",
+        "prompt": "Funkcja profilaktyczna",
+        "answer": "Zapobieganie błędom i nieprawidłowościom.",
+        "explanation": ""
+      },
+      {
+        "id": "control-f2",
+        "prompt": "Funkcja instruktażowa",
+        "answer": "Pomoc w prawidłowym wykonywaniu zadań.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów cztery etapy kontroli i przykład tolerancji.",
+      "Normy, pomiar, porównanie, ocena/korekta; odchylenie w tolerancji nie musi wymagać działania."
     ]
   },
   {
@@ -2050,6 +2750,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Akceptacja jest punktem dopuszczenia rezultatu."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Wstępna sprawdza zasoby i plany przed pracą; sterująca koryguje odchylenia podczas pracy; akceptująca decyduje o dopuszczeniu wyniku etapu; końcowa ocenia wynik po zakończeniu. Wewnętrzna jest prowadzona w organizacji, zewnętrzna przez podmiot spoza niej. Według przedmiotu: operacji, organizacyjna (system kontroli) i strategiczna (cele strategiczne)."
+      ],
+      [
+        "Różne kryteria klasyfikacji",
+        "Moment: wstępna, sterująca, akceptująca, końcowa. Podmiot: wewnętrzna i zewnętrzna. Przedmiot: operacji, organizacyjna, strategiczna. Jedno działanie można opisać według kilku kryteriów naraz, np. wewnętrzna kontrola sterująca operacji produkcyjnej."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "controltypes-f1",
+        "prompt": "Kontrola akceptująca",
+        "answer": "Dopuszczenie wyniku etapu do dalszej pracy.",
+        "explanation": ""
+      },
+      {
+        "id": "controltypes-f2",
+        "prompt": "Kontrola sterująca",
+        "answer": "Bieżące porównywanie i korygowanie przebiegu.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Rozróżnij kontrolę według momentu i przedmiotu.",
+      "Moment opisuje kiedy; przedmiot opisuje co jest kontrolowane."
     ]
   },
   {
@@ -2086,6 +2814,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Uczestnictwo i odpowiedzialność są jej podstawą."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Kontrola biurokratyczna opiera się na regułach i hierarchii, angażująca pracowników — na uczestnictwie, normach i samokontroli. Kontrola strategiczna bada skuteczność strategii. System powinien być dokładny, aktualny, zrozumiały, elastyczny i ekonomiczny; koszt kontroli trzeba zestawiać z korzyściami. Kontrola nie powinna naruszać godności pracowników."
+      ],
+      [
+        "Kontrola i koszt jej stosowania",
+        "Kontrola biurokratyczna opiera się głównie na formalnych regułach i hierarchii. Angażująca wykorzystuje uczestnictwo, normy grupowe i samokontrolę. System musi być proporcjonalny: koszt pomiaru i reakcji powinien być uzasadniony wartością informacji oraz ograniczeniem strat."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "controlsystem-f1",
+        "prompt": "Kontrola angażująca",
+        "answer": "Uczestnictwo pracowników i samokontrola.",
+        "explanation": ""
+      },
+      {
+        "id": "controlsystem-f2",
+        "prompt": "Koszt kontroli",
+        "answer": "Nakłady na pomiar, ocenę i reakcję.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Jak ocenić ekonomiczność kontroli jakości?",
+      "Porównać uniknięte straty i inne korzyści z kosztami kontroli i działań korygujących."
     ]
   },
   {
@@ -2246,6 +3002,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Rytuały należą do obserwowalnych przejawów kultury."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Kultura obejmuje wspólne wzorce myślenia i działania. Trzy ujęcia: zmienna niezależna (wpływ zewnętrzny), zależna (element organizacji), podstawowa metafora (organizacja jest kulturą). Schein: wyuczone wzorce rozwiązujące problemy integracji i adaptacji; poziomy — artefakty (widoczne), podzielane wartości i normy (częściowo widoczne), podstawowe założenia (głębokie, często nieświadome)."
+      ],
+      [
+        "Trzy poziomy nie są trzema osobnymi kulturami",
+        "Artefakty są obserwowalne, lecz bywają trudne do interpretacji. Wartości i normy opisują uznawane zasady, a podstawowe założenia to głębokie przekonania przyjmowane jako oczywiste. Rozbieżność między deklaracjami a zachowaniem może wskazywać na inne założenia niż oficjalne hasła."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "culture-f1",
+        "prompt": "Artefakty",
+        "answer": "Widoczne struktury, zachowania i symbole.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-f2",
+        "prompt": "Podstawowe założenia",
+        "answer": "Głębokie, często nieuświadomione przekonania.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Zastosuj model Scheina do reakcji na błąd.",
+      "Widoczna reakcja lidera, deklarowana wartość uczenia się, głębokie przekonanie o dopuszczalności błędu."
     ]
   },
   {
@@ -2282,6 +3066,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Integracja dotyczy budowania wspólnoty wewnętrznej."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Poziomy programowania: natura ludzka (uniwersalna, dziedziczona), kultura (grupowa, nabyta), osobowość (indywidualna, dziedziczona i nabyta). Wymiary kultury: dystans władzy, indywidualizm–kolektywizm, męskość–kobiecość, unikanie niepewności, orientacja długoterminowa, pobłażliwość–powściągliwość. Funkcje kultury: integracyjna, adaptacyjna, tożsamościowa, poznawcza, motywacyjna, regulacyjna."
+      ],
+      [
+        "Wymiary kultury i ograniczenia",
+        "Dystans władzy, indywidualizm–kolektywizm, męskość–kobiecość, unikanie niepewności, orientacja długoterminowa, pobłażliwość–powściągliwość opisują tendencje na poziomie zbiorowości. Nie pozwalają automatycznie przypisać jednostce cechy grupy. Kultura może integrować i ułatwiać adaptację, ale także utrwalać szkodliwe wzorce."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "hofstede-f1",
+        "prompt": "Dystans władzy",
+        "answer": "Stopień akceptacji nierównego podziału władzy.",
+        "explanation": ""
+      },
+      {
+        "id": "hofstede-f2",
+        "prompt": "Unikanie niepewności",
+        "answer": "Stopień dyskomfortu wobec niejednoznacznych sytuacji.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Omów sześć wymiarów Hofstedego i ograniczenia modelu.",
+      "Wymień sześć wymiarów; opis grupowy nie determinuje zachowania jednostki."
     ]
   },
   {
@@ -2318,6 +3130,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Siła opisuje upowszechnienie wzorców, nie ich wartość."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Kultura silna ma wyraziste i upowszechnione wzorce oraz silne sankcje za odstępstwa; słaba — mniej wspólnych wzorców. Harrison i Handy: kultura władzy, roli, zadania i osoby. Socjalizacja przekazuje nowym członkom normy i wzorce. Wartości deklarowane trzeba odróżniać od wartości realizowanych."
+      ],
+      [
+        "Siła kultury a jej dopasowanie",
+        "Siłę opisują wyrazistość norm, ich upowszechnienie i sposób podtrzymywania. Silna kultura może wspierać tożsamość i koordynację, ale też utrudniać zmianę. Harrison i Handy wyróżniają typy władzy, roli, zadania i osoby; nie należy ich traktować jako rankingu dobrych i złych organizacji."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "profiles-f1",
+        "prompt": "Silna kultura",
+        "answer": "Wyraziste, szeroko podzielane wzorce.",
+        "explanation": ""
+      },
+      {
+        "id": "profiles-f2",
+        "prompt": "Kultura roli",
+        "answer": "Dominacja reguł, procedur i stanowisk.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Czy silna kultura zawsze pomaga?",
+      "Nie; wpływ zależy od tego, jakie wzorce utrwala i czy pasują do celów."
     ]
   },
   {
@@ -2354,6 +3194,34 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Utrata statusu i wpływu jest typowym źródłem oporu politycznego."
       }
+    ],
+    "sections": [
+      [
+        "Podstawy",
+        "Zmiana może być reaktywna lub proaktywna, ewolucyjna lub radykalna. Trzy etapy: rozmrożenie (przygotowanie), wdrożenie, zamrożenie (utrwalenie). Korekta kursu Czerskiej: strategia, kultura pożądana, diagnoza aktualnej, luka, projekt, interwencja, kontrola. Opór może być racjonalny, emocjonalny lub polityczny; pomaga komunikacja, uczestnictwo, szkolenie i wsparcie. Lider powinien działać zgodnie z deklarowanymi wartościami."
+      ],
+      [
+        "Zmiana to proces, nie hasło",
+        "Zmiana reaktywna odpowiada na zdarzenia, proaktywna je uprzedza. Ewolucyjna przebiega stopniowo, radykalna wprowadza głęboką zmianę. Model Lewina opisuje przygotowanie, wdrożenie i utrwalenie; model korekty kursu akcentuje diagnozę luki kulturowej. Opór może sygnalizować realny problem."
+      ]
+    ],
+    "flashcards": [
+      {
+        "id": "change-f1",
+        "prompt": "Zmiana proaktywna",
+        "answer": "Zmiana wyprzedzająca przewidywane warunki.",
+        "explanation": ""
+      },
+      {
+        "id": "change-f2",
+        "prompt": "Zmiana ewolucyjna",
+        "answer": "Stopniowe przekształcenie wzorców i działań.",
+        "explanation": ""
+      }
+    ],
+    "open": [
+      "Porównaj zmianę reaktywną i proaktywną oraz stopniową i radykalną.",
+      "Pierwsza para dotyczy inicjowania zmiany, druga jej tempa i głębokości."
     ]
   },
   {
