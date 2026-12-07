@@ -31,12 +31,12 @@ const server=http.createServer((req,res)=>{
  await click('#links [data-topic=ppf]');await has('Cel lekcji');await click('#read');
  await click('#view [data-go=guide]');await page.locator('#g0').fill('5');await click('#gf button[type=submit]');await click('#gn');await page.locator('#g0').fill('10');await click('#gf button[type=submit]');await click('#gn');await page.locator('#g0').fill('2');await click('#gf button[type=submit]');await click('#gn');await has('Wszystkie etapy ukończone');
  await click('#nav [data-mode=lab]');for(const opt of ['market','ppf','arc','budget','optimum','indifference','effects','tax','revenueMax','welfare','production','costs','monopoly','preferences','ppfPoint']){await page.locator('#labtype').selectOption(opt);assert.ok((await page.locator('#numbers').innerText()).length>20)}
- await click('#nav [data-mode=exam]');const vals=['10','Nieosiągalne i nieefektywne','30','40','20','70','50','-0.5','Nieelastyczny','440','540','2','Luksusowe','-0.5','Komplementy','3','3'];
+ await click('#nav [data-mode=graphs]');for(let i=0;i<4;i++){await page.locator('#graphType').selectOption(String(i));assert.equal(await page.locator('#graphForm').isVisible(),true);assert.ok(await page.locator('#view svg').count())}await click('#nav [data-mode=exam]');const vals=['10','Nieosiągalne i nieefektywne','30','40','20','70','50','-0.5','Nieelastyczny','440','540','2','Luksusowe','-0.5','Komplementy','3','3'];
  const inputs=page.locator('#examform input,#examform select');assert.equal(await inputs.count(),vals.length);
  for(let i=0;i<vals.length;i++){const el=inputs.nth(i);if(await el.evaluate(e=>e.tagName)==='SELECT')await el.selectOption({label:vals[i]});else await el.fill(vals[i])}
  await click('#examform button[type=submit]');await has('10/10');
  await page.reload();await click('#nav [data-mode=stats]');await has('10/10');await has('Z pomocą');assert.equal(await page.locator('#backupExport').isVisible(),true);assert.equal(await page.locator('#backupImport').isVisible(),true);
- for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const mode of ['home','compendium','learn','lab','stats']){await click('#nav [data-mode='+mode+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'overflow '+width+' '+mode)}}
+ for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const mode of ['home','compendium','learn','lab','graphs','stats']){await click('#nav [data-mode='+mode+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'overflow '+width+' '+mode)}}
  assert.deepEqual(errors,[]);console.log('PASS: navigation, subject switch, compendium, quizzes, guided steps, fifteen labs, daily session, supplementary exercises, card B, persistence and mobile widths');
  }finally{if(browser)await browser.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
