@@ -686,6 +686,184 @@ const MANAGEMENT_TOPICS = [
     "legacyRecall": false
   },
   {
+    "id": "order-metrics",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Order Flow: skuteczność, FPY i wydajność pracy",
+    "source": "Rozwinięcie modułu W1 · autorskie przykłady",
+    "sections": [
+      [
+        "Pięć miar",
+        "Skuteczność = poprawne zamówienia / cel × 100%. Wydajność procesu = poprawne zamówienia / minuty. Osobominuty = liczba osób × minuty. Wydajność pracy = poprawne / osobominuty. FPY = poprawne / ukończone × 100%. FPY nie jest określony, gdy nie ukończono żadnego zamówienia."
+      ],
+      [
+        "Przykład",
+        "Cztery osoby przez 5 minut ukończyły 10 zamówień, z czego 9 poprawnie, przy celu 12. Skuteczność 75%, FPY 90%, wydajność procesu 1,8 zam./min, 20 osobominut, wydajność pracy 0,45 zam./os.-min."
+      ],
+      [
+        "Organizacja i zmiana",
+        "Najpierw zmierz wynik wyjściowy, następnie zaplanuj podział pracy, zbadaj przepływ i jakość. Po zmianie warunków dostosuj organizację. Nie oceniaj usprawnienia wyłącznie po liczbie ukończonych zadań."
+      ]
+    ],
+    "body": "Skuteczność = poprawne zamówienia / cel × 100%. Wydajność procesu = poprawne zamówienia / minuty. Osobominuty = liczba osób × minuty. Wydajność pracy = poprawne / osobominuty. FPY = poprawne / ukończone × 100%. FPY nie jest określony, gdy nie ukończono żadnego zamówienia. Cztery osoby przez 5 minut ukończyły 10 zamówień, z czego 9 poprawnie, przy celu 12. Skuteczność 75%, FPY 90%, wydajność procesu 1,8 zam./min, 20 osobominut, wydajność pracy 0,45 zam./os.-min. Najpierw zmierz wynik wyjściowy, następnie zaplanuj podział pracy, zbadaj przepływ i jakość. Po zmianie warunków dostosuj organizację. Nie oceniaj usprawnienia wyłącznie po liczbie ukończonych zadań.",
+    "example": "Przy tych samych dziewięciu poprawnych zamówieniach krótszy czas podnosi wydajność procesu, ale skuteczność jest identyczna.",
+    "trap": "FPY ma mianownik ukończone, skuteczność ma mianownik cel.",
+    "flashcards": [
+      {
+        "id": "order-metrics-f1",
+        "prompt": "FPY",
+        "answer": "Poprawne / ukończone × 100%.",
+        "explanation": ""
+      },
+      {
+        "id": "order-metrics-f2",
+        "prompt": "Osobominuty",
+        "answer": "Liczba osób × czas w minutach.",
+        "explanation": ""
+      },
+      {
+        "id": "order-metrics-f3",
+        "prompt": "Wydajność procesu",
+        "answer": "Poprawne zamówienia / minuty.",
+        "explanation": ""
+      },
+      {
+        "id": "order-metrics-f4",
+        "prompt": "Wydajność pracy",
+        "answer": "Poprawne / osobominuty.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "order-metrics-1",
+        "prompt": "9 poprawnych z 10 ukończonych, cel 12. FPY?",
+        "answer": "90%",
+        "options": [
+          "90%",
+          "75%",
+          "83,3%",
+          "120%"
+        ],
+        "explanation": "FPY = 9/10 × 100%.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "order-metrics-2",
+        "prompt": "4 osoby, 5 min, 9 poprawnych. Wydajność pracy?",
+        "answer": "0,45 zam./os.-min",
+        "options": [
+          "0,45 zam./os.-min",
+          "1,8 zam./min",
+          "20 zam./os.-min",
+          "2,25 zam./os.-min"
+        ],
+        "explanation": "9/(4×5) = 0,45.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Omów różnicę między skutecznością a FPY.",
+      "Pierwsza odnosi się do celu, druga do wykonanych zamówień; podaj oba mianowniki."
+    ],
+    "extraOpen": [
+      [
+        "Jak porównać dwie rundy o różnej liczbie osób?",
+        "Porównaj poprawne zamówienia względem celu, czasu, osobominut i jakości."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "mintzberg-ten",
+    "group": "W1",
+    "groupTitle": "Istota i funkcje zarządzania",
+    "title": "Dziesięć ról menedżerskich Mintzberga",
+    "source": "Rozwinięcie modułu W1 · autorskie przykłady",
+    "sections": [
+      [
+        "Interpersonalne",
+        "Reprezentant wykonuje obowiązki reprezentacyjne; przywódca rozwija i motywuje zespół; łącznik utrzymuje kontakty między grupami i otoczeniem."
+      ],
+      [
+        "Informacyjne",
+        "Obserwator pozyskuje informacje; propagator przekazuje je wewnątrz; rzecznik komunikuje informacje na zewnątrz."
+      ],
+      [
+        "Decyzyjne",
+        "Przedsiębiorca inicjuje usprawnienia; przeciwdziałający zakłóceniom rozwiązuje problemy; dysponent zasobów rozdziela środki; negocjator uzgadnia warunki. Role mogą występować jednocześnie."
+      ]
+    ],
+    "body": "Reprezentant wykonuje obowiązki reprezentacyjne; przywódca rozwija i motywuje zespół; łącznik utrzymuje kontakty między grupami i otoczeniem. Obserwator pozyskuje informacje; propagator przekazuje je wewnątrz; rzecznik komunikuje informacje na zewnątrz. Przedsiębiorca inicjuje usprawnienia; przeciwdziałający zakłóceniom rozwiązuje problemy; dysponent zasobów rozdziela środki; negocjator uzgadnia warunki. Role mogą występować jednocześnie.",
+    "example": "Kierownik czyta raport konkurencji jako obserwator, przesyła wnioski zespołowi jako propagator, a negocjuje cenę jako negocjator.",
+    "trap": "Rzecznik i propagator różnią się kierunkiem komunikacji.",
+    "flashcards": [
+      {
+        "id": "mintzberg-ten-f1",
+        "prompt": "Rzecznik",
+        "answer": "Komunikuje informacje na zewnątrz.",
+        "explanation": ""
+      },
+      {
+        "id": "mintzberg-ten-f2",
+        "prompt": "Propagator",
+        "answer": "Przekazuje informacje wewnątrz organizacji.",
+        "explanation": ""
+      },
+      {
+        "id": "mintzberg-ten-f3",
+        "prompt": "Dysponent zasobów",
+        "answer": "Rozdziela środki między zadania i jednostki.",
+        "explanation": ""
+      },
+      {
+        "id": "mintzberg-ten-f4",
+        "prompt": "Przedsiębiorca",
+        "answer": "Inicjuje zmiany i usprawnienia.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "mintzberg-ten-1",
+        "prompt": "Kierownik przekazuje zespołowi nową procedurę. Jaka rola?",
+        "answer": "Propagator",
+        "options": [
+          "Propagator",
+          "Rzecznik",
+          "Reprezentant",
+          "Negocjator"
+        ],
+        "explanation": "Informacja trafia do wnętrza organizacji.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "mintzberg-ten-2",
+        "prompt": "Rozdziela budżet między dwa projekty. Rola?",
+        "answer": "Dysponent zasobów",
+        "options": [
+          "Dysponent zasobów",
+          "Łącznik",
+          "Obserwator",
+          "Reprezentant"
+        ],
+        "explanation": "Rozdział ograniczonych środków to decyzja alokacyjna.",
+        "difficulty": "medium"
+      }
+    ],
+    "open": [
+      "Wymień dziesięć ról w trzech grupach.",
+      "Interpersonalne: reprezentant, przywódca, łącznik; informacyjne: obserwator, propagator, rzecznik; decyzyjne: przedsiębiorca, przeciwdziałający zakłóceniom, dysponent zasobów, negocjator."
+    ],
+    "extraOpen": [
+      [
+        "Czy jedna czynność może realizować kilka ról?",
+        "Tak, klasyfikacja zależy od dominującego celu działania; np. spotkanie może łączyć komunikację i negocjacje."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
     "id": "taylor",
     "group": "W2",
     "groupTitle": "Rozwój myśli o zarządzaniu",
@@ -1331,6 +1509,184 @@ const MANAGEMENT_TOPICS = [
     "legacyRecall": false
   },
   {
+    "id": "factory-assignment",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Fabryka: dobór pracowników do operacji",
+    "source": "Rozwinięcie modułu W2 · autorskie przykłady",
+    "sections": [
+      [
+        "Praca indywidualna",
+        "Gdy każdy pracownik wykonuje cały produkt, sumujemy czasy operacji dla danej osoby. Wydajność teoretyczna osoby to 3600 / suma sekund. Łączna wydajność jest sumą wydajności osób pracujących równolegle."
+      ],
+      [
+        "Linia potokowa",
+        "Każda operacja ma przypisanego pracownika. Najdłuższy czas operacji wyznacza cykl. Wydajność ustalonej linii wynosi 3600 / maksimum czasów. Pierwszy produkt wymaga przejścia przez wszystkie etapy; wzór dotyczy ustalonego przepływu."
+      ],
+      [
+        "Optymalizacja doboru",
+        "Nie wystarczy wybrać na każdą operację najszybszą osobę, jeśli ta sama osoba miałaby wykonywać kilka operacji. Szukamy dopuszczalnego przypisania minimalizującego maksimum czasów, a po usprawnieniu ponownie sprawdzamy ograniczenie."
+      ]
+    ],
+    "body": "Gdy każdy pracownik wykonuje cały produkt, sumujemy czasy operacji dla danej osoby. Wydajność teoretyczna osoby to 3600 / suma sekund. Łączna wydajność jest sumą wydajności osób pracujących równolegle. Każda operacja ma przypisanego pracownika. Najdłuższy czas operacji wyznacza cykl. Wydajność ustalonej linii wynosi 3600 / maksimum czasów. Pierwszy produkt wymaga przejścia przez wszystkie etapy; wzór dotyczy ustalonego przepływu. Nie wystarczy wybrać na każdą operację najszybszą osobę, jeśli ta sama osoba miałaby wykonywać kilka operacji. Szukamy dopuszczalnego przypisania minimalizującego maksimum czasów, a po usprawnieniu ponownie sprawdzamy ograniczenie.",
+    "example": "Trzy osoby mają czasy 18, 30, 20 s na przypisanych etapach. Cykl 30 s, 120 szt./h. Skrócenie pierwszego etapu do 12 s nie zwiększa wydajności.",
+    "trap": "Czas przejścia produktu przez linię i cykl wyjścia kolejnych produktów to różne miary.",
+    "flashcards": [
+      {
+        "id": "factory-assignment-f1",
+        "prompt": "Cykl linii",
+        "answer": "Maksymalny czas stanowiska.",
+        "explanation": ""
+      },
+      {
+        "id": "factory-assignment-f2",
+        "prompt": "Wydajność potoku",
+        "answer": "3600 / cykl w sekundach.",
+        "explanation": ""
+      },
+      {
+        "id": "factory-assignment-f3",
+        "prompt": "Praca równoległa",
+        "answer": "Suma indywidualnych wydajności pełnych produktów.",
+        "explanation": ""
+      },
+      {
+        "id": "factory-assignment-f4",
+        "prompt": "Dobór pracowników",
+        "answer": "Każdy przypisany do jednej operacji, każda operacja obsadzona.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "factory-assignment-1",
+        "prompt": "Czasy 18, 30, 20 s. Wydajność ustalonego potoku?",
+        "answer": "120 szt./h",
+        "options": [
+          "120 szt./h",
+          "52,94 szt./h",
+          "200 szt./h",
+          "180 szt./h"
+        ],
+        "explanation": "3600/30 = 120.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "factory-assignment-2",
+        "prompt": "Po skróceniu czasu 30 s do 16 s przy pozostałych 18 i 20 s cykl wynosi:",
+        "answer": "20 s",
+        "options": [
+          "20 s",
+          "16 s",
+          "18 s",
+          "54 s"
+        ],
+        "explanation": "Nowym ograniczeniem jest etap 20 s.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Porównaj indywidualny i potokowy sposób obliczania wydajności.",
+      "Indywidualny: suma 3600/suma czasów osoby; potokowy: 3600/maksimum czasów stanowisk."
+    ],
+    "extraOpen": [
+      [
+        "Jak ocenić dwa usprawnienia?",
+        "Sprawdź wykonalność przypisania, nowe maksimum czasów, wydajność i zmianę względem wartości bazowej."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "rules-orders",
+    "group": "W2",
+    "groupTitle": "Rozwój myśli o zarządzaniu",
+    "title": "Formalne reguły przyjmowania zamówień",
+    "source": "Rozwinięcie modułu W2 · autorskie przykłady",
+    "sections": [
+      [
+        "Dane decyzji",
+        "Wartość sprzedaży, przewidywana marża, wiarygodność płatnicza, warunki realizacji oraz termin. Wysoka wartość nie oznacza wysokiego zysku ani niskiego ryzyka."
+      ],
+      [
+        "Reguły i kolejność",
+        "Ustal warunki w kolejności priorytetów. Pierwsza pasująca reguła rozstrzyga przypadek. Dodaj regułę domyślną, aby przypadek nie pozostał bez decyzji. Reguły mają stosować się jednakowo do podobnych danych."
+      ],
+      [
+        "Test niezależny",
+        "Sprawdź reguły na nowych zamówieniach, bez zmieniania ich po poznaniu wyniku. Oddziel zgodność z procedurą od jakości biznesowej decyzji. Procedura może być konsekwentna, ale nietrafna."
+      ]
+    ],
+    "body": "Wartość sprzedaży, przewidywana marża, wiarygodność płatnicza, warunki realizacji oraz termin. Wysoka wartość nie oznacza wysokiego zysku ani niskiego ryzyka. Ustal warunki w kolejności priorytetów. Pierwsza pasująca reguła rozstrzyga przypadek. Dodaj regułę domyślną, aby przypadek nie pozostał bez decyzji. Reguły mają stosować się jednakowo do podobnych danych. Sprawdź reguły na nowych zamówieniach, bez zmieniania ich po poznaniu wyniku. Oddziel zgodność z procedurą od jakości biznesowej decyzji. Procedura może być konsekwentna, ale nietrafna.",
+    "example": "Reguła 1 odrzuca zlecenie z niedostępnymi częściami; reguła 2 akceptuje marżę ≥ 20%. Zamówienie z marżą 30% i brakami odrzucamy zgodnie z pierwszą regułą.",
+    "trap": "Nie należy mylić zgodności z regułą z poprawnością ekonomiczną.",
+    "flashcards": [
+      {
+        "id": "rules-orders-f1",
+        "prompt": "Pierwsza pasująca reguła",
+        "answer": "Rozstrzyga przypadek zgodnie z ustalonym priorytetem.",
+        "explanation": ""
+      },
+      {
+        "id": "rules-orders-f2",
+        "prompt": "Reguła domyślna",
+        "answer": "Rozstrzyga przypadek nieobjęty wcześniejszymi warunkami.",
+        "explanation": ""
+      },
+      {
+        "id": "rules-orders-f3",
+        "prompt": "Test nowych przypadków",
+        "answer": "Sprawdza uogólnienie reguł bez zmiany ich po wyniku.",
+        "explanation": ""
+      },
+      {
+        "id": "rules-orders-f4",
+        "prompt": "Marża brutto",
+        "answer": "Relacja zysku brutto na sprzedaży do wartości sprzedaży, według przyjętej definicji kosztu.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "rules-orders-1",
+        "prompt": "Dwie reguły pasują i mają różne decyzje. Co rozstrzyga w modelu?",
+        "answer": "Pierwsza w ustalonej kolejności",
+        "options": [
+          "Pierwsza w ustalonej kolejności",
+          "Wyższa wartość sprzedaży zawsze",
+          "Ostatnia reguła zawsze",
+          "Losowanie"
+        ],
+        "explanation": "Priorytet jest częścią procedury.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rules-orders-2",
+        "prompt": "Procedura jest stosowana poprawnie, ale akceptuje nierentowne zlecenie. Co wynika?",
+        "answer": "Zgodność nie gwarantuje trafności",
+        "options": [
+          "Zgodność nie gwarantuje trafności",
+          "Procedura na pewno nie została zastosowana",
+          "Wszystkie reguły trzeba usunąć",
+          "Marża nie ma znaczenia"
+        ],
+        "explanation": "Ocena zgodności i skutków jest odrębna.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Zaprojektuj trzy reguły i regułę domyślną.",
+      "Np. odrzuć istotne braki, odrzuć poważne ryzyko płatnicze, zaakceptuj marżę powyżej progu, w pozostałych przypadkach eskaluj."
+    ],
+    "extraOpen": [
+      [
+        "Jak zbadać skuteczność reguł?",
+        "Zastosuj je do nowych danych, sprawdź zgodność i oddzielnie wynik ekonomiczny."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
     "id": "plans",
     "group": "W3",
     "groupTitle": "Planowanie i decyzje",
@@ -1842,6 +2198,95 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Cel stanowi punkt odniesienia do oceny."
       }
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "quarter-plan",
+    "group": "W3",
+    "groupTitle": "Planowanie i decyzje",
+    "title": "Planowanie 12 kwartałów: kapitał i efekty odroczone",
+    "source": "Rozwinięcie modułu W3 · autorskie przykłady",
+    "sections": [
+      [
+        "Trzy wskaźniki",
+        "Rozwój, stabilność i rynek opisują różne cele strategiczne. W modelu ćwiczeniowym wszystkie mają osiągnąć co najmniej 10 po 12 turach. Maksymalizacja samego kapitału nie wystarcza."
+      ],
+      [
+        "Rozliczenie kwartalne",
+        "Najpierw rozlicz efekty wcześniejszych inwestycji przypadające na bieżący okres. Potem sprawdź dostępność i warunki działania, wybierz jedną decyzję, przelicz kapitał oraz wskaźniki. Nie wolno pożyczać ani zejść poniżej zera; od czwartego kwartału po decyzji musi pozostać co najmniej 1 jednostka kapitału."
+      ],
+      [
+        "Kamienie milowe",
+        "Po kwartale 4 wskaźniki ≥4/4/4, po kwartale 8 ≥7/7/7 dają po 1 jednostce premii kapitałowej. To cele dobrowolne. Cel końcowy jest obowiązkowy; premia końcowa +1 za każdy wskaźnik ≥11. Plan trzeba korygować po zmianie warunków."
+      ]
+    ],
+    "body": "Rozwój, stabilność i rynek opisują różne cele strategiczne. W modelu ćwiczeniowym wszystkie mają osiągnąć co najmniej 10 po 12 turach. Maksymalizacja samego kapitału nie wystarcza. Najpierw rozlicz efekty wcześniejszych inwestycji przypadające na bieżący okres. Potem sprawdź dostępność i warunki działania, wybierz jedną decyzję, przelicz kapitał oraz wskaźniki. Nie wolno pożyczać ani zejść poniżej zera; od czwartego kwartału po decyzji musi pozostać co najmniej 1 jednostka kapitału. Po kwartale 4 wskaźniki ≥4/4/4, po kwartale 8 ≥7/7/7 dają po 1 jednostce premii kapitałowej. To cele dobrowolne. Cel końcowy jest obowiązkowy; premia końcowa +1 za każdy wskaźnik ≥11. Plan trzeba korygować po zmianie warunków.",
+    "example": "Kapitał 5, zaplanowany wpływ 2, koszt decyzji 4: po rozliczeniu 7, po decyzji 3 przed ewentualną premią.",
+    "trap": "Premia końcowa nie finansuje wcześniejszej decyzji.",
+    "flashcards": [
+      {
+        "id": "quarter-plan-f1",
+        "prompt": "Rezerwa płynnościowa",
+        "answer": "Od T4 po decyzji minimum 1 jednostka kapitału.",
+        "explanation": ""
+      },
+      {
+        "id": "quarter-plan-f2",
+        "prompt": "Efekt odroczony",
+        "answer": "Skutek wcześniejszej decyzji rozliczany w zaplanowanym okresie.",
+        "explanation": ""
+      },
+      {
+        "id": "quarter-plan-f3",
+        "prompt": "Cel obowiązkowy",
+        "answer": "Po T12 wszystkie trzy wskaźniki ≥10.",
+        "explanation": ""
+      },
+      {
+        "id": "quarter-plan-f4",
+        "prompt": "Kamień milowy",
+        "answer": "Po T4 ≥4/4/4, po T8 ≥7/7/7; premia 1.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "quarter-plan-1",
+        "prompt": "Kapitał 5, wpływ odroczony 2, koszt 4. Kapitał po decyzji?",
+        "answer": "3",
+        "options": [
+          "3",
+          "1",
+          "7",
+          "11"
+        ],
+        "explanation": "5+2−4 = 3.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "quarter-plan-2",
+        "prompt": "Po T12 wskaźniki 12/9/12, wysoki kapitał. Czy cel obowiązkowy spełniony?",
+        "answer": "Nie, stabilność poniżej 10",
+        "options": [
+          "Nie, stabilność poniżej 10",
+          "Tak, suma przekracza 30",
+          "Tak, dwa przekraczają 11",
+          "Tak, kapitał wystarczy"
+        ],
+        "explanation": "Każdy wskaźnik musi osiągnąć próg.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Wyjaśnij kolejność rozliczeń kwartału.",
+      "Wpływy odroczone, warunki, jedna decyzja, aktualizacja kapitału i wskaźników, ewentualna premia."
+    ],
+    "extraOpen": [
+      [
+        "Dlaczego maksymalizacja kapitału w każdym kwartale może być zła?",
+        "Może pozbawić organizację przyszłych efektów inwestycji i uniemożliwić osiągnięcie celów."
+      ]
     ],
     "legacyRecall": false
   },
@@ -2402,6 +2847,95 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Dywizje mogą utrzymywać własne podobne funkcje."
       }
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "staffing-capacity",
+    "group": "W4",
+    "groupTitle": "Struktury organizacyjne",
+    "title": "Projektowanie zespołu: kompetencje, obciążenie i hierarchia",
+    "source": "Rozwinięcie modułu W4 · autorskie przykłady",
+    "sections": [
+      [
+        "Zasoby i kompetencje",
+        "W ćwiczeniu pracownik ma dwie jednostki pracy na turę. Zadanie wymaga dwóch kompetencji, każda zużywa jednostkę. Jedna osoba może wykonać całe zadanie, jeśli ma obie kompetencje i dwie wolne jednostki."
+      ],
+      [
+        "Ograniczenia kadrowe",
+        "Koszty zatrudnienia wynoszą 1 lub 2 żetony. Limit rośnie 12, 13, 14, 15. Między turami najwyżej dwa zatrudnienia; zwolnienie uwalnia koszt, lecz zwolniona osoba nie wraca. Dostępność pracy odnawia się co turę."
+      ],
+      [
+        "Projekt końcowy",
+        "Po czwartej turze skład jest zamrożony. Kierownik ma kompetencję operacyjną; pozostałych grupujemy w 2–4 komórki z osobami odpowiedzialnymi. Każdy zajmuje jedno formalne miejsce, maksymalna rozpiętość wynosi 4. Struktura wynika z zadań i kompetencji."
+      ]
+    ],
+    "body": "W ćwiczeniu pracownik ma dwie jednostki pracy na turę. Zadanie wymaga dwóch kompetencji, każda zużywa jednostkę. Jedna osoba może wykonać całe zadanie, jeśli ma obie kompetencje i dwie wolne jednostki. Koszty zatrudnienia wynoszą 1 lub 2 żetony. Limit rośnie 12, 13, 14, 15. Między turami najwyżej dwa zatrudnienia; zwolnienie uwalnia koszt, lecz zwolniona osoba nie wraca. Dostępność pracy odnawia się co turę. Po czwartej turze skład jest zamrożony. Kierownik ma kompetencję operacyjną; pozostałych grupujemy w 2–4 komórki z osobami odpowiedzialnymi. Każdy zajmuje jedno formalne miejsce, maksymalna rozpiętość wynosi 4. Struktura wynika z zadań i kompetencji.",
+    "example": "Osoba z kompetencjami obsługa i logistyka wykonuje zadanie wymagające obu — zużywa dwie jednostki i nie ma pozostałej zdolności.",
+    "trap": "Koszt pracownika nie jest liczbą jego jednostek pracy.",
+    "flashcards": [
+      {
+        "id": "staffing-capacity-f1",
+        "prompt": "Jednostka pracy",
+        "answer": "Jedna wymagana kompetencja w zadaniu.",
+        "explanation": ""
+      },
+      {
+        "id": "staffing-capacity-f2",
+        "prompt": "Podwójna kompetencja",
+        "answer": "Jedna osoba może wykonać obie części zadania kosztem dwóch jednostek.",
+        "explanation": ""
+      },
+      {
+        "id": "staffing-capacity-f3",
+        "prompt": "Limit zatrudnień",
+        "answer": "Między turami najwyżej dwa nowe zatrudnienia.",
+        "explanation": ""
+      },
+      {
+        "id": "staffing-capacity-f4",
+        "prompt": "Rozpiętość w ćwiczeniu",
+        "answer": "Maksymalnie 4 bezpośrednich podwładnych.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "staffing-capacity-1",
+        "prompt": "Osoba ma obie kompetencje i jedną wolną jednostkę. Wykona samodzielnie całe zadanie?",
+        "answer": "Nie, potrzebuje dwóch jednostek",
+        "options": [
+          "Nie, potrzebuje dwóch jednostek",
+          "Tak, jedna wystarczy",
+          "Tak, jeżeli kosztuje 2 żetony",
+          "Tak, zawsze"
+        ],
+        "explanation": "Dwie wymagane kompetencje zużywają dwie jednostki.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "staffing-capacity-2",
+        "prompt": "Kierownik ma 5 bezpośrednich podwładnych. W tym ćwiczeniu:",
+        "answer": "Narusza limit rozpiętości",
+        "options": [
+          "Narusza limit rozpiętości",
+          "Spełnia limit 4",
+          "Ma zasięg 4",
+          "Ma dwa szczeble z definicji"
+        ],
+        "explanation": "Limit to cztery osoby bezpośrednio.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Jak dobrać skład do zadań?",
+      "Sprawdź kompetencje, jednostki pracy, budżet, przyszłe potrzeby i koszt zmian."
+    ],
+    "extraOpen": [
+      [
+        "Jak zaprojektować strukturę po ostatniej turze?",
+        "Kierownik z operacjami, 2–4 komórki, odpowiedzialni, jedno miejsce osoby i maksymalnie 4 podwładnych."
+      ]
     ],
     "legacyRecall": false
   },
@@ -3041,6 +3575,95 @@ const MANAGEMENT_TOPICS = [
     "legacyRecall": false
   },
   {
+    "id": "motivation-budget",
+    "group": "W5",
+    "groupTitle": "Motywowanie",
+    "title": "Laboratorium motywacji: H, M, znaczenie i pilność",
+    "source": "Rozwinięcie modułu W5 · autorskie przykłady",
+    "sections": [
+      [
+        "Dwa niezależne wyniki",
+        "H oznacza ograniczenie niezadowolenia, M motywację. W ćwiczeniu skuteczna interwencja wymaga H≥0 i M≥0. Nadwyżka ponad zero nie zwiększa punktów. Karty są uproszczonym modelem dydaktycznym, nie empiryczną skalą psychologiczną."
+      ],
+      [
+        "Wybór działań",
+        "Karta pasuje do dominującej potrzeby Maslowa, jest jednorazowa w turze i ma koszt. Maksymalnie dwie karty na osobę. Sumujemy ich efekty H/M, pilnujemy budżetu; w nowej turze dane audytu i dostępność kart są odnawiane."
+      ],
+      [
+        "Priorytety",
+        "W pierwszej turze liczy się liczba skutecznych interwencji. Później punkty to znaczenie Z + pilność P tylko przy spełnieniu obu progów. P=1 przy deficycie 0–3, P=2 przy 4–5, P=3 przy ≥6. Remis rozstrzyga niższy koszt."
+      ]
+    ],
+    "body": "H oznacza ograniczenie niezadowolenia, M motywację. W ćwiczeniu skuteczna interwencja wymaga H≥0 i M≥0. Nadwyżka ponad zero nie zwiększa punktów. Karty są uproszczonym modelem dydaktycznym, nie empiryczną skalą psychologiczną. Karta pasuje do dominującej potrzeby Maslowa, jest jednorazowa w turze i ma koszt. Maksymalnie dwie karty na osobę. Sumujemy ich efekty H/M, pilnujemy budżetu; w nowej turze dane audytu i dostępność kart są odnawiane. W pierwszej turze liczy się liczba skutecznych interwencji. Później punkty to znaczenie Z + pilność P tylko przy spełnieniu obu progów. P=1 przy deficycie 0–3, P=2 przy 4–5, P=3 przy ≥6. Remis rozstrzyga niższy koszt.",
+    "example": "H=−2, M=−3, Z=3; karta +2/+1 daje 0/−2, więc sama nie wystarcza. Druga +0/+2 doprowadza do 0/0, P=2 i wynik 5.",
+    "trap": "Nie punktujemy samego dodatniego H ani samego dodatniego M.",
+    "flashcards": [
+      {
+        "id": "motivation-budget-f1",
+        "prompt": "Warunek skutecznej interwencji",
+        "answer": "H ≥ 0 i M ≥ 0.",
+        "explanation": ""
+      },
+      {
+        "id": "motivation-budget-f2",
+        "prompt": "Pilność P",
+        "answer": "Deficyt 0–3:1, 4–5:2, ≥6:3.",
+        "explanation": ""
+      },
+      {
+        "id": "motivation-budget-f3",
+        "prompt": "Punktacja ważona",
+        "answer": "Z+P tylko przy osiągnięciu obu progów.",
+        "explanation": ""
+      },
+      {
+        "id": "motivation-budget-f4",
+        "prompt": "Ograniczenie kart",
+        "answer": "Jednorazowość w turze, maks. dwie na osobę, zgodność potrzeby.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "motivation-budget-1",
+        "prompt": "H=−2, M=−3. Pilność?",
+        "answer": "2",
+        "options": [
+          "2",
+          "1",
+          "3",
+          "5"
+        ],
+        "explanation": "Suma deficytów 5 oznacza P=2.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "motivation-budget-2",
+        "prompt": "Po interwencji H=2, M=−1, Z=3, P=3. Punkty?",
+        "answer": "0",
+        "options": [
+          "0",
+          "6",
+          "3",
+          "5"
+        ],
+        "explanation": "Oba progi muszą być spełnione.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Jak ustala się pilność i wynik interwencji?",
+      "Zsumuj deficyty do zera, przypisz P, sprawdź H/M po kartach i dopiero przy obu progach dodaj Z+P."
+    ],
+    "extraOpen": [
+      [
+        "Dlaczego droższa karta nie zawsze jest lepsza?",
+        "Może dawać zbędną nadwyżkę H/M, blokować budżet albo nie odpowiadać potrzebie."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
     "id": "control",
     "group": "W6",
     "groupTitle": "Kontrolowanie",
@@ -3412,6 +4035,95 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Analiza strategiczna pozwala ocenić zasadność strategii."
       }
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "control-scoring",
+    "group": "W6",
+    "groupTitle": "Kontrolowanie",
+    "title": "Eksperci kontroli: wydajność, wady i premia budżetowa",
+    "source": "Rozwinięcie modułu W6 · autorskie przykłady",
+    "sections": [
+      [
+        "Obliczenia w 8 godzin",
+        "C = maksimum końcowych czasów stanowisk. N = floor(28800/C). W modelu gry wady stanowisk są rozłączne, więc p jest sumą ich wartości procentowych. S = floor(N × (1 − p/100)). Instrukcja zawiera też skrócony zapis bez pierwszego zaokrąglenia; tutaj stosujemy wyraźnie opisaną kolejność i przykład."
+      ],
+      [
+        "Karty i ograniczenia",
+        "Każda karta może być kupiona raz w danej fabryce. Sumujemy zmiany na stanowisku, czas nie może spaść poniżej 1 s, wadliwość poniżej zera. Budżet każdej fabryki jest odrębny. Spadek o 0,5 p.p. z 1,4% daje 0,9%."
+      ],
+      [
+        "Punktacja",
+        "4 pkt za podstawowy cel S, kolejne 4 za premium; analogicznie dla wadliwości. Jeśli oba cele podstawowe są spełnione, premia za niewydanie ≥10% wynosi 2, a ≥20% wynosi 4 (nie sumujemy). Maksymalnie 20 pkt."
+      ]
+    ],
+    "body": "C = maksimum końcowych czasów stanowisk. N = floor(28800/C). W modelu gry wady stanowisk są rozłączne, więc p jest sumą ich wartości procentowych. S = floor(N × (1 − p/100)). Instrukcja zawiera też skrócony zapis bez pierwszego zaokrąglenia; tutaj stosujemy wyraźnie opisaną kolejność i przykład. Każda karta może być kupiona raz w danej fabryce. Sumujemy zmiany na stanowisku, czas nie może spaść poniżej 1 s, wadliwość poniżej zera. Budżet każdej fabryki jest odrębny. Spadek o 0,5 p.p. z 1,4% daje 0,9%. 4 pkt za podstawowy cel S, kolejne 4 za premium; analogicznie dla wadliwości. Jeśli oba cele podstawowe są spełnione, premia za niewydanie ≥10% wynosi 2, a ≥20% wynosi 4 (nie sumujemy). Maksymalnie 20 pkt.",
+    "example": "Przy C=25 s, p=2%: N=1152, S=floor(1128,96)=1128. Jeżeli oba cele spełnione i zostało 20% budżetu, premia wynosi 4.",
+    "trap": "Nie zaokrąglaj sprawnych sztuk do najbliższej liczby; stosuj zaokrąglenie w dół.",
+    "flashcards": [
+      {
+        "id": "control-scoring-f1",
+        "prompt": "Czas zmiany",
+        "answer": "8 h = 28 800 sekund.",
+        "explanation": ""
+      },
+      {
+        "id": "control-scoring-f2",
+        "prompt": "N",
+        "answer": "floor(28800/C), wszystkie sztuki.",
+        "explanation": ""
+      },
+      {
+        "id": "control-scoring-f3",
+        "prompt": "S",
+        "answer": "floor(N × (1 − p/100)), sprawne sztuki.",
+        "explanation": ""
+      },
+      {
+        "id": "control-scoring-f4",
+        "prompt": "Premia budżetowa",
+        "answer": "2 za ≥10% lub 4 za ≥20%, pod warunkiem obu podstawowych celów.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "control-scoring-1",
+        "prompt": "C=25 s, p=2%. Liczba sprawnych sztuk?",
+        "answer": "1128",
+        "options": [
+          "1128",
+          "1129",
+          "1152",
+          "576"
+        ],
+        "explanation": "floor(1152×0,98)=1128.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "control-scoring-2",
+        "prompt": "Zostało 25% budżetu, ale nie spełniono normy wadliwości. Premia budżetowa?",
+        "answer": "0",
+        "options": [
+          "0",
+          "2",
+          "4",
+          "6"
+        ],
+        "explanation": "Oba cele podstawowe są konieczne.",
+        "difficulty": "medium"
+      }
+    ],
+    "open": [
+      "Wyprowadź S dla C=32 s i p=3%.",
+      "N=900, S=floor(900×0,97)=873."
+    ],
+    "extraOpen": [
+      [
+        "Jak porównać kombinacje kart?",
+        "Zastosuj efekty i ograniczenia, oblicz C,N,p,S, podstawowe i dodatkowe punkty oraz warunek premii."
+      ]
     ],
     "legacyRecall": false
   },
@@ -4857,6 +5569,540 @@ const MANAGEMENT_TOPICS = [
     "open": [
       "Porównaj postawę, zachowanie oraz cztery typy oporu O’Connora.",
       "Postawa to nastawienie, zachowanie to działanie; dwie osie oporu i cztery kombinacje."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-hofstede-types",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Hofstede: orientacje organizacyjne",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Cztery orientacje",
+        "W typologii opartej na strukturze–ludziach i rywalizacji–kooperacji wyróżnia się stabilizację i bezpieczeństwo, strukturę i rutynowe procedury, wspieranie inicjatyw jednostek i małych grup oraz realizację zadań."
+      ],
+      [
+        "Porównanie",
+        "Stabilizacja akcentuje kontrolę i reguły. Rutynowe procedury łączą uporządkowanie z relacjami współpracy. Inicjatywy akcentują twórcze rozwiązania i rywalizację. Realizacja zadań podkreśla elastyczność, decentralizację i współpracę."
+      ],
+      [
+        "Ograniczenia",
+        "Nie należy mieszać osi tej typologii z sześcioma wymiarami kultury narodowej ani wyciągać wniosków o pojedynczej osobie z klasyfikacji grupowej."
+      ]
+    ],
+    "body": "W typologii opartej na strukturze–ludziach i rywalizacji–kooperacji wyróżnia się stabilizację i bezpieczeństwo, strukturę i rutynowe procedury, wspieranie inicjatyw jednostek i małych grup oraz realizację zadań. Stabilizacja akcentuje kontrolę i reguły. Rutynowe procedury łączą uporządkowanie z relacjami współpracy. Inicjatywy akcentują twórcze rozwiązania i rywalizację. Realizacja zadań podkreśla elastyczność, decentralizację i współpracę. Nie należy mieszać osi tej typologii z sześcioma wymiarami kultury narodowej ani wyciągać wniosków o pojedynczej osobie z klasyfikacji grupowej.",
+    "example": "Zespół ma elastyczną strukturę, podejmuje decyzje lokalnie i współpracuje wokół celów: orientacja na realizację zadań.",
+    "trap": "Typy organizacyjne i wymiary kultury narodowej to różne ujęcia.",
+    "flashcards": [
+      {
+        "id": "culture-hofstede-types-f1",
+        "prompt": "Osie typologii",
+        "answer": "Struktura/ludzie, rywalizacja/kooperacja.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-hofstede-types-f2",
+        "prompt": "Stabilizacja",
+        "answer": "Kontrola, reguły i bezpieczeństwo.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-hofstede-types-f3",
+        "prompt": "Inicjatywy",
+        "answer": "Twórcze rozwiązania jednostek i małych grup.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-hofstede-types-f4",
+        "prompt": "Realizacja zadań",
+        "answer": "Elastyczność, decentralizacja i współpraca.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-hofstede-types-1",
+        "prompt": "Która orientacja akcentuje twórcze inicjatywy jednostek?",
+        "answer": "Wspieranie inicjatyw",
+        "options": [
+          "Wspieranie inicjatyw",
+          "Stabilizacja",
+          "Rutynowe procedury",
+          "Wyłącznie hierarchia"
+        ],
+        "explanation": "To odrębna orientacja w typologii.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-hofstede-types-2",
+        "prompt": "Czy typologia organizacyjna pozwala określić osobowość pracownika?",
+        "answer": "Nie",
+        "options": [
+          "Nie",
+          "Tak, zawsze",
+          "Tak, gdy jest kierownikiem",
+          "Tak, przy dużej próbie bez dodatkowych danych"
+        ],
+        "explanation": "Model dotyczy organizacji, nie determinuje jednostki.",
+        "difficulty": "medium"
+      }
+    ],
+    "open": [
+      "Wymień cztery orientacje.",
+      "Stabilizacja, struktura i rutyna, inicjatywy, realizacja zadań."
+    ],
+    "extraOpen": [
+      [
+        "Porównaj orientację na inicjatywy z realizacją zadań.",
+        "Obie mogą sprzyjać elastyczności, ale pierwsza akcentuje rywalizację i jednostki, druga współpracę i zadania."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-change-axes",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Zarębska: trzy wymiary gotowości do zmiany",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Trzy cechy",
+        "Innowacyjność i kreatywność (X), zespołowość (Y), bezpieczeństwo socjalne (Z). Każda cecha w modelu ma poziom niski 0 lub wysoki 1, co tworzy osiem kombinacji."
+      ],
+      [
+        "Diagnoza",
+        "Wysoka kreatywność nie wystarcza przy słabej współpracy; silne zespoły mogą nie tworzyć nowych rozwiązań. Niskie bezpieczeństwo może nasilać obawy. Działania powinny odpowiadać na rzeczywistą lukę."
+      ],
+      [
+        "Strategia",
+        "Model 1/1/1 oznacza korzystną kombinację, nie gwarancję sukcesu. Przy 1/0/1 warto rozwijać zespołowość, przy 0/1/1 kreatywność; przy 1/1/0 ograniczać przyczyny oporu i obaw. Zmiana jest procesem ciągłym, można wrócić do wcześniejszego etapu."
+      ]
+    ],
+    "body": "Innowacyjność i kreatywność (X), zespołowość (Y), bezpieczeństwo socjalne (Z). Każda cecha w modelu ma poziom niski 0 lub wysoki 1, co tworzy osiem kombinacji. Wysoka kreatywność nie wystarcza przy słabej współpracy; silne zespoły mogą nie tworzyć nowych rozwiązań. Niskie bezpieczeństwo może nasilać obawy. Działania powinny odpowiadać na rzeczywistą lukę. Model 1/1/1 oznacza korzystną kombinację, nie gwarancję sukcesu. Przy 1/0/1 warto rozwijać zespołowość, przy 0/1/1 kreatywność; przy 1/1/0 ograniczać przyczyny oporu i obaw. Zmiana jest procesem ciągłym, można wrócić do wcześniejszego etapu.",
+    "example": "Zespół ma pomysły i współpracuje, ale boi się utraty pracy. Priorytetem jest rzetelne wyjaśnienie skutków i wsparcie.",
+    "trap": "Ocena 0/1 jest uproszczeniem, nie pomiarem psychometrycznym.",
+    "flashcards": [
+      {
+        "id": "culture-change-axes-f1",
+        "prompt": "X",
+        "answer": "Innowacyjność i kreatywność.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-axes-f2",
+        "prompt": "Y",
+        "answer": "Zespołowość działań.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-axes-f3",
+        "prompt": "Z",
+        "answer": "Bezpieczeństwo socjalne.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-axes-f4",
+        "prompt": "1/1/1",
+        "answer": "Korzystna kombinacja trzech wysokich cech, nie gwarancja.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-change-axes-1",
+        "prompt": "Która cecha odpowiada za zespołowość?",
+        "answer": "Y",
+        "options": [
+          "Y",
+          "X",
+          "Z",
+          "Żadna"
+        ],
+        "explanation": "Y opisuje współpracę.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-change-axes-2",
+        "prompt": "X=1,Y=0,Z=1. Najbardziej bezpośredni obszar poprawy?",
+        "answer": "Zespołowość",
+        "options": [
+          "Zespołowość",
+          "Wyłącznie kreatywność",
+          "Zmniejszenie bezpieczeństwa",
+          "Zwiększenie centralizacji zawsze"
+        ],
+        "explanation": "Słaba jest współpraca.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Omów trzy osie Zarębskiej.",
+      "Kreatywność, zespołowość, bezpieczeństwo; osiem kombinacji, diagnoza i dobór działań."
+    ],
+    "extraOpen": [
+      [
+        "Co zrobić przy X=0,Y=1,Z=1?",
+        "Rozwijać kreatywność: bezpieczne eksperymenty, uczenie się i udział w poszukiwaniu rozwiązań."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-change-roles",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Uczestnicy zmian i kompetencje lidera",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Role w procesie",
+        "Inspiratorzy na najwyższym szczeblu formułują przesłanie i koordynują. Orędownicy komunikują wizję. Propagatorzy o nieformalnym autorytecie pomagają wdrażać zmianę i oceniać gotowość. Adresaci to ludzie, których zmiana dotyczy."
+      ],
+      [
+        "Przywódcy",
+        "W typologii Czerskiej rzemieślnik usprawnia procedury i produkty, wojownik dżungli koncentruje się na władzy, człowiek firmy na stabilności i lojalności, hazardzista na zdecydowaniu i ryzyku. To modelowe wzorce, nie etykiety osób."
+      ],
+      [
+        "Kompetencje",
+        "Zarządzanie uwagą: jasny kierunek. Zarządzanie rozumieniem: zrozumiałe komunikaty. Zarządzanie zaufaniem: konsekwencja. Samoświadomość i samokontrola: rozpoznawanie własnych możliwości. Superlider wspiera samodzielne kierowanie sobą."
+      ]
+    ],
+    "body": "Inspiratorzy na najwyższym szczeblu formułują przesłanie i koordynują. Orędownicy komunikują wizję. Propagatorzy o nieformalnym autorytecie pomagają wdrażać zmianę i oceniać gotowość. Adresaci to ludzie, których zmiana dotyczy. W typologii Czerskiej rzemieślnik usprawnia procedury i produkty, wojownik dżungli koncentruje się na władzy, człowiek firmy na stabilności i lojalności, hazardzista na zdecydowaniu i ryzyku. To modelowe wzorce, nie etykiety osób. Zarządzanie uwagą: jasny kierunek. Zarządzanie rozumieniem: zrozumiałe komunikaty. Zarządzanie zaufaniem: konsekwencja. Samoświadomość i samokontrola: rozpoznawanie własnych możliwości. Superlider wspiera samodzielne kierowanie sobą.",
+    "example": "Nieformalny ekspert przekonuje grupę do pilotażu i zgłasza jej obawy kierownictwu: propagator.",
+    "trap": "Formalne stanowisko nie jest tożsame z nieformalnym wpływem.",
+    "flashcards": [
+      {
+        "id": "culture-change-roles-f1",
+        "prompt": "Inspirator",
+        "answer": "Nadaje kierunek i koordynuje zmianę.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-roles-f2",
+        "prompt": "Orędownik",
+        "answer": "Komunikuje wizję zmiany.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-roles-f3",
+        "prompt": "Propagator",
+        "answer": "Wspiera wdrożenie dzięki nieformalnemu autorytetowi.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-roles-f4",
+        "prompt": "Superlider",
+        "answer": "Rozwija zdolność ludzi do samokierowania.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-change-roles-1",
+        "prompt": "Która rola wykorzystuje nieformalny autorytet do wdrażania?",
+        "answer": "Propagator",
+        "options": [
+          "Propagator",
+          "Adresat z definicji",
+          "Wyłącznie inspirator",
+          "Wyłącznie rzecznik"
+        ],
+        "explanation": "Propagator wspiera praktyczne wdrożenie.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-change-roles-2",
+        "prompt": "Konsekwencja zachowań lidera wspiera przede wszystkim:",
+        "answer": "Zarządzanie zaufaniem",
+        "options": [
+          "Zarządzanie zaufaniem",
+          "Wyłącznie zarządzanie kapitałem",
+          "Rozpiętość kierowania",
+          "Kontrolę końcową"
+        ],
+        "explanation": "Przewidywalność buduje zaufanie.",
+        "difficulty": "medium"
+      }
+    ],
+    "open": [
+      "Porównaj role uczestników zmian.",
+      "Inspirator — kierunek, orędownik — komunikacja, propagator — wdrożenie, adresaci — uczestnictwo."
+    ],
+    "extraOpen": [
+      [
+        "Jak lider może wspierać zmianę bez przymusu?",
+        "Komunikacja, przykład, wsparcie, rozwój kompetencji, udział i konsekwencja."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-opposition",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Diagnoza oporu i dobór interwencji",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Rozpoznanie",
+        "Opór może wskazywać brak informacji, realne zagrożenie, niepewność, brak umiejętności lub utratę wpływów. Rozróżnij przyczynę, jawność i świadomość; nie przypisuj wszystkim tej samej motywacji."
+      ],
+      [
+        "Metody",
+        "Informacyjna wyjaśnia zmianę, stymulacyjna pokazuje możliwe korzyści, edukacyjna rozwija kompetencje, partycypacyjna włącza pracowników. Można wykorzystać wsparcie nieformalnych liderów, konstruktywny spór i pilotaż."
+      ],
+      [
+        "Ograniczenia etyczne",
+        "W literaturze opisano również manipulowanie uwagą czy wywoływanie kryzysu. Nie są to zalecenia tego kursu: ukrywanie informacji i sztuczny kryzys mogą naruszyć zaufanie. Preferuj przejrzystą komunikację, wsparcie osób narażonych na skutki i uczciwą ocenę projektu."
+      ]
+    ],
+    "body": "Opór może wskazywać brak informacji, realne zagrożenie, niepewność, brak umiejętności lub utratę wpływów. Rozróżnij przyczynę, jawność i świadomość; nie przypisuj wszystkim tej samej motywacji. Informacyjna wyjaśnia zmianę, stymulacyjna pokazuje możliwe korzyści, edukacyjna rozwija kompetencje, partycypacyjna włącza pracowników. Można wykorzystać wsparcie nieformalnych liderów, konstruktywny spór i pilotaż. W literaturze opisano również manipulowanie uwagą czy wywoływanie kryzysu. Nie są to zalecenia tego kursu: ukrywanie informacji i sztuczny kryzys mogą naruszyć zaufanie. Preferuj przejrzystą komunikację, wsparcie osób narażonych na skutki i uczciwą ocenę projektu.",
+    "example": "Zespół nie akceptuje systemu, bo nie wie, jak obsłużyć wyjątki. Szkolenie i wspólne testy są lepszym pierwszym krokiem niż sankcje.",
+    "trap": "Przed wyborem metody zdiagnozuj przyczynę oporu.",
+    "flashcards": [
+      {
+        "id": "culture-opposition-f1",
+        "prompt": "Metoda informacyjna",
+        "answer": "Wyjaśnia cele, przebieg i skutki zmiany.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-opposition-f2",
+        "prompt": "Metoda edukacyjna",
+        "answer": "Rozwija umiejętności potrzebne po zmianie.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-opposition-f3",
+        "prompt": "Partycypacja",
+        "answer": "Włącza ludzi w projektowanie i wdrażanie.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-opposition-f4",
+        "prompt": "Opór jako feedback",
+        "answer": "Może ujawnić realną wadę projektu.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-opposition-1",
+        "prompt": "Przyczyną oporu jest brak umiejętności. Działanie?",
+        "answer": "Szkolenie i praktyka",
+        "options": [
+          "Szkolenie i praktyka",
+          "Ukrywanie informacji",
+          "Sankcja bez diagnozy",
+          "Wymiana logo"
+        ],
+        "explanation": "Edukacja odpowiada na brak kompetencji.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-opposition-2",
+        "prompt": "Pracownicy przedstawili dowody błędów nowego procesu. Co zrobić?",
+        "answer": "Zweryfikować i w razie potrzeby skorygować plan",
+        "options": [
+          "Zweryfikować i w razie potrzeby skorygować plan",
+          "Zignorować dowody",
+          "Uznać każdy sprzeciw za sabotaż",
+          "Wyłączyć kanał zgłoszeń"
+        ],
+        "explanation": "Opór może sygnalizować realny problem.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Porównaj trzy metody ograniczania oporu.",
+      "Informacyjna, edukacyjna i partycypacyjna; dobór do przyczyny."
+    ],
+    "extraOpen": [
+      [
+        "Dlaczego manipulacja może być przeciwskuteczna?",
+        "Podważa wiarygodność, zaufanie i możliwość rzetelnej diagnozy."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-trust-ethics",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Zaufanie, etyka i odpowiedzialność organizacji",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Zaufanie",
+        "Zaufanie jest oczekiwaniem, że druga strona postąpi rzetelnie i uwzględni nasze interesy. Warunki obejmują wiarygodność, życzliwość i przestrzeganie zasad. Zaufanie kształtuje kulturę i jest przez nią kształtowane."
+      ],
+      [
+        "Etyka",
+        "Kodeksy postępowania, procedury, szkolenia, kontrola etyczna i programy etyczne wspierają zgodność działań z wartościami. Sam dokument nie wystarcza: potrzebne są zachowania liderów, mechanizmy zgłaszania problemów i rzeczywista reakcja."
+      ],
+      [
+        "Budowa zaufania",
+        "To długofalowy proces, zależny od historii, stabilności reguł, doświadczeń oraz współpracy ludzi. Może ułatwiać dzielenie wiedzy, podejmowanie inicjatyw i ograniczać zbędną kontrolę. Nie znosi potrzeby proporcjonalnej kontroli ani odpowiedzialności."
+      ]
+    ],
+    "body": "Zaufanie jest oczekiwaniem, że druga strona postąpi rzetelnie i uwzględni nasze interesy. Warunki obejmują wiarygodność, życzliwość i przestrzeganie zasad. Zaufanie kształtuje kulturę i jest przez nią kształtowane. Kodeksy postępowania, procedury, szkolenia, kontrola etyczna i programy etyczne wspierają zgodność działań z wartościami. Sam dokument nie wystarcza: potrzebne są zachowania liderów, mechanizmy zgłaszania problemów i rzeczywista reakcja. To długofalowy proces, zależny od historii, stabilności reguł, doświadczeń oraz współpracy ludzi. Może ułatwiać dzielenie wiedzy, podejmowanie inicjatyw i ograniczać zbędną kontrolę. Nie znosi potrzeby proporcjonalnej kontroli ani odpowiedzialności.",
+    "example": "Firma deklaruje uczciwość, ale zataja błędy jakościowe. Przejrzyste raportowanie i naprawa problemu są warunkiem wiarygodności.",
+    "trap": "Zaufanie nie oznacza rezygnacji z wszystkich zabezpieczeń.",
+    "flashcards": [
+      {
+        "id": "culture-trust-ethics-f1",
+        "prompt": "Warunki zaufania",
+        "answer": "Wiarygodność, życzliwość, przestrzeganie zasad.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-trust-ethics-f2",
+        "prompt": "Kodeks etyczny",
+        "answer": "Spis norm i zasad postępowania.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-trust-ethics-f3",
+        "prompt": "Kultura zaufania",
+        "answer": "Wzorce sprzyjające rzetelności i współpracy.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-trust-ethics-f4",
+        "prompt": "Podwójna zależność",
+        "answer": "Kultura kształtuje zaufanie, zaufanie kształtuje kulturę.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-trust-ethics-1",
+        "prompt": "Czy kodeks sam gwarantuje etyczne zachowanie?",
+        "answer": "Nie, musi być stosowany",
+        "options": [
+          "Nie, musi być stosowany",
+          "Tak, jeśli jest długi",
+          "Tak, bez względu na liderów",
+          "Tak, jeśli ma logo"
+        ],
+        "explanation": "Istotna jest praktyka i egzekwowanie zasad.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-trust-ethics-2",
+        "prompt": "Zaufanie pozwala:",
+        "answer": "Ograniczać zbędną kontrolę przy zachowaniu odpowiedzialności",
+        "options": [
+          "Ograniczać zbędną kontrolę przy zachowaniu odpowiedzialności",
+          "Zawsze zlikwidować wszystkie zabezpieczenia",
+          "Gwarantować zysk",
+          "Pominąć ocenę ryzyka"
+        ],
+        "explanation": "Zaufanie i proporcjonalna kontrola mogą współistnieć.",
+        "difficulty": "hard"
+      }
+    ],
+    "open": [
+      "Jak zaufanie wspiera zmianę?",
+      "Ogranicza niepewność, sprzyja współpracy, zgłaszaniu problemów i uczeniu się."
+    ],
+    "extraOpen": [
+      [
+        "Jak wdrożyć kodeks etyczny w praktyce?",
+        "Jasne normy, szkolenie, przykład lidera, bezpieczne zgłoszenia i konsekwentne reakcje."
+      ]
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-context",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Czynniki kulturotwórcze i przyczyny zmian",
+    "source": "Rozwinięcie modułu W7 · autorskie przykłady",
+    "sections": [
+      [
+        "Zewnętrzne",
+        "Kultura społeczna, warunki ekonomiczne, prawne i technologiczne, rynek pracy, konkurencja i klienci wpływają na wartości i praktyki organizacji. Wpływ nie jest mechaniczny; firmy w podobnym otoczeniu mogą mieć różne kultury."
+      ],
+      [
+        "Wewnętrzne",
+        "Założyciele, historia, liderzy, interakcje społeczne, struktura, zadania, technologia i system nagradzania kształtują wzorce. Nowi ludzie wnoszą doświadczenia i mogą tworzyć subkultury."
+      ],
+      [
+        "Inicjowanie zmiany",
+        "Sygnały zewnętrzne obejmują zmianę popytu, technologii lub regulacji. Wewnętrzne to np. spadek jakości, problemy koordynacji i konflikt norm z celami. Zmiana celowa powinna być możliwa do oceny i utrwalenia; nie każda modyfikacja symbolu jest zmianą kultury."
+      ]
+    ],
+    "body": "Kultura społeczna, warunki ekonomiczne, prawne i technologiczne, rynek pracy, konkurencja i klienci wpływają na wartości i praktyki organizacji. Wpływ nie jest mechaniczny; firmy w podobnym otoczeniu mogą mieć różne kultury. Założyciele, historia, liderzy, interakcje społeczne, struktura, zadania, technologia i system nagradzania kształtują wzorce. Nowi ludzie wnoszą doświadczenia i mogą tworzyć subkultury. Sygnały zewnętrzne obejmują zmianę popytu, technologii lub regulacji. Wewnętrzne to np. spadek jakości, problemy koordynacji i konflikt norm z celami. Zmiana celowa powinna być możliwa do oceny i utrwalenia; nie każda modyfikacja symbolu jest zmianą kultury.",
+    "example": "Nowe wymagania klientów i powtarzalne reklamacje uruchamiają potrzebę zmiany praktyk jakościowych.",
+    "trap": "Przyczyna zmiany może być zewnętrzna, a sposób reakcji zależy od wnętrza organizacji.",
+    "flashcards": [
+      {
+        "id": "culture-context-f1",
+        "prompt": "Czynnik egzogeniczny",
+        "answer": "Pochodzi z otoczenia.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-context-f2",
+        "prompt": "Czynnik endogeniczny",
+        "answer": "Pochodzi z wnętrza organizacji.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-context-f3",
+        "prompt": "Subkultura",
+        "answer": "Odrębne wzorce części organizacji.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-context-f4",
+        "prompt": "Sygnał zmiany",
+        "answer": "Rozbieżność między aktualnymi warunkami, celami i praktykami.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-context-1",
+        "prompt": "Zmiana technologii dostępnej na rynku jest czynnikiem:",
+        "answer": "Egzogenicznym",
+        "options": [
+          "Egzogenicznym",
+          "Wyłącznie endogenicznym",
+          "Wyłącznie behawioralnym",
+          "Z definicji artefaktem osobowym"
+        ],
+        "explanation": "Pochodzi z otoczenia.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-context-2",
+        "prompt": "Nagradzanie ilości kosztem jakości to czynnik:",
+        "answer": "Wewnętrzny",
+        "options": [
+          "Wewnętrzny",
+          "Wyłącznie zewnętrzny",
+          "Demograficzny z definicji",
+          "Niezależny od kultury"
+        ],
+        "explanation": "System nagród tworzy wzorce zachowań.",
+        "difficulty": "medium"
+      }
+    ],
+    "open": [
+      "Porównaj czynniki endogeniczne i egzogeniczne.",
+      "Wnętrze: ludzie, historia, struktura, nagrody; otoczenie: rynek, technologia, prawo, społeczeństwo."
+    ],
+    "extraOpen": [
+      [
+        "Jak rozpoznać potrzebę zmiany kultury?",
+        "Szukaj rozbieżności wartości, zachowań i celów oraz sygnałów z otoczenia."
+      ]
     ],
     "legacyRecall": false
   }
