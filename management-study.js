@@ -64,6 +64,43 @@ const MANAGEMENT_STUDY=(()=>{
  const weak=groups.filter(g=>g.wrong>0).sort((a,b)=>b.wrong-a.wrong||a.accuracy-b.accuracy)[0]||null;
  return {next:topics.find(t=>!state.read[t.id])||null,due:cards.filter(q=>due(state.srs[q.id],now)).length,groups,weak};
  }
- return {DAY,intervals,validSchedule,schedule,due,priority,structures,relations,flowStep,demand,changeCases,quarterActions,quarterStart,quarterStep,validateProgress,learningPlan};
+
+ // Four-round staffing exercise; original dataset, source-inspired constraints.
+ const staffingPeople=[["A",2,["O","L"]],["B",1,["S"]],["C",2,["S","F"]],["D",1,["O"]],["E",2,["L","F"]],["F",2,["O","S"]],["G",2,["F","O"]],["H",2,["L","S"]],["I",2,["O","L"]],["J",2,["S","F"]]];
+ const staffingTasks=[[["O","L"],["S","F"],["O","S"],["L","F"]],[["O","O"],["L","F"],["S","S"],["O","L"],["F","S"]],[["F","F"],["O","L"],["S","O"],["L","L"],["S","F"]],[["O","F"],["L","S"],["O","O"],["F","L"],["S","S"],["O","L"]]];
+ const staffingStart=()=>({round:0,roster:[],retired:[],completed:0,cost:0});
+ function staffingStep(state,roster,assignments){
+  if(!state||!Number.isInteger(state.round)||state.round<0||state.round>=4||!Array.isArray(state.roster)||!Array.isArray(state.retired)||!Array.isArray(roster)||new Set(roster).size!==roster.length||!Array.isArray(assignments))return {error:"Nieprawidłowa tura lub skład."};
+  const people=new Map(staffingPeople.map(p=>[p[0],p])),budget=12+state.round,tasks=staffingTasks[state.round];
+  if(roster.some(id=>!people.has(id)||state.retired.includes(id)))return {error:"Nieznana lub wcześniej zwolniona osoba."};
+  const hired=roster.filter(id=>!state.roster.includes(id)),fired=state.roster.filter(id=>!roster.includes(id));
+  if(state.round>0&&hired.length>2)return {error:"Między turami wolno zatrudnić najwyżej dwie osoby."};
+  const cost=roster.reduce((n,id)=>n+people.get(id)[1],0);if(cost>budget)return {error:"Przekroczono limit kosztu kadry."};
+  if(assignments.length!==tasks.length)return {error:"Brak kompletu decyzji."};
+  const used=new Map(roster.map(id=>[id,0]));let done=0;
+  for(let i=0;i<tasks.length;i++){const pair=assignments[i];if(!Array.isArray(pair)||pair.length!==2)return {error:"Nieprawidłowy przydział."};if(!pair[0]&&!pair[1])continue;if(!pair[0]||!pair[1])return {error:"Zadanie "+(i+1)+": wybierz obie kompetencje lub pomiń obie."};
+   for(let j=0;j<2;j++){const id=pair[j];if(!used.has(id)||!people.get(id)[2].includes(tasks[i][j]))return {error:"Zadanie "+(i+1)+": brak pracownika lub wymaganej kompetencji."};used.set(id,used.get(id)+1);if(used.get(id)>2)return {error:"Przekroczono dwie jednostki pracy osoby "+id+"."}}
+   done++;
+  }
+  return {round:state.round+1,roster:[...roster],retired:[...new Set([...state.retired,...fired])],completed:state.completed+done,cost:state.cost+cost,done,budget,roundCost:cost,hired,fired};
+ }
+ function staffingStructure(state,director,groups){
+  if(state.round!==4||!Array.isArray(groups)||groups.length<2||groups.length>4||!state.roster.includes(director)||!staffingPeople.find(p=>p[0]===director)?.[2].includes("O"))return {error:"Wybierz dyrektora z kompetencją O i 2–4 komórki po czwartej turze."};
+  const seen=new Set([director]);for(const group of groups){if(!Array.isArray(group.members)||!group.members.includes(group.leader)||group.members.length>5)return {error:"Każda komórka potrzebuje kierownika w składzie i najwyżej czterech podwładnych."};for(const id of group.members){if(!state.roster.includes(id)||seen.has(id))return {error:"Każdy zatrudniony musi zajmować dokładnie jedno stanowisko."};seen.add(id)}}
+  if(seen.size!==state.roster.length)return {error:"Nie przydzielono wszystkich zatrudnionych."};return {ok:true,span:groups.length};
+ }
+ // Three rounds with independent audit data and reusable card pool per round.
+ const motivationPeople=[[["A","B",-2,-1,2],["B","U",-1,-3,3],["C","B",-3,-2,1]],[["A","U",-1,-2,2],["B","B",-3,-3,3],["C","U",-1,-1,1]],[["A","B",-2,-3,3],["B","U",-2,-2,1],["C","B",-1,-1,2]]];
+ const motivationCards=[["B",2,1,2000],["U",1,3,3000],["B",3,2,4000],["B",1,2,1000],["U",0,2,1000],["U",2,1,2000]];
+ const motivationBudgets=[6000,7000,6500],motivationStart=()=>({round:0,score:0,cost:0});
+ function motivationStep(state,assign){
+  if(!state||!Number.isInteger(state.round)||state.round<0||state.round>=motivationPeople.length||!Array.isArray(assign)||assign.length!==motivationCards.length||assign.some(v=>!Number.isInteger(v)||v<0||v>3))return {error:"Nieprawidłowy przydział."};
+  const people=motivationPeople[state.round],budget=motivationBudgets[state.round],hm=people.map(p=>[p[2],p[3]]),used=[0,0,0];let cost=0;
+  for(let i=0;i<assign.length;i++){if(!assign[i])continue;const j=assign[i]-1,c=motivationCards[i];if(c[0]!==people[j][1])return {error:"Karta "+(i+1)+" nie pasuje do potrzeby osoby "+people[j][0]+"."};if(++used[j]>2)return {error:"Maksymalnie dwie karty na osobę."};hm[j][0]+=c[1];hm[j][1]+=c[2];cost+=c[3]}
+  if(cost>budget)return {error:"Przekroczono budżet."};
+  let points=0,done=0;const rows=people.map((p,j)=>{const deficit=Math.max(0,-p[2])+Math.max(0,-p[3]),priority=deficit<=3?1:deficit<=5?2:3,ok=hm[j].every(v=>v>=0),score=ok?(state.round===0?1:p[4]+priority):0;done+=Number(ok);points+=score;return {id:p[0],h:hm[j][0],m:hm[j][1],priority,score}});
+  return {round:state.round+1,score:state.score+points,cost:state.cost+cost,points,done,roundCost:cost,budget,rows};
+ }
+ return {DAY,intervals,validSchedule,schedule,due,priority,structures,relations,flowStep,demand,changeCases,quarterActions,quarterStart,quarterStep,validateProgress,learningPlan,staffingPeople,staffingTasks,staffingStart,staffingStep,staffingStructure,motivationPeople,motivationCards,motivationBudgets,motivationStart,motivationStep};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=MANAGEMENT_STUDY;
