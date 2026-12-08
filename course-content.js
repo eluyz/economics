@@ -1670,7 +1670,7 @@ const ECON_CONTENT = {
         "Równowaga"
       ],
       0,
-      "Qs−Qd=55−40=15."
+      "Nadwyżka podaży to Qs−Qd=55−40=15 sztuk, ponieważ oferowana ilość przewyższa zapotrzebowanie."
     ],
     [
       "equilibrium",
@@ -2198,7 +2198,7 @@ const ECON_CONTENT = {
         "25 zł"
       ],
       0,
-      "25−18=7."
+      "Nadwyżka konsumenta to gotowość do zapłaty minus rzeczywista cena: 25−18=7 zł."
     ],
     [
       "welfare",
@@ -2270,7 +2270,7 @@ const ECON_CONTENT = {
         "6 zł/h"
       ],
       0,
-      "P·MP=4·6=24."
+      "Wartość produktu krańcowego pracy przy cenobiorcy to P·MP=4·6=24 zł/h."
     ],
     [
       "factors",
@@ -2318,7 +2318,7 @@ const ECON_CONTENT = {
         "40 zł"
       ],
       0,
-      "0,25·80+0,75·0=20."
+      "Wartość oczekiwana to średnia ważona wypłat: 0,25·80+0,75·0=20 zł."
     ],
     [
       "risk",
@@ -2330,7 +2330,7 @@ const ECON_CONTENT = {
         "−15 zł"
       ],
       0,
-      "EV−CE=60−45=15."
+      "Premia za ryzyko to różnica wartości oczekiwanej i ekwiwalentu pewności: EV−CE=60−45=15 zł."
     ],
     [
       "behavior",
