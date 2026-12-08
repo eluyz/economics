@@ -4109,5 +4109,755 @@ const MANAGEMENT_TOPICS = [
       }
     ],
     "legacyRecall": false
+  },
+  {
+    "id": "culture-hatch",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Modele kultury: Hatch i góra lodowa",
+    "source": "Rozszerzenie kultury · 3.3, strony PDF 13–18",
+    "sections": [
+      [
+        "Cztery rodzaje artefaktów",
+        "Językowe obejmują język, żargon, mity i opowieści; behawioralne — rytuały, ceremonie i tabu; fizyczne — wystrój, ubiór i symbole materialne; osobowe — bohaterów organizacyjnych będących wzorami postępowania."
+      ],
+      [
+        "Model Mary Jo Hatch",
+        "Założenia, wartości, artefakty i symbole są powiązane dynamicznie. Manifestacja łączy założenia z wartościami, realizacja wartości z artefaktami, symbolizacja artefakty z symbolami, a interpretacja symbole z założeniami. Kultura nie jest wyłącznie statyczną piramidą."
+      ],
+      [
+        "Góra lodowa",
+        "Widoczne wzorce zachowań i symbole są łatwiejsze do obserwacji. Głębiej ukryte wartości i normy nadają im znaczenie. Zmiana dekoracji nie wystarcza do zmiany głębokich przekonań. Modele są narzędziami interpretacji, a nie pełnym opisem rzeczywistości."
+      ]
+    ],
+    "body": "Językowe obejmują język, żargon, mity i opowieści; behawioralne — rytuały, ceremonie i tabu; fizyczne — wystrój, ubiór i symbole materialne; osobowe — bohaterów organizacyjnych będących wzorami postępowania. Założenia, wartości, artefakty i symbole są powiązane dynamicznie. Manifestacja łączy założenia z wartościami, realizacja wartości z artefaktami, symbolizacja artefakty z symbolami, a interpretacja symbole z założeniami. Kultura nie jest wyłącznie statyczną piramidą. Widoczne wzorce zachowań i symbole są łatwiejsze do obserwacji. Głębiej ukryte wartości i normy nadają im znaczenie. Zmiana dekoracji nie wystarcza do zmiany głębokich przekonań. Modele są narzędziami interpretacji, a nie pełnym opisem rzeczywistości.",
+    "example": "Zespół wprowadza rytuał omawiania błędów. Dopiero jego rzeczywiste znaczenie dla pracowników pozwala ocenić, czy wspiera uczenie się.",
+    "trap": "Symbolu nie należy interpretować bez kontekstu.",
+    "flashcards": [
+      {
+        "id": "culture-hatch-f1",
+        "prompt": "Cztery rodzaje artefaktów",
+        "answer": "Językowe, behawioralne, fizyczne, osobowe.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-hatch-f2",
+        "prompt": "Procesy w modelu Hatch",
+        "answer": "Manifestacja, realizacja, symbolizacja, interpretacja.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-hatch-f3",
+        "prompt": "Góra lodowa",
+        "answer": "Widoczne przejawy oraz ukryte wartości i normy.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-hatch-1",
+        "prompt": "Bohater organizacyjny jest artefaktem:",
+        "answer": "Osobowym",
+        "options": [
+          "Osobowym",
+          "Fizycznym",
+          "Finansowym",
+          "Technicznym"
+        ],
+        "explanation": "Stanowi wzór postępowania."
+      },
+      {
+        "id": "culture-hatch-2",
+        "prompt": "Który model przedstawia dynamiczne sprzężenia założeń, wartości, artefaktów i symboli?",
+        "answer": "Hatch",
+        "options": [
+          "Hatch",
+          "Webera",
+          "Vrooma",
+          "Taylora"
+        ],
+        "explanation": "Hatch pokazuje powiązania i procesy między składnikami."
+      }
+    ],
+    "open": [
+      "Porównaj Scheina, Hatch i górę lodową.",
+      "Schein: trzy poziomy; Hatch: dynamiczne powiązania i symbole; góra lodowa: widoczne przejawy i niewidoczny rdzeń."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-functions",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Funkcje kultury według Scheina i Sikorskiego",
+    "source": "Rozszerzenie kultury · 3.4, strony PDF 18–21",
+    "sections": [
+      [
+        "Integracja wewnętrzna",
+        "Wspólny język, granice grupy, zasady statusu i władzy, poczucie bezpieczeństwa i przynależności, reguły nagród i sankcji. Kultura pomaga przewidywać zachowania innych."
+      ],
+      [
+        "Adaptacja zewnętrzna",
+        "Wspólne rozumienie misji, celów, metod działania, kryteriów oceny oraz sposobów korygowania działań wobec zmian otoczenia."
+      ],
+      [
+        "Sikorski",
+        "Funkcja integracyjna spaja grupę; percepcyjna dostarcza wspólnego sposobu interpretacji świata; adaptacyjna ułatwia dostosowanie. Wspólne interpretacje mogą też ograniczać dostrzeganie nowych informacji."
+      ]
+    ],
+    "body": "Wspólny język, granice grupy, zasady statusu i władzy, poczucie bezpieczeństwa i przynależności, reguły nagród i sankcji. Kultura pomaga przewidywać zachowania innych. Wspólne rozumienie misji, celów, metod działania, kryteriów oceny oraz sposobów korygowania działań wobec zmian otoczenia. Funkcja integracyjna spaja grupę; percepcyjna dostarcza wspólnego sposobu interpretacji świata; adaptacyjna ułatwia dostosowanie. Wspólne interpretacje mogą też ograniczać dostrzeganie nowych informacji.",
+    "example": "Zespół uzgadnia definicję błędu i sposób reakcji, dzięki czemu wspólnie ocenia wyniki.",
+    "trap": "Integracja nie gwarantuje prawidłowej adaptacji.",
+    "flashcards": [
+      {
+        "id": "culture-functions-f1",
+        "prompt": "Funkcja percepcyjna",
+        "answer": "Wspólny sposób interpretacji rzeczywistości.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-functions-f2",
+        "prompt": "Adaptacja zewnętrzna",
+        "answer": "Uzgodnienie celów i sposobów dostosowania do otoczenia.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-functions-f3",
+        "prompt": "Integracja wewnętrzna",
+        "answer": "Wspólny język, reguły i więzi.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-functions-1",
+        "prompt": "Która funkcja dostarcza wspólnego sposobu interpretacji sytuacji?",
+        "answer": "Percepcyjna",
+        "options": [
+          "Percepcyjna",
+          "Wyłącznie finansowa",
+          "Techniczna",
+          "Formalna"
+        ],
+        "explanation": "Dotyczy postrzegania i interpretacji."
+      },
+      {
+        "id": "culture-functions-2",
+        "prompt": "Uzgodnienie kryteriów oceny strategii wobec zmian rynku wspiera:",
+        "answer": "Adaptację zewnętrzną",
+        "options": [
+          "Adaptację zewnętrzną",
+          "Wyłącznie hierarchię",
+          "Podział pracy",
+          "Wyłącznie socjalizację"
+        ],
+        "explanation": "Adaptacja wiąże kulturę z otoczeniem."
+      }
+    ],
+    "open": [
+      "Omów integrację, percepcję i adaptację.",
+      "Wyjaśnij wspólnotę, interpretację świata i dostosowanie do warunków oraz możliwe ograniczenia."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-competing",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Cameron i Quinn: wartości konkurujące",
+    "source": "Rozszerzenie kultury · 3.5, strony PDF 34–35",
+    "sections": [
+      [
+        "Dwa wymiary",
+        "Elastyczność–stabilność oraz orientacja wewnętrzna–zewnętrzna. Model pomaga zrozumieć napięcia między różnymi kryteriami efektywności."
+      ],
+      [
+        "Cztery typy",
+        "Klan podkreśla wspólnotę, mentoring i pracę zespołową. Adhokracja — eksperymentowanie, przedsiębiorczość i innowacje. Hierarchia — formalne reguły, koordynację i stabilność. Rynek — wyniki, konkurencję i pozycję rynkową."
+      ],
+      [
+        "Diagnoza",
+        "Typy są idealizacjami; organizacja może łączyć ich elementy. W materiale opis typów i układ podpisów na schemacie nie są spójne, dlatego uczymy się charakterystyk i wymiarów, nie odtwarzamy tego układu graficznego."
+      ]
+    ],
+    "body": "Elastyczność–stabilność oraz orientacja wewnętrzna–zewnętrzna. Model pomaga zrozumieć napięcia między różnymi kryteriami efektywności. Klan podkreśla wspólnotę, mentoring i pracę zespołową. Adhokracja — eksperymentowanie, przedsiębiorczość i innowacje. Hierarchia — formalne reguły, koordynację i stabilność. Rynek — wyniki, konkurencję i pozycję rynkową. Typy są idealizacjami; organizacja może łączyć ich elementy. W materiale opis typów i układ podpisów na schemacie nie są spójne, dlatego uczymy się charakterystyk i wymiarów, nie odtwarzamy tego układu graficznego.",
+    "example": "Firma badawcza może wspierać eksperymenty w projektach, ale wymagać formalnej kontroli bezpieczeństwa.",
+    "trap": "Adhokracja nie oznacza braku odpowiedzialności.",
+    "flashcards": [
+      {
+        "id": "culture-competing-f1",
+        "prompt": "Klan",
+        "answer": "Wspólnota, mentoring, współpraca.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-competing-f2",
+        "prompt": "Adhokracja",
+        "answer": "Innowacyjność, eksperymenty, przedsiębiorczość.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-competing-f3",
+        "prompt": "Hierarchia a rynek",
+        "answer": "Reguły i stabilność kontra wyniki i konkurencja.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-competing-1",
+        "prompt": "Który typ akcentuje eksperymentowanie?",
+        "answer": "Adhokracja",
+        "options": [
+          "Adhokracja",
+          "Hierarchia",
+          "Klan",
+          "Rynek"
+        ],
+        "explanation": "Adhokracja ceni innowacyjność i elastyczność."
+      },
+      {
+        "id": "culture-competing-2",
+        "prompt": "Który typ akcentuje formalne reguły i koordynację?",
+        "answer": "Hierarchia",
+        "options": [
+          "Hierarchia",
+          "Adhokracja",
+          "Klan",
+          "Rynek"
+        ],
+        "explanation": "Hierarchia opiera się na przewidywalności i regułach."
+      }
+    ],
+    "open": [
+      "Porównaj cztery typy Camerona i Quinna.",
+      "Klan — ludzie; adhokracja — innowacje; hierarchia — reguły; rynek — wyniki i konkurencja."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-trompenaars",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Trompenaars i Hampden-Turner: cztery kultury",
+    "source": "Rozszerzenie kultury · 3.5, strony PDF 30–33",
+    "sections": [
+      [
+        "Osie",
+        "Egalitaryzm–hierarchia oraz orientacja na osobę–zadanie. Rodzina łączy hierarchię z orientacją osobową; wieża Eiffla hierarchię z zadaniem."
+      ],
+      [
+        "Dwa pozostałe typy",
+        "Pocisk sterowany to egalitarny model zadaniowy, nastawiony na cel i zespoły specjalistów. Inkubator jest egalitarny i osobowy, wspiera rozwój oraz twórczość jednostek."
+      ],
+      [
+        "Konsekwencje",
+        "Rodzina opiera się na osobistych więziach i autorytecie; wieża na rolach i procedurach; pocisk na czasowych projektach; inkubator na autonomii. Każdy typ wiąże się z innymi sposobami motywowania i zmian."
+      ]
+    ],
+    "body": "Egalitaryzm–hierarchia oraz orientacja na osobę–zadanie. Rodzina łączy hierarchię z orientacją osobową; wieża Eiffla hierarchię z zadaniem. Pocisk sterowany to egalitarny model zadaniowy, nastawiony na cel i zespoły specjalistów. Inkubator jest egalitarny i osobowy, wspiera rozwój oraz twórczość jednostek. Rodzina opiera się na osobistych więziach i autorytecie; wieża na rolach i procedurach; pocisk na czasowych projektach; inkubator na autonomii. Każdy typ wiąże się z innymi sposobami motywowania i zmian.",
+    "example": "Interdyscyplinarny zespół realizujący czasowy projekt przypomina pocisk sterowany.",
+    "trap": "Rodzina nie jest egalitarna tylko dlatego, że relacje są bliskie.",
+    "flashcards": [
+      {
+        "id": "culture-trompenaars-f1",
+        "prompt": "Rodzina",
+        "answer": "Hierarchia i osoba.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-trompenaars-f2",
+        "prompt": "Wieża Eiffla",
+        "answer": "Hierarchia i zadanie.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-trompenaars-f3",
+        "prompt": "Pocisk sterowany i inkubator",
+        "answer": "Egalitaryzm; odpowiednio zadanie i osoba.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-trompenaars-1",
+        "prompt": "Hierarchia i orientacja zadaniowa to:",
+        "answer": "Wieża Eiffla",
+        "options": [
+          "Wieża Eiffla",
+          "Rodzina",
+          "Inkubator",
+          "Pocisk sterowany"
+        ],
+        "explanation": "Formalne role i obowiązki."
+      },
+      {
+        "id": "culture-trompenaars-2",
+        "prompt": "Egalitaryzm i zadanie to:",
+        "answer": "Pocisk sterowany",
+        "options": [
+          "Pocisk sterowany",
+          "Wieża Eiffla",
+          "Rodzina",
+          "Inkubator"
+        ],
+        "explanation": "Zespoły skupiają się na celu."
+      }
+    ],
+    "open": [
+      "Omów cztery typy Trompenaarsa i Hampden-Turnera.",
+      "Dwie osie, cztery kombinacje, cechy przywództwa, ról i motywowania."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-sikorski",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Sikorski: dysonans kulturowy i relacje",
+    "source": "Rozszerzenie kultury · 3.5, strony PDF 33–34",
+    "sections": [
+      [
+        "Dysonans kulturowy",
+        "Różnice między wzorami myślenia i działania. Model zestawia akceptację lub odrzucenie dysonansu z relacjami antagonistycznymi lub nieantagonistycznymi."
+      ],
+      [
+        "Rywalizacja i dominacja",
+        "Rywalizacja: akceptacja różnic przy antagonistycznych relacjach. Dominacja: brak akceptacji różnic przy antagonistycznych relacjach; wspólny wzorzec dominuje."
+      ],
+      [
+        "Współdziałanie i adaptacja",
+        "Współdziałanie: akceptacja różnic i nieantagonistyczne relacje. Adaptacja: nieantagonistyczne relacje przy dążeniu do wspólnych wzorców i formalnych celów."
+      ]
+    ],
+    "body": "Różnice między wzorami myślenia i działania. Model zestawia akceptację lub odrzucenie dysonansu z relacjami antagonistycznymi lub nieantagonistycznymi. Rywalizacja: akceptacja różnic przy antagonistycznych relacjach. Dominacja: brak akceptacji różnic przy antagonistycznych relacjach; wspólny wzorzec dominuje. Współdziałanie: akceptacja różnic i nieantagonistyczne relacje. Adaptacja: nieantagonistyczne relacje przy dążeniu do wspólnych wzorców i formalnych celów.",
+    "example": "Różne zespoły zachowują własne metody, a zarazem współpracują bez konfliktu — przykład współdziałania.",
+    "trap": "Akceptacja różnic nie oznacza automatycznie rywalizacji.",
+    "flashcards": [
+      {
+        "id": "culture-sikorski-f1",
+        "prompt": "Dysonans kulturowy",
+        "answer": "Różnice we wzorcach myślenia i działania.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-sikorski-f2",
+        "prompt": "Współdziałanie",
+        "answer": "Akceptacja dysonansu i relacje nieantagonistyczne.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-sikorski-f3",
+        "prompt": "Dominacja",
+        "answer": "Brak akceptacji dysonansu i relacje antagonistyczne.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-sikorski-1",
+        "prompt": "Akceptacja różnic i nieantagonistyczne relacje oznaczają:",
+        "answer": "Współdziałanie",
+        "options": [
+          "Współdziałanie",
+          "Dominację",
+          "Rywalizację",
+          "Adaptację"
+        ],
+        "explanation": "Współdziałanie dopuszcza różnorodność."
+      },
+      {
+        "id": "culture-sikorski-2",
+        "prompt": "Brak akceptacji dysonansu i antagonistyczne relacje oznaczają:",
+        "answer": "Dominację",
+        "options": [
+          "Dominację",
+          "Adaptację",
+          "Współdziałanie",
+          "Rywalizację"
+        ],
+        "explanation": "Takie są dwa wymiary dominacji w modelu."
+      }
+    ],
+    "open": [
+      "Porównaj cztery typy Sikorskiego.",
+      "Dwie osie: akceptacja dysonansu oraz charakter relacji. Wyjaśnij każdą kombinację."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-peters-deal",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Peters, Deal i Kennedy: wyniki, ryzyko i informacja",
+    "source": "Rozszerzenie kultury · 3.5, strony PDF 36–41",
+    "sections": [
+      [
+        "Peters",
+        "Innowacja łączy orientację zewnętrzną i jakościową; działanie — zewnętrzną i ilościową; harmonia — wewnętrzną i jakościową; kontrola — wewnętrzną i ilościową. Innowacja sprzyja zmianom, działanie premiuje wyniki, harmonia współpracę, kontrola przewidywalność."
+      ],
+      [
+        "Deal i Kennedy",
+        "Dwa wymiary to poziom ryzyka i szybkość informacji zwrotnej. Opisane typy to kultura indywidualistów, hazardzistów (pracuj ciężko i baw się), rutyniarzy i zrównoważona. Pierwsza akcentuje sukces i ryzyko, druga intensywność działań i kontakty, trzecia procedury, czwarta długofalowe planowanie."
+      ],
+      [
+        "Uwaga do materiału",
+        "W opisie typów i podpisach schematu Deal–Kennedy występuje niespójność. Nie przypisujemy w tym kursie ćwiartek na podstawie tego schematu. Zapamiętaj kryteria oraz charakterystyki."
+      ]
+    ],
+    "body": "Innowacja łączy orientację zewnętrzną i jakościową; działanie — zewnętrzną i ilościową; harmonia — wewnętrzną i jakościową; kontrola — wewnętrzną i ilościową. Innowacja sprzyja zmianom, działanie premiuje wyniki, harmonia współpracę, kontrola przewidywalność. Dwa wymiary to poziom ryzyka i szybkość informacji zwrotnej. Opisane typy to kultura indywidualistów, hazardzistów (pracuj ciężko i baw się), rutyniarzy i zrównoważona. Pierwsza akcentuje sukces i ryzyko, druga intensywność działań i kontakty, trzecia procedury, czwarta długofalowe planowanie. W opisie typów i podpisach schematu Deal–Kennedy występuje niespójność. Nie przypisujemy w tym kursie ćwiartek na podstawie tego schematu. Zapamiętaj kryteria oraz charakterystyki.",
+    "example": "Zespół oceniany wyłącznie za wynik przypomina kulturę działania w typologii Petersa.",
+    "trap": "Nie utożsamiaj dwóch typologii tylko dlatego, że obie dotyczą wyników.",
+    "flashcards": [
+      {
+        "id": "culture-peters-deal-f1",
+        "prompt": "Osie Petersa",
+        "answer": "Orientacja wewnętrzna–zewnętrzna, podejście jakościowe–ilościowe.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-peters-deal-f2",
+        "prompt": "Osie Deal–Kennedy",
+        "answer": "Ryzyko i szybkość informacji zwrotnej.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-peters-deal-f3",
+        "prompt": "Kultura rutyniarzy",
+        "answer": "Procedury, dokumentowanie, solidność i proces.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-peters-deal-1",
+        "prompt": "Jakie kryteria stosują Deal i Kennedy?",
+        "answer": "Ryzyko i szybkość informacji zwrotnej",
+        "options": [
+          "Ryzyko i szybkość informacji zwrotnej",
+          "Centralizacja i formalizacja",
+          "Osoba i zadanie",
+          "Władza i wynagrodzenie"
+        ],
+        "explanation": "Model opiera się na ryzyku i feedbacku."
+      },
+      {
+        "id": "culture-peters-deal-2",
+        "prompt": "Orientacja wewnętrzna i jakościowa w modelu Petersa to:",
+        "answer": "Harmonia",
+        "options": [
+          "Harmonia",
+          "Działanie",
+          "Innowacja",
+          "Kontrola"
+        ],
+        "explanation": "Harmonia akcentuje ludzi i współpracę."
+      }
+    ],
+    "open": [
+      "Porównaj kryteria Petersa i Deal–Kennedy.",
+      "Peters: orientacja i podejście jakościowe/ilościowe; Deal–Kennedy: ryzyko i tempo feedbacku."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-three-axis",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Sułkowski: osiem typów kultury",
+    "source": "Rozszerzenie kultury · 3.5, strony PDF 41–44",
+    "sections": [
+      [
+        "Trzy wymiary",
+        "Indywidualizm–kolektywizm, hierarchia–równość oraz wysoka–niska tolerancja niepewności. Dwie wartości na każdej z trzech osi dają osiem kombinacji."
+      ],
+      [
+        "Typy indywidualistyczne",
+        "Skostniałe kierowanie: hierarchia i niska tolerancja; indywidualne korzyści: równość i niska tolerancja; przywództwo transformacyjne: hierarchia i wysoka tolerancja; śmiałkowie: równość i wysoka tolerancja."
+      ],
+      [
+        "Typy kolektywistyczne",
+        "Stabilizator: hierarchia i niska tolerancja; konserwatywna wspólnota: równość i niska tolerancja; prężne zespoły: hierarchia i wysoka tolerancja; dynamiczna wspólnota: równość i wysoka tolerancja. Typy idealne nie są oceną pracowników."
+      ]
+    ],
+    "body": "Indywidualizm–kolektywizm, hierarchia–równość oraz wysoka–niska tolerancja niepewności. Dwie wartości na każdej z trzech osi dają osiem kombinacji. Skostniałe kierowanie: hierarchia i niska tolerancja; indywidualne korzyści: równość i niska tolerancja; przywództwo transformacyjne: hierarchia i wysoka tolerancja; śmiałkowie: równość i wysoka tolerancja. Stabilizator: hierarchia i niska tolerancja; konserwatywna wspólnota: równość i niska tolerancja; prężne zespoły: hierarchia i wysoka tolerancja; dynamiczna wspólnota: równość i wysoka tolerancja. Typy idealne nie są oceną pracowników.",
+    "example": "Zespoły współpracują, mają autonomię i akceptują eksperymenty — przypomina dynamiczną wspólnotę.",
+    "trap": "Nie myl kolektywizmu z hierarchią; to niezależne osie.",
+    "flashcards": [
+      {
+        "id": "culture-three-axis-f1",
+        "prompt": "Trzy osie Sułkowskiego",
+        "answer": "Indywidualizm/kolektywizm, hierarchia/równość, tolerancja niepewności.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-three-axis-f2",
+        "prompt": "Dynamiczna wspólnota",
+        "answer": "Kolektywizm, równość, wysoka tolerancja.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-three-axis-f3",
+        "prompt": "Stabilizator",
+        "answer": "Kolektywizm, hierarchia, niska tolerancja.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-three-axis-1",
+        "prompt": "Ile kombinacji tworzą trzy dwuwartościowe osie?",
+        "answer": "8",
+        "options": [
+          "8",
+          "3",
+          "6",
+          "9"
+        ],
+        "explanation": "2 × 2 × 2 = 8."
+      },
+      {
+        "id": "culture-three-axis-2",
+        "prompt": "Kolektywizm, równość i wysoka tolerancja to:",
+        "answer": "Dynamiczna wspólnota",
+        "options": [
+          "Dynamiczna wspólnota",
+          "Stabilizator",
+          "Skostniałe kierowanie",
+          "Indywidualne korzyści"
+        ],
+        "explanation": "Te trzy wartości definiują ten typ."
+      }
+    ],
+    "open": [
+      "Wymień osiem typów i wyjaśnij osie.",
+      "Cztery typy indywidualistyczne i cztery kolektywistyczne, połączenia hierarchii/równości i tolerancji niepewności."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-change-models",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Modele zmian: podejście systemowe, OD i Dyer",
+    "source": "Rozszerzenie kultury · 4.1–4.2, strony PDF 52–63",
+    "sections": [
+      [
+        "Trzy nurty",
+        "Systemowy traktuje strukturę, technologię i ludzi jako powiązane elementy (Leavitt). Behawioralny akcentuje planowany rozwój organizacji (OD), postawy, relacje i rozwój kadr. Zintegrowany łączy strategię, kompetencje, uczenie się i udział ludzi."
+      ],
+      [
+        "Kilmann",
+        "Ujawnienie norm, wyznaczenie kierunku, ustalenie nowych norm, rozpoznanie luki i jej eliminacja. Zmiana może być dobrowolna lub przymusowa, radykalna lub ewolucyjna, reaktywna lub proaktywna, regresywna, adaptacyjna lub innowacyjna."
+      ],
+      [
+        "Dyer",
+        "Stare wzorce prowadzą do kryzysu; symbole tracą wiarygodność; pojawiają się nowe wzory; dochodzi do konfliktu; skuteczne nowe orientacje uzyskują akceptację; powstają nowe symbole i rytuały. Kolejny kryzys może rozpocząć nowy cykl."
+      ]
+    ],
+    "body": "Systemowy traktuje strukturę, technologię i ludzi jako powiązane elementy (Leavitt). Behawioralny akcentuje planowany rozwój organizacji (OD), postawy, relacje i rozwój kadr. Zintegrowany łączy strategię, kompetencje, uczenie się i udział ludzi. Ujawnienie norm, wyznaczenie kierunku, ustalenie nowych norm, rozpoznanie luki i jej eliminacja. Zmiana może być dobrowolna lub przymusowa, radykalna lub ewolucyjna, reaktywna lub proaktywna, regresywna, adaptacyjna lub innowacyjna. Stare wzorce prowadzą do kryzysu; symbole tracą wiarygodność; pojawiają się nowe wzory; dochodzi do konfliktu; skuteczne nowe orientacje uzyskują akceptację; powstają nowe symbole i rytuały. Kolejny kryzys może rozpocząć nowy cykl.",
+    "example": "Nowa technologia wymaga zmiany zadań, kompetencji i sposobu współpracy.",
+    "trap": "Model faz nie jest nieodwracalnym harmonogramem.",
+    "flashcards": [
+      {
+        "id": "culture-change-models-f1",
+        "prompt": "OD",
+        "answer": "Planowany rozwój organizacji i jakości relacji.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-models-f2",
+        "prompt": "Kilmann",
+        "answer": "Ujawnienie norm, kierunek, nowe normy, luka, eliminacja luki.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-change-models-f3",
+        "prompt": "Dyer",
+        "answer": "Cykl kryzysu, konfliktu wzorców i akceptacji nowych orientacji.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-change-models-1",
+        "prompt": "Który nurt skupia się na rozwoju postaw i relacji?",
+        "answer": "Behawioralny OD",
+        "options": [
+          "Behawioralny OD",
+          "Wyłącznie ilościowy",
+          "Klasyczny",
+          "Wyłącznie techniczny"
+        ],
+        "explanation": "OD akcentuje ludzi i relacje."
+      },
+      {
+        "id": "culture-change-models-2",
+        "prompt": "Co poprzedza eliminację luki u Kilmannа?",
+        "answer": "Identyfikacja luki",
+        "options": [
+          "Identyfikacja luki",
+          "Zamrożenie bez diagnozy",
+          "Wybór logo",
+          "Pomiar kosztu skali"
+        ],
+        "explanation": "Najpierw rozpoznaje się rozbieżność."
+      }
+    ],
+    "open": [
+      "Porównaj modele Lewina, Dyera i Kilmanna.",
+      "Lewin — trzy etapy, Dyer — cykl konfliktu i stabilizacji, Kilmann — normy i luka."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-life-tools",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Rozwój kultury i narzędzia jej kształtowania",
+    "source": "Rozszerzenie kultury · 4.3–4.5, strony PDF 63–70",
+    "sections": [
+      [
+        "Fazy Gagliardiego",
+        "Formułowanie założeń, rozwój, funkcjonowanie i dojrzałość. Założyciel wnosi wizję, grupa konfrontuje ją z doświadczeniem, wartości stabilizują się, a dojrzała kultura może utrwalać status quo."
+      ],
+      [
+        "Narzędzia",
+        "Redefinicja wartości, norm, symboli i misji; zmiana komunikacji, władzy, opisów stanowisk, szkoleń, motywacji i selekcji. Czerska grupuje metody w zarządzanie ludźmi, rozwiązania organizacyjne i pracę kierownika."
+      ],
+      [
+        "Społeczne uwarunkowania",
+        "Zmiana wymaga udziału ludzi, komunikacji i konsekwencji lidera. Kaskadowość oznacza przykład płynący z góry; zmiana zachowania i norm wymaga czasu. Nie można w pełni kontrolować wszystkich skutków kulturowych."
+      ]
+    ],
+    "body": "Formułowanie założeń, rozwój, funkcjonowanie i dojrzałość. Założyciel wnosi wizję, grupa konfrontuje ją z doświadczeniem, wartości stabilizują się, a dojrzała kultura może utrwalać status quo. Redefinicja wartości, norm, symboli i misji; zmiana komunikacji, władzy, opisów stanowisk, szkoleń, motywacji i selekcji. Czerska grupuje metody w zarządzanie ludźmi, rozwiązania organizacyjne i pracę kierownika. Zmiana wymaga udziału ludzi, komunikacji i konsekwencji lidera. Kaskadowość oznacza przykład płynący z góry; zmiana zachowania i norm wymaga czasu. Nie można w pełni kontrolować wszystkich skutków kulturowych.",
+    "example": "Kierownictwo samo stosuje nowe zasady feedbacku, a system nagród je wspiera.",
+    "trap": "Nie myl faz rozwoju kultury z trzema strategiami zmiany Gagliardiego.",
+    "flashcards": [
+      {
+        "id": "culture-life-tools-f1",
+        "prompt": "Fazy rozwoju Gagliardiego",
+        "answer": "Założenia, rozwój, funkcjonowanie, dojrzałość.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-life-tools-f2",
+        "prompt": "Kaskadowość",
+        "answer": "Przykład zmiany płynie od kadry kierowniczej.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-life-tools-f3",
+        "prompt": "Narzędzia korekty",
+        "answer": "HR, rozwiązania organizacyjne i praca kierownika.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-life-tools-1",
+        "prompt": "Który etap rozwoju kultury wiąże się z silną stabilizacją wartości?",
+        "answer": "Dojrzałość",
+        "options": [
+          "Dojrzałość",
+          "Formułowanie założeń",
+          "Początkowy dobór zespołu",
+          "Rozmrożenie"
+        ],
+        "explanation": "Dojrzała kultura może bronić status quo."
+      },
+      {
+        "id": "culture-life-tools-2",
+        "prompt": "Kaskadowość zmian oznacza:",
+        "answer": "Przykład płynący z góry",
+        "options": [
+          "Przykład płynący z góry",
+          "Wyłącznie zmianę logo",
+          "Zakaz uczenia się liderów",
+          "Brak udziału kierownictwa"
+        ],
+        "explanation": "Kierownicy powinni sami stosować nowe wzorce."
+      }
+    ],
+    "open": [
+      "Omów fazy Gagliardiego i narzędzia kształtowania kultury.",
+      "Cztery fazy rozwoju, wartości i normy, HR, struktura, komunikacja, praktyka kierownika."
+    ],
+    "legacyRecall": false
+  },
+  {
+    "id": "culture-reactions",
+    "group": "W7",
+    "groupTitle": "Kultura organizacyjna i zmiana",
+    "title": "Reakcje pracowników i jawność oporu",
+    "source": "Rozszerzenie kultury · 4.6–4.7, strony PDF 71–75",
+    "sections": [
+      [
+        "Krzywa okresu przejściowego",
+        "W modelu Hopsona opisywane są unieruchomienie, minimalizacja, obniżenie nastroju, akceptacja, testowanie, poszukiwanie znaczenia i internalizacja. To model opisowy, nie obowiązkowa kolejność doświadczeń każdej osoby."
+      ],
+      [
+        "Postawy i zachowania",
+        "Można rozróżnić przeciwników, tradycjonalistów, obojętnych, widzów i amatorów zmian. Nastawienie wewnętrzne nie musi być identyczne z działaniem na zewnątrz."
+      ],
+      [
+        "O’Connor i Sikorski",
+        "Opór czynny utrudnia zmianę, bierny polega na powstrzymywaniu się od działań. O’Connor rozróżnia opór świadomy/nieświadomy oraz jawny/ukryty: sabotażysta — świadomy ukryty, oponent — świadomy jawny, osoba tkwiąca w miejscu — nieświadomy ukryty, typ określany jako zombi — nieświadomy jawny. Nazwy odnoszą się do modelu zachowań, nie etykiet ludzi."
+      ]
+    ],
+    "body": "W modelu Hopsona opisywane są unieruchomienie, minimalizacja, obniżenie nastroju, akceptacja, testowanie, poszukiwanie znaczenia i internalizacja. To model opisowy, nie obowiązkowa kolejność doświadczeń każdej osoby. Można rozróżnić przeciwników, tradycjonalistów, obojętnych, widzów i amatorów zmian. Nastawienie wewnętrzne nie musi być identyczne z działaniem na zewnątrz. Opór czynny utrudnia zmianę, bierny polega na powstrzymywaniu się od działań. O’Connor rozróżnia opór świadomy/nieświadomy oraz jawny/ukryty: sabotażysta — świadomy ukryty, oponent — świadomy jawny, osoba tkwiąca w miejscu — nieświadomy ukryty, typ określany jako zombi — nieświadomy jawny. Nazwy odnoszą się do modelu zachowań, nie etykiet ludzi.",
+    "example": "Pracownik otwarcie przedstawia argumenty o ryzyku błędów; warto je przeanalizować.",
+    "trap": "Jawny opór nie musi być destrukcyjny.",
+    "flashcards": [
+      {
+        "id": "culture-reactions-f1",
+        "prompt": "Opór czynny",
+        "answer": "Działania utrudniające zmianę.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-reactions-f2",
+        "prompt": "Opór bierny",
+        "answer": "Powstrzymanie się od działań wdrażających zmianę.",
+        "explanation": ""
+      },
+      {
+        "id": "culture-reactions-f3",
+        "prompt": "Oponent u O’Connora",
+        "answer": "Świadomy i jawny opór.",
+        "explanation": ""
+      }
+    ],
+    "questions": [
+      {
+        "id": "culture-reactions-1",
+        "prompt": "Świadome i jawne zgłaszanie zastrzeżeń to w modelu O’Connora:",
+        "answer": "Oponent",
+        "options": [
+          "Oponent",
+          "Sabotażysta",
+          "Osoba tkwiąca w miejscu",
+          "Typ nieświadomy jawny"
+        ],
+        "explanation": "Oponent działa otwarcie i świadomie."
+      },
+      {
+        "id": "culture-reactions-2",
+        "prompt": "Powstrzymywanie się od czynności potrzebnych do wdrożenia to:",
+        "answer": "Opór bierny",
+        "options": [
+          "Opór bierny",
+          "Opór czynny z definicji",
+          "Internalizacja",
+          "Adaptacja z definicji"
+        ],
+        "explanation": "Brak działania jest formą oporu biernego."
+      }
+    ],
+    "open": [
+      "Porównaj postawę, zachowanie oraz cztery typy oporu O’Connora.",
+      "Postawa to nastawienie, zachowanie to działanie; dwie osie oporu i cztery kombinacje."
+    ],
+    "legacyRecall": false
   }
 ];
