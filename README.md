@@ -74,3 +74,7 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 ## Mikroekonomia — pogłębione lekcje podstawowe (ECO-005)
 
 20 nowych sekcji z przykładami i interpretacją (po jednej na każdy temat podstawowy): 91 sekcji core i 75 rozszerzeń, 166 łącznie. Między innymi: koszt krańcowy wyboru, realna dynamika dochodu, odwrotna funkcja popytu, równowaga bez wymiany, dwa przesunięcia rynku, klin podatkowy, rozwiązania narożne i kompensacja Hicksa/Slutsky’ego. Treści autorskie; nie zmieniają identyfikatorów, generatorów, punktacji ani postępów. Pełny audyt źródłowy pozostaje otwarty.
+
+## ECO-014 — pogłębienie 15 rozdziałów rozszerzających (2026-12-08)
+
+15 nowych autorskich przykładów: 90 sekcji rozszerzeń i 91 podstawowych, 181 łącznie. Między innymi Cournot, dyskryminacja cenowa, próg zawieszenia produkcji, subsydium, dobra publiczne, asymetria informacji, handel i ubezpieczenie. Bez zmian generatorów, identyfikatorów i postępów. Rozszerzenia podręcznikowe nie są potwierdzonym zakresem egzaminu; pełna recenzja pozostaje otwarta.
