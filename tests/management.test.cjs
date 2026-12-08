@@ -166,6 +166,6 @@ test('backup: strict known IDs, validation, no prototype injection and independe
  assert.throws(()=>s.validateProgress({...copy,read:JSON.parse('{"__proto__":true}')},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
- const p=s.learningPlan(data,qs,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
+ const grouped=data.flatMap(t=>t.questions.map(q=>({...q,group:t.group,topic:t.id})));const p=s.learningPlan(data,grouped,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
  assert.equal(p.due,307);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });
