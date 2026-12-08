@@ -22,9 +22,9 @@ test('management scripts parse and separate storage',()=>{
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
  const cards=data.flatMap(t=>[...t.flashcards,...t.questions.slice(0,t.legacyRecall?2:0)]);
- assert.equal(cards.length,307);assert.equal(new Set(cards.map(c=>c.id)).size,307);
+ assert.equal(cards.length,311);assert.equal(new Set(cards.map(c=>c.id)).size,311);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,231);
+ assert.equal(data.flatMap(t=>t.sections).length,260);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
@@ -167,5 +167,5 @@ test('backup: strict known IDs, validation, no prototype injection and independe
  assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
  const grouped=data.flatMap(t=>t.questions.map(q=>({...q,group:t.group,topic:t.id})));const p=s.learningPlan(data,grouped,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
- assert.equal(p.due,307);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
+ assert.equal(p.due,311);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });
