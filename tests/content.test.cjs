@@ -39,3 +39,11 @@ test('all 110 flashcards have usable terms and definitions',()=>{assert.deepEqua
 
 test('new original questions cover each of 35 topics twice and contain distinct options',()=>{const ids=[...Object.keys(c.core),...c.extension.map(l=>l[0])];for(const id of ids)assert.equal(c.scenarios.slice(60).filter(q=>q[0]===id).length,2);for(const q of c.scenarios.slice(60)){assert.equal(q[2].length,4);assert.equal(new Set(q[2]).size,4);assert.ok(q[4].length>20)}assert.equal(new Set(c.scenarios.map(q=>q[1])).size,c.scenarios.length)});
 test('open recall questions cover all topics with usable answers',()=>{assert.deepEqual(c.openQuestions.map(q=>q[0]).sort(),[...Object.keys(c.core),...c.extension.map(l=>l[0])].sort());for(const q of c.openQuestions){assert.equal(q.length,3);assert.ok(q[1].length>20&&q[2].length>50)}});
+
+
+test('deep reading expansion preserves all core topics and adds a distinct worked example per topic',()=>{
+ const expected={basics:'Wybór na marginesie',systems:'Efektywność a sprawiedliwość',productivity:'Tempo wzrostu realnego',ppf:'Nachylenie a jednostki',market:'Funkcja prosta i odwrotna',shifts:'Dwa wstrząsy naraz',equilibrium:'Kontrola dziedziny rozwiązania',controls:'Ilość oferowana a sprzedana',price:'Nachylenie nie jest elastycznością',arc:'Dlaczego średnie mają znaczenie',revenue:'Maksymalny utarg nie jest maksymalnym zyskiem',income:'Udział w wydatkach',cross:'Wybierz właściwe dobro w liczniku',supply:'Ciężar podatku z modelu liniowego',budget:'Dochód i cena zmieniają zbiór możliwości inaczej',utility:'Dodatnia, zerowa i ujemna UK',optimum:'Dlaczego zachłanne UK/P może zawieść',indifference:'Rozwiązania narożne i załamania',effects:'Hicks i Slutsky — różne punkty kompensacji',giffen:'Warunek Giffena i próg sumowania popytu'};
+ assert.deepEqual(Object.keys(expected).sort(),Object.keys(c.core).sort());
+ for(const [id,title] of Object.entries(expected)){const sections=c.core[id].sections;assert.equal(new Set(sections.map(s=>s[0])).size,sections.length,id);const section=sections.find(s=>s[0]===title);assert.ok(section && section[1].length>=180 && /[0-9]/.test(section[1]),id);}
+ assert.equal(Object.values(c.core).flatMap(l=>l.sections).length,91);
+});
