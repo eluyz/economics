@@ -1,0 +1,39 @@
+# ECO-AUDIT-002 — mapa tekstowa W1–W4
+Data: 2026-12-08. Baza: 8b07e3ce65e479c2c509dc2c3ed5be41f4b0b597 (Zarządzanie 4.0).
+Porównano tekst czterech wykładów (22, 24, 25, 38 numerowanych slajdów) z treścią sekcji core. Nie publikujemy źródeł, nazw instytucji ani osób prowadzących. Zakres kontroli to tekst; grafiki nie zostały niezależnie zweryfikowane wizualnie, w szczególności slajdy W4 13–14 mają brak tekstu. To mapa tematyczna, nie dowód pełnego pokrycia egzaminu.
+
+| Slajdy | Lekcje / zakres | Ocena po zmianach |
+|---|---|---|
+| W1 1–3 | organizacyjne/bibliografia | poza materiałem merytorycznym |
+| W1 4–6 | basics, alokacja, dochód, mechanizm cenowy | pokryte tekstowo |
+| W1 7–8 | productivity, technologia i przychody krańcowe | pokryte tekstowo |
+| W1 9–11 | ppf, koszt alternatywny, punkty i przesunięcia | tekstowo; grafika do audytu |
+| W1 12–16 | basics, systems, rynek, systemy, pozytywna/normatywna | pokryte tekstowo |
+| W1 17–22 | systems, productivity, modele, wskaźniki, wartości realne | pokryte tekstowo |
+| W2 1–2 | cele i organizacyjne | poza zakresem |
+| W2 3–9 | market, equilibrium, shifts, D/S i równowaga | tekstowo; grafiki do audytu |
+| W2 10–16 | shifts, dobra powiązane, dochód, preferencje i statyka | pokryte tekstowo |
+| W2 17–19 | shifts, koszty, technika, regulacja | pokryte tekstowo |
+| W2 20–23 | controls, pułap/podłoga, praca i zakupy | tekstowo; wykres W2 23 do weryfikacji |
+| W2 24 | zakończenie | poza zakresem |
+| W3 1–2 | cele i organizacyjne | poza zakresem |
+| W3 3–10 | price, arc, klasyfikacja, determinanty | tekstowo; poprawna klasyfikacja przez moduł |
+| W3 11–17 | revenue, price, szok podaży, utarg, cenobiorca, czas | pokryte tekstowo |
+| W3 18–21 | cross, income, rodzaje dóbr i zastosowania | pokryte tekstowo |
+| W3 22–25 | supply, skrajne przypadki, podatek | tekstowo; grafiki do audytu |
+| W4 1–4 | utility, budget, optimum, preferencje i ceny | pokryte tekstowo |
+| W4 5–6 | budget, koszt względny, dostępne koszyki | tekstowo; orientacja osi jawna |
+| W4 7–12 | utility, indifference, kompletność, przechodniość, KSS | pokryte tekstowo |
+| W4 13–14 | grafiki bez tekstu | NOT VERIFIED |
+| W4 15–20 | optimum, utility, indifference, UK/P | pokryte tekstowo |
+| W4 21–26 | income, budget, giffen, ścieżka dochodu | tekstowo; grafiki do audytu |
+| W4 27–31 | effects, giffen, oznaczenia C/D/E i kompensacja | pokryte tekstowo |
+| W4 32 | giffen, prestiż a ceteris paribus | pokryte tekstowo |
+| W4 33–37 | cross, effects, tabela znaków dla obu dóbr | pokryte tekstowo |
+| W4 38 | giffen, poziome sumowanie popytu | pokryte tekstowo |
+
+## Zmiany i ograniczenia
+- 14 nowych autorskich sekcji core (105 łącznie), doprecyzowanie skrajnej podaży; przeniesiono 15 sekcji z PR #11 (90 rozszerzeń), łącznie 195.
+- Wykład zawiera nieścisłości notacji znaku elastyczności i konwencji nachylenia linii budżetu; kurs używa jednoznacznego modułu i osi. Nie przenosimy błędów mechanicznie.
+- Zmiany wyłącznie w treściach mikroekonomii, testach treści i dokumentacji. Zarządzanie 4.0 pozostaje nienaruszone; nie zmieniano zapisów.
+- Do zamknięcia: wizualna kontrola źródłowych wykresów i laboratoriów, porównanie każdego zadania karty B z dostępnym oryginałem, pełna recenzja treści, dodatkowe rodziny zadań i testy. Osobno pozostają szczegółowe luki Zarządzania z MANAGEMENT-COVERAGE.md.
