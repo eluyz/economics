@@ -6,11 +6,11 @@ const vm=require('node:vm');
 const root=path.join(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'management-content.js'),'utf8');
 const data=vm.runInNewContext(source+'\nMANAGEMENT_TOPICS');
-test('management content: seven modules, 56 unique lessons, 112 unique validated questions',()=>{
- assert.equal(data.length,56);
- assert.equal(new Set(data.map(t=>t.id)).size,56);
+test('management content: seven modules, 66 unique lessons, 132 unique validated questions',()=>{
+ assert.equal(data.length,66);
+ assert.equal(new Set(data.map(t=>t.id)).size,66);
  assert.equal(new Set(data.map(t=>t.group)).size,7);
- const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,112);assert.equal(new Set(qs.map(q=>q.id)).size,112);
+ const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,132);assert.equal(new Set(qs.map(q=>q.id)).size,132);
  for(const t of data){for(const k of ['title','body','example','trap','source'])assert.ok(t[k].length>0,t.id);assert.equal(t.questions.length,2);for(const q of t.questions){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options.filter(x=>x===q.answer).length,1);assert.ok(q.prompt&&q.explanation)}}
 });
 test('management scripts parse and separate storage',()=>{
@@ -22,9 +22,9 @@ test('management scripts parse and separate storage',()=>{
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
  const cards=data.flatMap(t=>[...t.flashcards,...(t.legacyRecall?t.questions:[])]);
- assert.equal(cards.length,221);assert.equal(new Set(cards.map(c=>c.id)).size,221);
+ assert.equal(cards.length,251);assert.equal(new Set(cards.map(c=>c.id)).size,251);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,159);
+ assert.equal(data.flatMap(t=>t.sections).length,189);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
@@ -71,4 +71,24 @@ test('budget selection: global optimum, no cost, ties',()=>{
  assert.match(l.controlbudget.calc([6000,2500,4000,3500,5500,4500,7600]).summary,/A\+B; korzyść netto 3500.00/);
  assert.match(l.controlbudget.calc([0,1,2,1,2,1,2]).summary,/Brak; korzyść netto 0.00/);
  assert.match(l.controlbudget.calc([1,1,2,1,2,1,2]).summary,/A lub B lub C/);
+});
+
+test('SRS: intervals, overdue cards, reset, invalid data and stable UTC durations',()=>{
+ const s=require('../management-study.js'),t=Date.UTC(2026,2,28,12);
+ let x=null,now=t;for(const n of [1,3,7,14,30,60,60]){x=s.schedule(x,true,now);assert.equal(x.due-now,n*86400000);assert.equal(s.due(x,x.due-1),false);assert.equal(s.due(x,x.due),true);now=x.due}
+ x=s.schedule(x,false,now);assert.equal(x.level,0);assert.equal(x.due-now,600000);
+ assert.ok(s.due(undefined,t));assert.ok(s.due({level:90,due:0,last:0},t));
+ assert.deepEqual(s.priority([{id:'new'},{id:'old'}],{old:{level:1,last:t-86400000,due:t}},t).map(c=>c.id),['old','new']);
+});
+test('structural models: unique nodes, valid edges, distinction of relationships',()=>{
+ const s=require('../management-study.js');assert.equal(Object.keys(s.structures).length,7);
+ for(const m of Object.values(s.structures)){const ids=m.nodes.map(n=>n[0]);assert.equal(new Set(ids).size,ids.length);for(const [a,b] of m.edges)assert.ok(a!==b&&ids.includes(a)&&ids.includes(b))}
+ assert.equal(s.relations('line','w1').length,1);assert.deepEqual(s.relations('matrix','w1').map(r=>r.type),['polecenia funkcjonalne','koordynacja projektowa']);assert.equal(s.relations('staff','s')[0].type,'doradztwo');
+});
+test('six period flow: stock balance, independent totals, zero capacity and invalid round',()=>{
+ const s=require('../management-study.js');let state={round:0,stock:5},total=0,sold=0;
+ for(let i=0;i<6;i++){const prev=state;state=s.flowStep(state,20,15,'pull');assert.equal(prev.stock+state.production,state.sold+state.stock);assert.equal(state.sold+state.short,state.need);total+=state.cost;sold+=state.sold}
+ assert.equal(total,184);assert.equal(sold,86);assert.equal(state.stock,3);
+ assert.throws(()=>s.flowStep(state,20,15,'pull'));
+ assert.deepEqual(s.flowStep({round:0,stock:0},0,0,'push'),{round:1,stock:0,production:0,sold:0,short:12,cost:60,need:12});
 });

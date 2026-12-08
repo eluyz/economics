@@ -66,3 +66,7 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 ## Mikroekonomia — nauka w krótkich sesjach (kandydat)
 
 130 pytań sytuacyjnych (70 nowych, po dwa na każdy temat), 35 autorskich pytań otwartych z modelowymi odpowiedziami w lekcjach i osobnym trybie. Bank dodatkowy: 157 pytań (130 sytuacyjnych + 12 metod + 15 rozdziałów). Fiszki i quizy: wybór działu/tematu, 5/10/20 lub cały zakres, powtórka nieznanych kart i błędnych pytań. Samoocena nie zwiększa mastery. Zarządzanie 2.0 pozostaje bez zmian.
+
+## Zarządzanie — kurs 3.0
+
+66 lekcji, 189 sekcji, 251 fiszek, 132 ABCD, 73 pytania otwarte. Dodatkowo 7 schematów organizacyjnych z wyborem stanowiska i opisem relacji, 2 symulacje wieloetapowe oraz powtórki interwałowe (1/3/7/14/30/60 dób, błędna karta po 10 min). Dane wcześniejsze zachowane; starsze oceny kart bez daty nie otrzymują wymyślonej historii i są gotowe do ponownego zaplanowania. Interwały to czas upływający, nie lokalna północ. Symulacje autorskie; brak synchronizacji urządzeń i gwarancji kompletności egzaminacyjnej.
