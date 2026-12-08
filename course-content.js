@@ -241,6 +241,10 @@ const ECON_CONTENT = {
         [
           "Kontrola dziedziny rozwiązania",
           "Dla Qd=max(0,20−2P) oraz Qs=max(0,3P−60), zrównanie nieobciętych funkcji daje P=16 i Q=−12. To nie jest dopuszczalne rozwiązanie. Przy cenach od 10 do 20 oba obcięte wolumeny są zerowe, więc nie dochodzi do wymiany. Zawsze sprawdzaj, czy rozwiązanie algebraiczne ma sens ekonomiczny; nie wymuszaj dodatniej równowagi."
+        ],
+        [
+          "Produkcja niepodjęta — wykres bez przecięcia",
+          "Jeżeli minimalna cena, przy której producenci zaczynają oferować dodatnią ilość, przewyższa maksymalną cenę akceptowaną przez kupujących, krzywe dodatnich ilości nie przecinają się. Na wykresie P–Q podaż rozpoczyna się na osi P powyżej punktu przecięcia popytu z osią P. Przykład: sprzedawcy wymagają więcej niż 20 zł, a nabywcy zapłacą najwyżej 10 zł; nie ma dobrowolnej wymiany dodatniej ilości. Nie jest to niedobór wywołany ceną maksymalną, tylko brak ekonomicznie możliwej transakcji przy tych warunkach."
         ]
       ],
       "case": [
@@ -621,6 +625,10 @@ const ECON_CONTENT = {
         [
           "Dlaczego krzywe nie przecinają się i jak maleje KSS",
           "Załóż, że dwa różne poziomy użyteczności przecinają się w B. Jeżeli A jest obojętne względem B, a B względem C, przechodniość wymaga obojętności A i C. Gdy C zawiera więcej każdego pożądanego dobra niż A, monotoniczność przeczy temu wnioskowi. Dla U=XY=12 koszyki (2;6), (3;4), (4;3) dają tę samą użyteczność; średnia rezygnacja z Y za kolejne X maleje z 2 do 1. KSS punktowa wynosi odpowiednio 3, 4/3 i 3/4. Znak nachylenia i dodatni moduł KSS to różne konwencje."
+        ],
+        [
+          "Mapa gustów i punkt błogostanu",
+          "Różne kształty krzywych obojętności pokazują różne gusty. Przy osiach X i Y konsument gotów oddać więcej Y za dodatkowe X ma w rozważanym punkcie większą KSS i bardziej stromą krzywą. Gdy założenie «więcej znaczy lepiej» nie obowiązuje, najlepszy koszyk może znajdować się wewnątrz zbioru budżetowego. Przykład: U=−(X−3)²−(Y−2)², maksimum U=0 w (3;2); krzywe stałej użyteczności są okręgami wokół tego punktu, a oddalanie się obniża U. Przy Px=Py=1 i I=10 konsument wybiera (3;2), wydając 5 zł, mimo dostępnego budżetu 10 zł. Nie stosuj automatycznie reguły wyczerpania budżetu."
         ]
       ],
       "case": [
