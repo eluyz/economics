@@ -81,3 +81,6 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 
 ## ECO-AUDIT-002 — 2026-12-08
 Kandydat: 197 sekcji mikroekonomii (107 core + 90 rozszerzeń). Integracja 15 sekcji PR #11 i 16 uzupełnień (14 tekstowych i 2 po oględzinach wykresów W2/W4). [Mapa pokrycia](docs/ECO-AUDIT-002.md). Zarządzanie 4.0 zachowane. Kontrola grafik i pełna zgodność egzaminacyjna nadal otwarte.
+
+## ECO-AUDIT-003 — uzupełnienie materiałów i praktyki (2026-12-08)
+Mikroekonomia: 197 sekcji teorii, 90 rodzin zadań (20 nowych dla W1–W4), 31 laboratoriów (produkcja niepodjęta i błogostan). Obejrzano źródłowe wykresy W1–W4; raport ECO-AUDIT-002, aktualizacja 003. Zarządzanie: 80 lekcji, 242 sekcje (11 nowych), 5 symulacji wieloetapowych, w tym 4 rundy kadrowe z końcowym projektem struktury i 3 rundy motywowania H/M. Dane ćwiczeń autorskie; nie odtworzono oryginalnych kart. Zachowano ID i zapis postępów. Pełna zgodność karty B z oryginalnym zdjęciem, szczegółowe klasyfikacje książkowe i ręczna ocena wszystkich wariantów wykresów pozostają otwarte. Bez deklaracji 100% pokrycia egzaminu.
