@@ -108,6 +108,32 @@ const MANAGEMENT_TOPICS = [
           "Wygaszania zachowania"
         ],
         "explanation": "Rozdzielono proces na wyspecjalizowane czynności."
+      },
+      {
+        "id": "eff-case1",
+        "prompt": "Firma osiągnęła cel 100 raportów, ale potrzebowała dwa razy więcej godzin niż plan. Ocena?",
+        "answer": "Skuteczna, mniej sprawna w wykorzystaniu czasu",
+        "options": [
+          "Skuteczna, mniej sprawna w wykorzystaniu czasu",
+          "Nieskuteczna i sprawna",
+          "Skuteczna i zawsze sprawna",
+          "Nie można ocenić skuteczności"
+        ],
+        "explanation": "Cel osiągnięto, ale nakład czasu przekroczył plan.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "eff-case2",
+        "prompt": "Dwa zespoły dostarczają po 90 raportów przy celu 100. A zużywa 30 h, B 45 h. Który wniosek jest uzasadniony?",
+        "answer": "A ma wyższą wydajność pracy, oba mają 90% skuteczności",
+        "options": [
+          "A ma wyższą wydajność pracy, oba mają 90% skuteczności",
+          "B ma wyższą skuteczność",
+          "A ma 100% skuteczności",
+          "Oba mają identyczną wydajność"
+        ],
+        "explanation": "90/30=3, 90/45=2 raporty/h; realizacja celu 90%.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -173,6 +199,32 @@ const MANAGEMENT_TOPICS = [
           "Kontrolowaniem"
         ],
         "explanation": "Organizowanie ustala podział pracy i koordynację."
+      },
+      {
+        "id": "functions-case1",
+        "prompt": "Przydzielenie zadań i uprawnień po ustaleniu celu jest przede wszystkim:",
+        "answer": "Organizowaniem",
+        "options": [
+          "Organizowaniem",
+          "Kontrolowaniem",
+          "Prognozowaniem",
+          "Motywowaniem"
+        ],
+        "explanation": "Organizowanie ustala zadania i odpowiedzialność.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "functions-case2",
+        "prompt": "Po porównaniu wyniku z planem wykryto błąd prognozy. Co dalej w cyklu?",
+        "answer": "Wnioski i korekta kolejnego planu",
+        "options": [
+          "Wnioski i korekta kolejnego planu",
+          "Zawsze powtórzyć identyczny plan",
+          "Pominąć kontrolę następnym razem",
+          "Zmienić wyłącznie hierarchię"
+        ],
+        "explanation": "Kontrola tworzy sprzężenie zwrotne do planowania.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -238,6 +290,32 @@ const MANAGEMENT_TOPICS = [
           "Informacyjny"
         ],
         "explanation": "Styl rzeczywisty zależy od aktualnych celów i warunków."
+      },
+      {
+        "id": "manager-case1",
+        "prompt": "Kierownik zespołu konsultuje decyzję z pracownikami, a następnie ją podejmuje. Najbliższy styl?",
+        "answer": "Demokratyczny",
+        "options": [
+          "Demokratyczny",
+          "Leseferystyczny",
+          "Wyłącznie autokratyczny",
+          "Biurokratyczny z definicji"
+        ],
+        "explanation": "Konsultowanie i udział grupy wyróżniają styl demokratyczny.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "manager-case2",
+        "prompt": "Dyrektor ocenia wpływ zmian w sprzedaży na logistykę i finanse. Dominuje umiejętność:",
+        "answer": "Koncepcyjna",
+        "options": [
+          "Koncepcyjna",
+          "Manualna",
+          "Wyłącznie techniczna",
+          "Wykonawcza"
+        ],
+        "explanation": "Analiza współzależności całej organizacji jest umiejętnością koncepcyjną.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -361,6 +439,32 @@ const MANAGEMENT_TOPICS = [
           "Globalny trend demograficzny"
         ],
         "explanation": "Dostawca jest bezpośrednio związany z działalnością organizacji."
+      },
+      {
+        "id": "system-case1",
+        "prompt": "Produkcja zwiększa liczbę sztuk, magazyn się zapełnia, sprzedaż bez zmian. Co pokazuje sytuacja?",
+        "answer": "Lokalna poprawa nie musi poprawiać całego systemu",
+        "options": [
+          "Lokalna poprawa nie musi poprawiać całego systemu",
+          "Wydajność całego systemu zawsze rośnie",
+          "Magazyn nie należy do systemu",
+          "Sprzężenie zwrotne jest zbędne"
+        ],
+        "explanation": "Podsystemy są współzależne.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "system-case2",
+        "prompt": "Zmiana prawa pracy wpływa na wszystkie firmy w branży. To przede wszystkim:",
+        "answer": "Otoczenie dalsze",
+        "options": [
+          "Otoczenie dalsze",
+          "Transformacja wewnętrzna",
+          "Zasób rzeczowy",
+          "Wyłącznie otoczenie dostawców"
+        ],
+        "explanation": "Warunki prawne należą do otoczenia makro.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -446,6 +550,32 @@ const MANAGEMENT_TOPICS = [
           "Czasie pracy bez względu na wynik"
         ],
         "explanation": "Rezultat jest oceniany wobec celu."
+      },
+      {
+        "id": "drucker-case1",
+        "prompt": "Menedżer ocenia sukces wyłącznie po liczbie spotkań. Co powinien zmienić?",
+        "answer": "Powiązać działania z uzgodnionymi rezultatami",
+        "options": [
+          "Powiązać działania z uzgodnionymi rezultatami",
+          "Zwiększyć liczbę spotkań niezależnie od celu",
+          "Zrezygnować z oceny",
+          "Oceniać tylko staż"
+        ],
+        "explanation": "Drucker akcentuje wyniki i cele.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "drucker-case2",
+        "prompt": "Cele dwóch działów wzajemnie się wykluczają. W duchu ZPC należy:",
+        "answer": "Uzgodnić spójne cele wspierające cel organizacji",
+        "options": [
+          "Uzgodnić spójne cele wspierające cel organizacji",
+          "Dodać jeszcze sprzeczne wskaźniki",
+          "Nagradzać każdy dział bez względu na efekt całości",
+          "Zlikwidować informację zwrotną"
+        ],
+        "explanation": "Kaskada wymaga spójności poziomej i pionowej.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -521,6 +651,32 @@ const MANAGEMENT_TOPICS = [
           "Możliwości stosowania sankcji"
         ],
         "explanation": "Źródłem wpływu jest przyznanie korzyści."
+      },
+      {
+        "id": "authority-case1",
+        "prompt": "Pracownicy wykonują polecenia, bo obawiają się sankcji. Źródło władzy?",
+        "answer": "Przymus",
+        "options": [
+          "Przymus",
+          "Eksperckość",
+          "Odniesienie",
+          "Nagradzanie"
+        ],
+        "explanation": "Sankcja jest podstawą władzy przymusu.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "authority-case2",
+        "prompt": "Nieformalny lider jest naśladowany z powodu szacunku, nie specjalistycznej wiedzy. To głównie:",
+        "answer": "Władza odniesienia",
+        "options": [
+          "Władza odniesienia",
+          "Władza prawomocna",
+          "Władza przymusu",
+          "Władza nagradzania"
+        ],
+        "explanation": "Źródłem wpływu jest identyfikacja i szacunek.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -596,6 +752,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie interpersonalne"
         ],
         "explanation": "Koncepcyjne pozwalają dostrzec zależności systemowe."
+      },
+      {
+        "id": "grid-case1",
+        "prompt": "Kierownik ma orientację na zadania 9 i na ludzi 1. Która pozycja?",
+        "answer": "(9,1)",
+        "options": [
+          "(9,1)",
+          "(1,9)",
+          "(5,5)",
+          "(9,9)"
+        ],
+        "explanation": "Pierwsza współrzędna dotyczy zadań.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "grid-case2",
+        "prompt": "Dwa zespoły wykonują różne zadania i mają inną samodzielność. Czy punkt (9,9) gwarantuje najlepszy wynik obu?",
+        "answer": "Nie, model opisuje orientacje, nie gwarantuje wyniku",
+        "options": [
+          "Nie, model opisuje orientacje, nie gwarantuje wyniku",
+          "Tak, niezależnie od sytuacji",
+          "Tak, tylko dlatego że suma wynosi 18",
+          "Nie, bo model opisuje wyłącznie koszty"
+        ],
+        "explanation": "Skuteczność zależy również od kontekstu.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -681,6 +863,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie nagrody indywidualne"
         ],
         "explanation": "Cechy Byrne’a koncentrują się na całości procesu i współpracy."
+      },
+      {
+        "id": "modern-case1",
+        "prompt": "Firma organizuje pracę wokół realizacji zamówienia od początku do końca. To:",
+        "answer": "Orientacja procesowa",
+        "options": [
+          "Orientacja procesowa",
+          "Wyłącznie specjalizacja stanowisk",
+          "Wyłącznie centralizacja",
+          "Wzrost formalizacji z definicji"
+        ],
+        "explanation": "Proces łączy czynności tworzące rezultat.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "modern-case2",
+        "prompt": "Algorytm generuje prognozę z niekompletnych danych. Menedżer powinien przede wszystkim:",
+        "answer": "Zweryfikować jakość danych i ograniczenia prognozy",
+        "options": [
+          "Zweryfikować jakość danych i ograniczenia prognozy",
+          "Automatycznie wdrożyć decyzję",
+          "Usunąć nadzór",
+          "Zastąpić cel firmy wskaźnikiem modelu"
+        ],
+        "explanation": "Narzędzie wspiera, ale nie zastępuje odpowiedzialności.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -896,6 +1104,32 @@ const MANAGEMENT_TOPICS = [
           "Kontrola końcowa"
         ],
         "explanation": "Dobór odnosi się do dopasowania elementów; działanie do ich synchronizacji."
+      },
+      {
+        "id": "taylor-case1",
+        "prompt": "Kierownik porównuje metody pracy i opracowuje standard czynności. To najbliższe:",
+        "answer": "Naukowemu zarządzaniu Taylora",
+        "options": [
+          "Naukowemu zarządzaniu Taylora",
+          "Teorii potrzeb Maslowa",
+          "Teorii sprawiedliwości Adamsa",
+          "Modelowi Hatch"
+        ],
+        "explanation": "Taylor badał i standaryzował metody pracy.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "taylor-case2",
+        "prompt": "Dwa współpracujące stanowiska produkują 100 i 60 szt./h. Dopasowanie ich zdolności to u Adamieckiego:",
+        "answer": "Harmonia doboru",
+        "options": [
+          "Harmonia doboru",
+          "Wyłącznie harmonia działania",
+          "Reguła przekory",
+          "Władza ekspercka"
+        ],
+        "explanation": "Dobór odnosi się do zdolności elementów.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -961,6 +1195,32 @@ const MANAGEMENT_TOPICS = [
           "Kontrolowanie"
         ],
         "explanation": "Fayol wymienia koordynowanie osobno."
+      },
+      {
+        "id": "fayol-case1",
+        "prompt": "Dwa działy realizują jeden cel według sprzecznych planów. Zagrożona zasada?",
+        "answer": "Jedność kierownictwa",
+        "options": [
+          "Jedność kierownictwa",
+          "Wyłącznie wynagrodzenie",
+          "Porządek materialny z definicji",
+          "Władza odniesienia"
+        ],
+        "explanation": "Jedność kierownictwa zakłada wspólny plan i kierunek.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "fayol-case2",
+        "prompt": "Pracownik otrzymuje sprzeczne polecenia od dwóch przełożonych. Która zasada Fayola jest bezpośrednio naruszona?",
+        "answer": "Jedność rozkazodawstwa",
+        "options": [
+          "Jedność rozkazodawstwa",
+          "Jedność kierownictwa jako jedyna możliwa",
+          "Stabilność personelu",
+          "Centralizacja bez wyjątku"
+        ],
+        "explanation": "Jedność rozkazodawstwa dotyczy źródła poleceń dla osoby.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1026,6 +1286,32 @@ const MANAGEMENT_TOPICS = [
           "Brak dokumentowania"
         ],
         "explanation": "Formalne reguły mogą utrudniać szybką adaptację."
+      },
+      {
+        "id": "weber-case1",
+        "prompt": "Zatrudnienie według kwalifikacji zamiast znajomości odpowiada:",
+        "answer": "Biurokracji Webera",
+        "options": [
+          "Biurokracji Webera",
+          "Teorii X z definicji",
+          "Kulturze władzy z definicji",
+          "Wyłącznie Lean"
+        ],
+        "explanation": "Formalne kompetencje i bezosobowość ograniczają arbitralność.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "weber-case2",
+        "prompt": "Procedura nie pozwala rozwiązać nowego problemu mimo dowodów. Przykład ryzyka:",
+        "answer": "Nadmiernej sztywności formalnej",
+        "options": [
+          "Nadmiernej sztywności formalnej",
+          "Braku jakichkolwiek reguł",
+          "Zawsze decentralizacji",
+          "Braku podziału pracy"
+        ],
+        "explanation": "Procedura może utrudniać adaptację, gdy stosuje się ją mechanicznie.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1091,6 +1377,32 @@ const MANAGEMENT_TOPICS = [
           "Teorii wzmocnienia"
         ],
         "explanation": "Rozwiązanie zależy od okoliczności."
+      },
+      {
+        "id": "schools-case1",
+        "prompt": "Badanie wpływu relacji grupowych na wydajność należy przede wszystkim do nurtu:",
+        "answer": "Behawioralnego",
+        "options": [
+          "Behawioralnego",
+          "Ilościowego z definicji",
+          "Biurokratycznego",
+          "Wyłącznie administracyjnego"
+        ],
+        "explanation": "Nurt behawioralny analizuje ludzi i grupy.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "schools-case2",
+        "prompt": "Zespół porównuje harmonogramy przy ograniczeniach zasobów za pomocą modelu matematycznego. Nurt?",
+        "answer": "Ilościowy",
+        "options": [
+          "Ilościowy",
+          "Wyłącznie behawioralny",
+          "Kulturowy z definicji",
+          "Wyłącznie klasyczny"
+        ],
+        "explanation": "Modele ilościowe wspierają wybory i optymalizację.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1156,6 +1468,32 @@ const MANAGEMENT_TOPICS = [
           "Żaden"
         ],
         "explanation": "Najdłuższy czas cyklu (45 s) ogranicza przepustowość."
+      },
+      {
+        "id": "laws-case1",
+        "prompt": "Dział A 100 szt./h, B 80, C 120. Przepustowość ustalonej linii?",
+        "answer": "80 szt./h",
+        "options": [
+          "80 szt./h",
+          "100 szt./h",
+          "300 szt./h",
+          "120 szt./h"
+        ],
+        "explanation": "Najwolniejszy etap ogranicza całość.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "laws-case2",
+        "prompt": "A 80, B 80, C 110 szt./h. Poprawiono tylko A do 100. Efekt?",
+        "answer": "Przepustowość pozostaje 80 szt./h",
+        "options": [
+          "Przepustowość pozostaje 80 szt./h",
+          "Rośnie do 100 szt./h",
+          "Rośnie do 110 szt./h",
+          "Spada do 20 szt./h"
+        ],
+        "explanation": "B pozostaje wąskim gardłem.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1269,6 +1607,32 @@ const MANAGEMENT_TOPICS = [
           "Automatyczna poprawa jakości"
         ],
         "explanation": "Wyspecjalizowane etapy wymagają synchronizacji."
+      },
+      {
+        "id": "scale-case1",
+        "prompt": "Koszt stały 600 zł, koszt zmienny 4 zł/szt., Q=100. KJ?",
+        "answer": "10 zł",
+        "options": [
+          "10 zł",
+          "6 zł",
+          "4 zł",
+          "604 zł"
+        ],
+        "explanation": "600/100+4=10.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "scale-case2",
+        "prompt": "Po podwojeniu Q koszt jednostkowy spada, ale całkowity rośnie. Czy możliwe?",
+        "answer": "Tak, przy dodatnim koszcie zmiennym",
+        "options": [
+          "Tak, przy dodatnim koszcie zmiennym",
+          "Nie, są to zawsze te same kierunki",
+          "Tylko gdy koszt stały jest zerowy",
+          "Nie, bo KJ=KC"
+        ],
+        "explanation": "Koszt stały na sztukę spada, zmienne koszty sumaryczne rosną.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -1344,6 +1708,32 @@ const MANAGEMENT_TOPICS = [
           "Produkcja bez uwzględnienia odbiorcy"
         ],
         "explanation": "Popyt uruchamia uzupełnianie."
+      },
+      {
+        "id": "tps-case1",
+        "prompt": "Pracownik zatrzymuje linię po wykryciu wady. Jaka zasada?",
+        "answer": "Jidoka",
+        "options": [
+          "Jidoka",
+          "Produkcja pchana",
+          "Decentralizacja formalna",
+          "ZPC"
+        ],
+        "explanation": "Jidoka pozwala nie przekazywać wady dalej.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "tps-case2",
+        "prompt": "Linia bez potrzeby wytwarza więcej, niż odbiorca może wykorzystać. Jaka strata Lean?",
+        "answer": "Nadprodukcja",
+        "options": [
+          "Nadprodukcja",
+          "Wyłącznie zbędny ruch",
+          "Wyłącznie transport",
+          "Wyłącznie oczekiwanie"
+        ],
+        "explanation": "Powstają produkty bez aktualnego zapotrzebowania.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -1419,6 +1809,32 @@ const MANAGEMENT_TOPICS = [
           "Centralny plan produkcji"
         ],
         "explanation": "Laloux akcentuje samozarządzanie, pełnię i ewolucyjny cel."
+      },
+      {
+        "id": "teal-case1",
+        "prompt": "Pracownik posiada kilka ról o odrębnych odpowiedzialnościach. Najbliższa koncepcja?",
+        "answer": "Holakracja",
+        "options": [
+          "Holakracja",
+          "Biurokracja Webera z definicji",
+          "Akord Taylora",
+          "Teoria ERG"
+        ],
+        "explanation": "Holakracja operuje rolami i kręgami.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "teal-case2",
+        "prompt": "Zespół sam podejmuje decyzje, ale nie ustala odpowiedzialności ani zasad współpracy. Czy to wystarczy do samozarządzania?",
+        "answer": "Nie, autonomia wymaga odpowiedzialności i koordynacji",
+        "options": [
+          "Nie, autonomia wymaga odpowiedzialności i koordynacji",
+          "Tak, brak zasad jest warunkiem",
+          "Tak, jeśli brak przełożonego",
+          "Tak, jeśli ludzie mają tę samą płacę"
+        ],
+        "explanation": "Rozproszenie władzy nie oznacza chaosu.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -1719,6 +2135,32 @@ const MANAGEMENT_TOPICS = [
           "Strategiczne → misja → operacyjne"
         ],
         "explanation": "Cele są uszczegóławiane od ogólnych do konkretnych."
+      },
+      {
+        "id": "plans-case1",
+        "prompt": "Plan działu sprzedaży na realizację strategii firmy jest przede wszystkim:",
+        "answer": "Taktyczny",
+        "options": [
+          "Taktyczny",
+          "Strategiczny zawsze",
+          "Wyłącznie operacyjny",
+          "Nie jest planem"
+        ],
+        "explanation": "Plan taktyczny przekłada strategię na działanie jednostki.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "plans-case2",
+        "prompt": "Firma zmienia hasło misji, ale nie określa priorytetów ani zasobów. Czego brakuje?",
+        "answer": "Strategii i konkretnego planu",
+        "options": [
+          "Strategii i konkretnego planu",
+          "Wyłącznie logo",
+          "Jedynie nowej hierarchii",
+          "Wszystkich artefaktów"
+        ],
+        "explanation": "Misja opisuje powód istnienia, nie zastępuje strategii.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1784,6 +2226,32 @@ const MANAGEMENT_TOPICS = [
           "Planowania nie można korygować"
         ],
         "explanation": "Jest to funkcja każdego menedżera, nie tylko zarządu."
+      },
+      {
+        "id": "planning-case1",
+        "prompt": "Plan zakłada popyt 100, a wiarygodne dane wskazują 60. Która zasada uzasadnia korektę?",
+        "answer": "Adekwatność do warunków",
+        "options": [
+          "Adekwatność do warunków",
+          "Zakaz zmian planów",
+          "Jedność rozkazodawstwa",
+          "Wzmocnienie negatywne"
+        ],
+        "explanation": "Plan powinien odpowiadać przewidywanym warunkom.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "planning-case2",
+        "prompt": "Dwa działy planują użycie tej samej maszyny w tym samym czasie. Co zaniedbano?",
+        "answer": "Koordynację planów",
+        "options": [
+          "Koordynację planów",
+          "Wyłącznie ocenę osobowości",
+          "Wyłącznie kontrolę końcową",
+          "Decentralizację z definicji"
+        ],
+        "explanation": "Plany muszą być spójne z dostępnymi zasobami.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1859,6 +2327,32 @@ const MANAGEMENT_TOPICS = [
           "Nagrody sprzeczne z celami"
         ],
         "explanation": "Komunikacja, spójność i przeglądy wspierają realizację."
+      },
+      {
+        "id": "mbo-case1",
+        "prompt": "Pracownik ma ustalony cel, ale nie ma zasobów ani prawa decyzji. Co należy poprawić?",
+        "answer": "Zapewnić warunki i uprawnienia do realizacji",
+        "options": [
+          "Zapewnić warunki i uprawnienia do realizacji",
+          "Podwyższyć cel bez wsparcia",
+          "Znieść przeglądy",
+          "Ukryć cel"
+        ],
+        "explanation": "ZPC wymaga wykonalnych uzgodnień i zasobów.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "mbo-case2",
+        "prompt": "Wskaźnik liczby zamówień zwiększył liczbę reklamacji. Jak skorygować ZPC?",
+        "answer": "Połączyć ilość z jakością i przeglądać skutki",
+        "options": [
+          "Połączyć ilość z jakością i przeglądać skutki",
+          "Nagradzać jeszcze wyższą ilość",
+          "Nie mierzyć jakości",
+          "Zastąpić cel liczbą spotkań"
+        ],
+        "explanation": "Mierniki powinny wspierać rzeczywisty cel, a nie zachęcać do obchodzenia.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -1934,6 +2428,32 @@ const MANAGEMENT_TOPICS = [
           "Teorii ERG"
         ],
         "explanation": "Ograniczenia informacji i czasu uzasadniają wybór wystarczająco dobry."
+      },
+      {
+        "id": "decision-case1",
+        "prompt": "Powtarzalne zatwierdzanie faktur według procedury to decyzja:",
+        "answer": "Programowana",
+        "options": [
+          "Programowana",
+          "Nieprogramowana",
+          "Strategiczna z definicji",
+          "Podejmowana wyłącznie w niepewności"
+        ],
+        "explanation": "Powtarzalny problem ma regułę postępowania.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "decision-case2",
+        "prompt": "Dostępne są wiarygodne prawdopodobieństwa dwóch skutków decyzji. Warunki?",
+        "answer": "Ryzyko",
+        "options": [
+          "Ryzyko",
+          "Pewność",
+          "Niepewność bez możliwości oszacowania",
+          "Brak alternatyw"
+        ],
+        "explanation": "Ryzyko zakłada możliwość oszacowania prawdopodobieństw.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2047,6 +2567,32 @@ const MANAGEMENT_TOPICS = [
           "Formalny szczebel decydenta"
         ],
         "explanation": "Rzeczowa dotyczy wyniku względem celu."
+      },
+      {
+        "id": "rationality-case1",
+        "prompt": "Wybór dokonany losowo przypadkiem osiąga cel. Co można stwierdzić?",
+        "answer": "Może być rzeczowo racjonalny, nie dowodzi racjonalności metodologicznej",
+        "options": [
+          "Może być rzeczowo racjonalny, nie dowodzi racjonalności metodologicznej",
+          "Zawsze jest metodologicznie racjonalny",
+          "Nie może osiągnąć celu",
+          "Losowość dowodzi optymalności"
+        ],
+        "explanation": "Wynik i jakość procedury są odrębne.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "rationality-case2",
+        "prompt": "Menedżer użył wiarygodnych danych, porównał warianty, ale wystąpił nieprzewidywalny szok. Co ocenić osobno?",
+        "answer": "Metodę wyboru i osiągnięcie celu",
+        "options": [
+          "Metodę wyboru i osiągnięcie celu",
+          "Wyłącznie wynik",
+          "Wyłącznie liczbę alternatyw",
+          "Wyłącznie szczebel decydenta"
+        ],
+        "explanation": "Racjonalność metodologiczna i rzeczowa mogą się różnić.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2122,6 +2668,32 @@ const MANAGEMENT_TOPICS = [
           "Trafność"
         ],
         "explanation": "Chodzi o wykonalność w danych warunkach."
+      },
+      {
+        "id": "criteria-case1",
+        "prompt": "Oferta jest szybka i tania, lecz nielegalna. W poprawnym procesie:",
+        "answer": "Odrzucamy ją przed porównaniem dopuszczalnych ofert",
+        "options": [
+          "Odrzucamy ją przed porównaniem dopuszczalnych ofert",
+          "Legalność kompensujemy niższą ceną",
+          "Zawsze wybieramy najtańszą",
+          "Zwiększamy wagę szybkości do 100%"
+        ],
+        "explanation": "Obowiązkowe ograniczenia nie podlegają kompensacji.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "criteria-case2",
+        "prompt": "Oceny A=8 i 4, B=5 i 9; wagi 75% i 25%. Wygrywa:",
+        "answer": "A, 7 pkt wobec 6 pkt",
+        "options": [
+          "A, 7 pkt wobec 6 pkt",
+          "B, 9 pkt wobec 8 pkt",
+          "Remis 6 pkt",
+          "B, 7 pkt wobec 6 pkt"
+        ],
+        "explanation": "A=6+1=7; B=3,75+2,25=6.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2197,6 +2769,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie podział pracy"
         ],
         "explanation": "Cel stanowi punkt odniesienia do oceny."
+      },
+      {
+        "id": "goals-case1",
+        "prompt": "Cel 'poprawić obsługę' nie ma miernika ani terminu. Czego brakuje do kontroli?",
+        "answer": "Sprawdzalnego rezultatu i ram czasowych",
+        "options": [
+          "Sprawdzalnego rezultatu i ram czasowych",
+          "Większej liczby szczebli",
+          "Władzy eksperckiej zawsze",
+          "Tylko motywatora finansowego"
+        ],
+        "explanation": "Jasne kryterium ułatwia ocenę realizacji.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "goals-case2",
+        "prompt": "Dwa cele są możliwe, ale konkurują o ten sam budżet. Co robić?",
+        "answer": "Ustalić priorytet i wykonalną alokację",
+        "options": [
+          "Ustalić priorytet i wykonalną alokację",
+          "Uznać każdy cel za nadrzędny",
+          "Nie informować wykonawców",
+          "Zlikwidować kontrolę"
+        ],
+        "explanation": "Hierarchia celów ułatwia rozwiązywanie konfliktów zasobowych.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2323,6 +2921,32 @@ const MANAGEMENT_TOPICS = [
           "Norma kontroli"
         ],
         "explanation": "Schemat przedstawia części i zależności organizacji."
+      },
+      {
+        "id": "structure-case1",
+        "prompt": "Etap pakowania czeka na zakończenie montażu. Dominująca więź:",
+        "answer": "Techniczna",
+        "options": [
+          "Techniczna",
+          "Hierarchiczna zawsze",
+          "Przestrzenna z definicji",
+          "Wyłącznie informacyjna"
+        ],
+        "explanation": "Zależność wynika z kolejności procesu.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "structure-case2",
+        "prompt": "Dwa działy wymieniają dane bez formalnej podległości. Przykład więzi:",
+        "answer": "Informacyjnej",
+        "options": [
+          "Informacyjnej",
+          "Hierarchicznej z definicji",
+          "Wyłącznie prawnej",
+          "Władzy przymusu"
+        ],
+        "explanation": "Przepływ danych tworzy więź informacyjną.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2388,6 +3012,32 @@ const MANAGEMENT_TOPICS = [
           "5"
         ],
         "explanation": "Zasięg to 2 kierowników i 10 pracowników."
+      },
+      {
+        "id": "span-case1",
+        "prompt": "Dyrektor ma 3 kierowników, każdy po 5 rozłącznych podwładnych. Zasięg?",
+        "answer": "18",
+        "options": [
+          "18",
+          "3",
+          "15",
+          "19"
+        ],
+        "explanation": "3+3×5=18, bez samego dyrektora.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "span-case2",
+        "prompt": "Rozpiętość formalna wynosi 6, lecz dwie osoby realnie raportują gdzie indziej. Rozpiętość rzeczywista?",
+        "answer": "4, przy opisanym stanie",
+        "options": [
+          "4, przy opisanym stanie",
+          "6 zawsze",
+          "8",
+          "Nie może się różnić"
+        ],
+        "explanation": "Rozpiętość rzeczywista dotyczy faktycznej podległości.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2453,6 +3103,32 @@ const MANAGEMENT_TOPICS = [
           "Czasu pracy"
         ],
         "explanation": "Jednostki są grupowane według specjalizacji funkcjonalnej."
+      },
+      {
+        "id": "design-case1",
+        "prompt": "Grupowanie według regionów jest kryterium:",
+        "answer": "Rynkowym",
+        "options": [
+          "Rynkowym",
+          "Wyłącznie technicznym",
+          "Funkcjonalnym z definicji",
+          "Behawioralnym z definicji"
+        ],
+        "explanation": "Region odpowiada rynkowi.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "design-case2",
+        "prompt": "Firma projektuje strukturę przed rozpoznaniem zadań. Co jest pierwszym krokiem do poprawy?",
+        "answer": "Określić cele i zadania",
+        "options": [
+          "Określić cele i zadania",
+          "Wyznaczyć liczbę szczebli przypadkowo",
+          "Zacząć od awansów",
+          "Usunąć wszystkie procedury"
+        ],
+        "explanation": "Struktura powinna wynikać z zadań.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2518,6 +3194,32 @@ const MANAGEMENT_TOPICS = [
           "Zawsze liniowo-sztabowa"
         ],
         "explanation": "Płaskość opisuje liczbę szczebli i rozpiętość, a nie rodzaj więzi."
+      },
+      {
+        "id": "types-case1",
+        "prompt": "Specjalista podlega kierownikowi funkcji i koordynatorowi projektu. Struktura?",
+        "answer": "Macierzowa",
+        "options": [
+          "Macierzowa",
+          "Wyłącznie liniowa",
+          "Wyłącznie smukła",
+          "Liniowo-sztabowa z definicji"
+        ],
+        "explanation": "Dwa wymiary odpowiedzialności wyróżniają macierz.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "types-case2",
+        "prompt": "Firma tworzy odrębne działy sprzedaży w każdej dywizji produktu. Typowy koszt?",
+        "answer": "Powielanie funkcji",
+        "options": [
+          "Powielanie funkcji",
+          "Zawsze brak autonomii",
+          "Brak odpowiedzialności za produkt",
+          "Zanik kosztów koordynacji"
+        ],
+        "explanation": "Dywizje mogą utrzymywać podobne funkcje osobno.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2583,6 +3285,32 @@ const MANAGEMENT_TOPICS = [
           "Cena, popyt, podaż, utarg"
         ],
         "explanation": "To cztery czynniki wymienione w wykładzie."
+      },
+      {
+        "id": "likert-case1",
+        "prompt": "System kierowania z niskim zaufaniem, decyzjami na szczycie i odgórną komunikacją przypomina:",
+        "answer": "System 1 Likerta",
+        "options": [
+          "System 1 Likerta",
+          "System 4 Likerta",
+          "Model turkusowy",
+          "Holakrację"
+        ],
+        "explanation": "System 1 akcentuje kontrolę i autorytaryzm.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "likert-case2",
+        "prompt": "Kierownicy angażują zespół w cele i samokontrolę. Najbliższy system?",
+        "answer": "4 Likerta",
+        "options": [
+          "4 Likerta",
+          "1 Likerta",
+          "Biurokracja bez udziału",
+          "Wyłącznie akord"
+        ],
+        "explanation": "System 4 akcentuje partycypację.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -2686,6 +3414,32 @@ const MANAGEMENT_TOPICS = [
           "Całkowita centralizacja"
         ],
         "explanation": "Odpowiedzialność wymaga odpowiednich możliwości działania."
+      },
+      {
+        "id": "design-rules-case1",
+        "prompt": "Osoba odpowiada za jakość dostawy, ale nie może odrzucić wadliwego towaru. Problem?",
+        "answer": "Brak równowagi odpowiedzialności i uprawnień",
+        "options": [
+          "Brak równowagi odpowiedzialności i uprawnień",
+          "Zbyt szeroki zasięg z definicji",
+          "Nadmierna autonomia",
+          "Brak specjalizacji z definicji"
+        ],
+        "explanation": "Odpowiedzialność wymaga środków decyzyjnych.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "design-rules-case2",
+        "prompt": "Doradca sztabowy analizuje ryzyko, decyzję podejmuje dyrektor. Jaką funkcję ma doradca?",
+        "answer": "Wsparcie eksperckie bez automatycznej władzy liniowej",
+        "options": [
+          "Wsparcie eksperckie bez automatycznej władzy liniowej",
+          "Zawsze bezpośrednie rozkazodawstwo",
+          "Władza nad każdym pracownikiem",
+          "Wyłącznie wykonanie operacji"
+        ],
+        "explanation": "Sztab wspiera linię wiedzą.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2761,6 +3515,32 @@ const MANAGEMENT_TOPICS = [
           "Braku odpowiedzialności i kontroli"
         ],
         "explanation": "Reguły mogą formalnie delegować uprawnienia."
+      },
+      {
+        "id": "structure-context-case1",
+        "prompt": "Oddział sam zatwierdza zakupy do limitu zapisanej procedury. Przykład:",
+        "answer": "Decentralizacji połączonej z formalizacją",
+        "options": [
+          "Decentralizacji połączonej z formalizacją",
+          "Braku formalizacji",
+          "Całkowitej centralizacji",
+          "Braku uprawnień"
+        ],
+        "explanation": "Formalna procedura deleguje decyzje.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "structure-context-case2",
+        "prompt": "Firma działa w szybko zmieniającym się otoczeniu z samodzielnymi ekspertami. Która tendencja może pomóc?",
+        "answer": "Elastyczna koordynacja i decyzje blisko informacji",
+        "options": [
+          "Elastyczna koordynacja i decyzje blisko informacji",
+          "Zawsze maksimum formalizacji i centralizacji",
+          "Zawsze brak kontroli",
+          "Wyłącznie zwiększenie liczby szczebli"
+        ],
+        "explanation": "Dopasowanie struktury zależy od sytuacji.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2846,6 +3626,32 @@ const MANAGEMENT_TOPICS = [
           "Brak podziału organizacji"
         ],
         "explanation": "Dywizje mogą utrzymywać własne podobne funkcje."
+      },
+      {
+        "id": "new-forms-case1",
+        "prompt": "Kilkanaście autonomicznych firm współpracuje w ramach wspólnego projektu. Najbliższa forma?",
+        "answer": "Sieciowa",
+        "options": [
+          "Sieciowa",
+          "Wyłącznie liniowa",
+          "Wyłącznie biurokratyczna",
+          "Piramida z definicji"
+        ],
+        "explanation": "Sieć koordynuje względnie autonomicznych partnerów.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "new-forms-case2",
+        "prompt": "Firma rejestruje błędy, analizuje ich przyczyny i aktualizuje standardy. To przejaw:",
+        "answer": "Organizacji uczącej się",
+        "options": [
+          "Organizacji uczącej się",
+          "Wyłącznie szkolenia formalnego",
+          "Braku kontroli",
+          "Kultury władzy z definicji"
+        ],
+        "explanation": "Uczenie się obejmuje zmianę praktyk na podstawie doświadczenia.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -2972,6 +3778,32 @@ const MANAGEMENT_TOPICS = [
           "Równe zeru"
         ],
         "explanation": "Trudne zadania mają niższe optimum."
+      },
+      {
+        "id": "motivation-case1",
+        "prompt": "Zadanie trudne wykonywane pod coraz większą presją zaczyna być wykonywane gorzej. Najbliższe wyjaśnienie?",
+        "answer": "Przekroczenie optimum pobudzenia",
+        "options": [
+          "Przekroczenie optimum pobudzenia",
+          "Brak jakiegokolwiek wpływu pobudzenia",
+          "Zawsze brak kompetencji",
+          "Wyłącznie teoria biurokracji"
+        ],
+        "explanation": "W modelu Yerkesa–Dodsona po optimum wykonanie spada.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "motivation-case2",
+        "prompt": "Pracownik chce wykonać zadanie, lecz nie ma narzędzi. Najpierw:",
+        "answer": "Usunąć ograniczenie zasobów",
+        "options": [
+          "Usunąć ograniczenie zasobów",
+          "Zwiększyć karę",
+          "Założyć brak motywacji",
+          "Zmienić nazwę stanowiska"
+        ],
+        "explanation": "Wynik zależy również od środowiska.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3037,6 +3869,32 @@ const MANAGEMENT_TOPICS = [
           "Egzystencję, regulację, granice"
         ],
         "explanation": "ERG grupuje potrzeby w trzy kategorie."
+      },
+      {
+        "id": "needs-case1",
+        "prompt": "Pracownik szuka odpowiedzialności za ambitne zadania i informacji o wyniku. Potrzeba McClellanda?",
+        "answer": "Osiągnięć",
+        "options": [
+          "Osiągnięć",
+          "Afiliacji",
+          "Wyłącznie bezpieczeństwa",
+          "Fizjologiczna"
+        ],
+        "explanation": "Osiągnięcia obejmują wyzwania i feedback.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "needs-case2",
+        "prompt": "Brak rozwoju skłania do większego nacisku na płacę. Model?",
+        "answer": "Frustracja-regresja Alderfera",
+        "options": [
+          "Frustracja-regresja Alderfera",
+          "Jedność rozkazodawstwa",
+          "Kontrola akceptująca",
+          "Jidoka"
+        ],
+        "explanation": "ERG dopuszcza wzrost znaczenia niższych potrzeb.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3102,6 +3960,32 @@ const MANAGEMENT_TOPICS = [
           "Jest karą"
         ],
         "explanation": "Higiena ogranicza niezadowolenie, nie zastępuje motywatorów."
+      },
+      {
+        "id": "herzberg-case1",
+        "prompt": "Poprawa warunków pracy usuwa źródło niezadowolenia. W modelu Herzberga jest to:",
+        "answer": "Czynnik higieny",
+        "options": [
+          "Czynnik higieny",
+          "Motywator z definicji",
+          "Instrumentalność",
+          "Potrzeba władzy"
+        ],
+        "explanation": "Warunki otaczają pracę, nie są tym samym co jej treść.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "herzberg-case2",
+        "prompt": "Pracownik ma dobre warunki, lecz nie ma wyzwań ani uznania. Działanie zgodne z Herzbergiem?",
+        "answer": "Wzbogacić treść pracy i dać odpowiedzialność",
+        "options": [
+          "Wzbogacić treść pracy i dać odpowiedzialność",
+          "Wyłącznie ponownie poprawić oświetlenie",
+          "Zwiększyć nadzór bez diagnozy",
+          "Ograniczyć rozwój"
+        ],
+        "explanation": "Motywatory dotyczą osiągnięć, treści i odpowiedzialności.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3167,6 +4051,32 @@ const MANAGEMENT_TOPICS = [
           "Vroomem"
         ],
         "explanation": "Mayo podkreślał znaczenie relacji społecznych."
+      },
+      {
+        "id": "xy-case1",
+        "prompt": "Kierownik zakłada, że ludzie unikają wysiłku i potrzebują kontroli. Teoria?",
+        "answer": "X",
+        "options": [
+          "X",
+          "Y",
+          "ERG",
+          "ZPC"
+        ],
+        "explanation": "X opisuje takie założenia kierownicze.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "xy-case2",
+        "prompt": "Kierownik tworzy warunki do samokierowania i odpowiedzialności. Teoria?",
+        "answer": "Y",
+        "options": [
+          "Y",
+          "X",
+          "Wyłącznie teoria kary",
+          "Biurokracja z definicji"
+        ],
+        "explanation": "Y zakłada możliwość odpowiedzialnego samokierowania.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3232,6 +4142,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie potrzeb fizjologicznych"
         ],
         "explanation": "Pracownik porównuje proporcje, nie tylko płacę."
+      },
+      {
+        "id": "process-case1",
+        "prompt": "Premia jest atrakcyjna, pracownik ufa systemowi, ale nie wierzy w osiągnięcie wyniku. Niski czynnik?",
+        "answer": "Oczekiwanie",
+        "options": [
+          "Oczekiwanie",
+          "Instrumentalność",
+          "Wartościowość",
+          "Potrzeba afiliacji"
+        ],
+        "explanation": "Oczekiwanie łączy wysiłek z wynikiem.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "process-case2",
+        "prompt": "Pracownik porównuje swoją płacę względem wkładu z kolegą. Teoria?",
+        "answer": "Sprawiedliwości Adamsa",
+        "options": [
+          "Sprawiedliwości Adamsa",
+          "Dwuczynnikowa Herzberga",
+          "ERG",
+          "Siatka kierownicza"
+        ],
+        "explanation": "Adams bada relacje korzyści do wkładu.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3297,6 +4233,32 @@ const MANAGEMENT_TOPICS = [
           "Wyeliminowania potrzeby kontroli"
         ],
         "explanation": "Bodźce mogą przesuwać wysiłek na premiowany miernik."
+      },
+      {
+        "id": "reinforcement-case1",
+        "prompt": "Po terminowym raporcie kierownik rezygnuje z dodatkowego uciążliwego nadzoru, a terminowość rośnie. Mechanizm?",
+        "answer": "Wzmocnienie negatywne",
+        "options": [
+          "Wzmocnienie negatywne",
+          "Kara",
+          "Wygaszanie zawsze",
+          "Wzmocnienie pozytywne"
+        ],
+        "explanation": "Usunięcie nieprzyjemnej konsekwencji zwiększa zachowanie.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "reinforcement-case2",
+        "prompt": "Przestano nagradzać zachowanie, które wcześniej było wzmacniane, i jego częstość maleje. To:",
+        "answer": "Wygaszanie",
+        "options": [
+          "Wygaszanie",
+          "Wzmocnienie negatywne",
+          "Wzmocnienie pozytywne",
+          "ZPC"
+        ],
+        "explanation": "Usunięto dotychczasowe wzmocnienie.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3410,6 +4372,32 @@ const MANAGEMENT_TOPICS = [
           "Oczekiwanie, instrumentalność, wartościowość"
         ],
         "explanation": "To trzy nabyte potrzeby."
+      },
+      {
+        "id": "erg-case1",
+        "prompt": "Pracownik równocześnie dba o relacje i rozwój. Czy ERG to dopuszcza?",
+        "answer": "Tak, potrzeby mogą działać jednocześnie",
+        "options": [
+          "Tak, potrzeby mogą działać jednocześnie",
+          "Nie, tylko jedna potrzeba",
+          "Nie, rozwój wyklucza relacje",
+          "Tylko po pełnym zaspokojeniu wszystkich potrzeb"
+        ],
+        "explanation": "ERG nie wymaga sztywnej kolejności.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "erg-case2",
+        "prompt": "Pracownik chce budować bliskie więzi z zespołem. Kategoria ERG?",
+        "answer": "Relacje",
+        "options": [
+          "Relacje",
+          "Egzystencja",
+          "Wyłącznie rozwój",
+          "Władza"
+        ],
+        "explanation": "Relacje obejmują kontakty społeczne.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -3485,6 +4473,32 @@ const MANAGEMENT_TOPICS = [
           "1,3"
         ],
         "explanation": "0,8 × 0,5 × 1 = 0,4."
+      },
+      {
+        "id": "expectancy-case1",
+        "prompt": "E=0,9, I=0, V=1. Indeks?",
+        "answer": "0",
+        "options": [
+          "0",
+          "0,9",
+          "1",
+          "1,9"
+        ],
+        "explanation": "Iloczyn z zerem daje zero.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "expectancy-case2",
+        "prompt": "E=0,5, I=0,8, V=0,5. Indeks?",
+        "answer": "0,2",
+        "options": [
+          "0,2",
+          "0,4",
+          "0,8",
+          "1,8"
+        ],
+        "explanation": "0,5×0,8×0,5=0,2.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -3570,6 +4584,32 @@ const MANAGEMENT_TOPICS = [
           "Samochód służbowy"
         ],
         "explanation": "Uznanie nie jest materialnym świadczeniem."
+      },
+      {
+        "id": "reward-system-case1",
+        "prompt": "Premia za liczbę sztuk powoduje więcej wad. Najlepsza korekta?",
+        "answer": "Uwzględnić jakość i ilość w systemie nagród",
+        "options": [
+          "Uwzględnić jakość i ilość w systemie nagród",
+          "Nagradzać wyłącznie ilość jeszcze mocniej",
+          "Przestać mierzyć wady",
+          "Ukryć normy"
+        ],
+        "explanation": "Bodźce powinny wspierać rzeczywisty wynik.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "reward-system-case2",
+        "prompt": "Zespół nie zna warunków premii. Która cecha systemu wymaga poprawy?",
+        "answer": "Przejrzystość zasad",
+        "options": [
+          "Przejrzystość zasad",
+          "Zasięg kierowania",
+          "Koszt stały",
+          "Formalna struktura zawsze"
+        ],
+        "explanation": "Niejasne reguły osłabiają wiarygodność nagród.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -3696,6 +4736,32 @@ const MANAGEMENT_TOPICS = [
           "Leseferystyczna"
         ],
         "explanation": "Profilaktyka polega na zapobieganiu nieprawidłowościom."
+      },
+      {
+        "id": "control-case1",
+        "prompt": "Norma 100 sztuk, wynik 92. Pierwsze obliczenie odchylenia?",
+        "answer": "−8 sztuk",
+        "options": [
+          "−8 sztuk",
+          "8% bez podania bazy",
+          "192 sztuki",
+          "92 sztuki"
+        ],
+        "explanation": "Wynik minus norma: 92−100.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "control-case2",
+        "prompt": "Wynik jest w granicy uzgodnionej tolerancji. Czy korekta jest zawsze konieczna?",
+        "answer": "Nie, zależy od norm i znaczenia odchylenia",
+        "options": [
+          "Nie, zależy od norm i znaczenia odchylenia",
+          "Tak, każde odchylenie jest błędem",
+          "Tak, bez względu na koszt",
+          "Nie, kontroli nigdy nie potrzeba"
+        ],
+        "explanation": "System kontroli powinien uwzględniać tolerancję i ryzyko.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3761,6 +4827,32 @@ const MANAGEMENT_TOPICS = [
           "Strategiczna"
         ],
         "explanation": "Akceptacja jest punktem dopuszczenia rezultatu."
+      },
+      {
+        "id": "controltypes-case1",
+        "prompt": "Sprawdzenie jakości surowca przed rozpoczęciem produkcji jest przede wszystkim kontrolą:",
+        "answer": "Wstępną",
+        "options": [
+          "Wstępną",
+          "Końcową",
+          "Sterującą zawsze",
+          "Strategiczną zawsze"
+        ],
+        "explanation": "Kontrola następuje przed procesem.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "controltypes-case2",
+        "prompt": "Czujnik wykrywa odchylenie w trakcie procesu i uruchamia korektę. Rodzaj?",
+        "answer": "Sterująca",
+        "options": [
+          "Sterująca",
+          "Wyłącznie końcowa",
+          "Wstępna",
+          "Akceptująca z definicji"
+        ],
+        "explanation": "Bieżąca korekta jest kontrolą sterującą.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3826,6 +4918,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie kontrolę zewnętrzną"
         ],
         "explanation": "Uczestnictwo i odpowiedzialność są jej podstawą."
+      },
+      {
+        "id": "controlsystem-case1",
+        "prompt": "Pomiar kosztuje 1000 zł, przewidywane uniknięte straty 300 zł, brak innych korzyści. Wniosek?",
+        "answer": "W tym modelu kontrola nie jest ekonomicznie uzasadniona",
+        "options": [
+          "W tym modelu kontrola nie jest ekonomicznie uzasadniona",
+          "Kontrola zawsze się opłaca",
+          "Korzyść netto 1300 zł",
+          "Korzyść netto 700 zł"
+        ],
+        "explanation": "300−1000=−700 zł.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "controlsystem-case2",
+        "prompt": "Raport kontroli trafia miesiąc po decyzji, której dotyczył. Główna wada?",
+        "answer": "Brak aktualności informacji",
+        "options": [
+          "Brak aktualności informacji",
+          "Brak formalizacji zawsze",
+          "Zbyt szeroka rozpiętość",
+          "Brak motywatorów"
+        ],
+        "explanation": "Informacja musi być dostępna w czasie umożliwiającym reakcję.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -3949,6 +5067,32 @@ const MANAGEMENT_TOPICS = [
           "100%"
         ],
         "explanation": "20/200 × 100% = 10%."
+      },
+      {
+        "id": "efficiency-case1",
+        "prompt": "Produkcja z 80 w 4 h wzrosła do 100 w 5 h. Produktywność?",
+        "answer": "Bez zmian, 20 szt./h",
+        "options": [
+          "Bez zmian, 20 szt./h",
+          "Wzrosła o 25%",
+          "Spadła o 20%",
+          "Wzrosła do 25 szt./h"
+        ],
+        "explanation": "80/4=100/5=20.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "efficiency-case2",
+        "prompt": "Wadliwość spada z 5% do 4%. Zmiana w p.p. i względna?",
+        "answer": "−1 p.p. i −20%",
+        "options": [
+          "−1 p.p. i −20%",
+          "−1% i −1 p.p. względnie",
+          "−20 p.p. i −1%",
+          "−4 p.p. i −80%"
+        ],
+        "explanation": "4−5=−1 p.p.; −1/5=−20%.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -4034,6 +5178,32 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie pomiar liczby sztuk"
         ],
         "explanation": "Analiza strategiczna pozwala ocenić zasadność strategii."
+      },
+      {
+        "id": "strategic-control-case1",
+        "prompt": "Firma realizuje plan, ale zmieniają się potrzeby klientów. Jakiej kontroli szczególnie potrzeba?",
+        "answer": "Strategicznej",
+        "options": [
+          "Strategicznej",
+          "Wyłącznie końcowej jakości",
+          "Wyłącznie czasu pracy",
+          "Wyłącznie ewidencji materiału"
+        ],
+        "explanation": "Strategiczna ocenia aktualność założeń.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "strategic-control-case2",
+        "prompt": "Kontrola wykazuje, że cele strategiczne oparto na nieaktualnych danych. Co dalej?",
+        "answer": "Zweryfikować założenia i ewentualnie strategię",
+        "options": [
+          "Zweryfikować założenia i ewentualnie strategię",
+          "Zawsze utrzymywać pierwotny cel",
+          "Ukryć dane",
+          "Skupić się tylko na karach"
+        ],
+        "explanation": "Kontrola strategiczna umożliwia korektę kierunku.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
