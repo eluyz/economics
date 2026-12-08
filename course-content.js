@@ -23,6 +23,10 @@ const ECON_CONTENT = {
         [
           "Wybór na marginesie",
           "Nie porównuj całkowitych korzyści ze wszystkich dotychczasowych decyzji, lecz korzyść i koszt dodatkowej jednostki. Przykład: dodatkowa godzina pracy daje 40 zł, a najlepsza alternatywa jest warta 30 zł. Korzyść netto tej godziny to 10 zł. Jeśli kolejna godzina daje 20 zł, przy takim samym koszcie alternatywnym nie warto jej wybierać. Poniesiony i nieodzyskiwalny koszt nie powinien rozstrzygać o przyszłym wyborze."
+        ],
+        [
+          "Zakres ekonomii i uczestnicy rynku",
+          "Ekonomia analizuje produkcję, wymianę i konsumpcję dóbr oraz usług. Gospodarstwa domowe zgłaszają popyt na dobra i oferują pracę, przedsiębiorstwa organizują produkcję, oferują dobra i zgłaszają popyt na czynniki produkcji. Ceny pomagają uzgadniać te decyzje, choć nie gwarantują sprawiedliwego podziału ani rozwiązania wszystkich problemów."
         ]
       ],
       "case": [
@@ -62,6 +66,14 @@ const ECON_CONTENT = {
         [
           "Efektywność a sprawiedliwość",
           "Efektywność Pareta oznacza, że nie można poprawić sytuacji jednej osoby bez pogorszenia sytuacji innej. Nie oznacza równości ani sprawiedliwości. Jeżeli dwie osoby dzielą 10 jednostek dobra, obie wolą więcej i cały zasób został rozdany, podziały (5;5) oraz (9;1) są oba efektywne w tym prostym modelu. Ocena sprawiedliwości wymaga dodatkowego kryterium."
+        ],
+        [
+          "Analiza cząstkowa i wskaźniki makro",
+          "Analiza cząstkowa bada konkretny rynek przy uproszczonym założeniu niezmienności pozostałych rynków; nie obejmuje wszystkich sprzężeń pośrednich. PKB mierzy wartość produkcji finalnej w gospodarce w danym okresie. Inflacja to wzrost ogólnego poziomu cen, a stopa bezrobocia = liczba bezrobotnych aktywnie poszukujących pracy i gotowych do jej podjęcia / liczba aktywnych zawodowo · 100%. Przykład: 30 bezrobotnych i 570 pracujących daje 30/600=5%, nie 30/570."
+        ],
+        [
+          "Interwencja państwa i podział zasobów",
+          "Podatki zmieniają bodźce, transfery wpływają na rozporządzalne dochody, a finansowanie dóbr publicznych odpowiada m.in. na problem wykluczenia z konsumpcji. Gospodarki mieszane różnią się zakresem działania państwa; wolny rynek i centralne planowanie to krańcowe modele. Prawo behawioralne w ujęciu wykładowym to zależność teoretyczna utrwalona przez dowody empiryczne, nie dowolna hipoteza o zachowaniu."
         ]
       ],
       "case": [
@@ -195,6 +207,10 @@ const ECON_CONTENT = {
         [
           "Dwa wstrząsy naraz",
           "Przy Qd=100−2P i Qs=3P−50 równowaga to (Q=40;P=30). Jeśli popyt wzrośnie do 120−2P, a podaż do 3P−40, nowa cena wyniesie 32, a ilość 56. Gdy podaż zamiast tego wzrośnie do 3P−20, cena wyniesie 28, a ilość 64. Oba przesunięcia zwiększają ilość przy standardowych krzywych, ale kierunek zmiany ceny zależy od ich wielkości."
+        ],
+        [
+          "Gusta i porównanie dwóch równowag",
+          "Wygoda, zwyczaje, społecznie akceptowane wzorce zachowań i moda mogą zmieniać popyt przy niezmienionej cenie. Statyka porównawcza wyznacza stan przed zmianą i po niej, lecz nie przewiduje czasu ani dokładnej ścieżki dostosowania. Jeśli przy starej cenie 30 zł podaż wynosi 40, a po wzroście popytu do Qd=120−2P zapotrzebowanie wynosi 60, początkowy niedobór to 20; dopiero w nowej równowadze P=34 i Q=52."
         ]
       ],
       "case": [
@@ -255,6 +271,10 @@ const ECON_CONTENT = {
         [
           "Ilość oferowana a sprzedana",
           "Przy P*=30, cenie minimalnej 40, Qd=20 i Qs=70, bez zakupów państwa i przy sprawnym dopasowaniu stron sprzedane zostanie 20 szt., a nie 70. Nadwyżka 50 szt. nie jest automatycznie fizycznym zapasem: część producentów może ograniczyć produkcję. Jeśli państwo kupi całe 50 szt. po 40 zł, sam wydatek na zakup wyniesie 2000 zł (bez kosztów magazynowania)."
+        ],
+        [
+          "Skutki uboczne i rynek pracy",
+          "Wiążący pułap ceny może powodować kolejki, reglamentację albo nieformalny obrót; nie gwarantuje każdemu dostępu do tańszego dobra. Dla konkurencyjnego rynku pracy D oznacza zapotrzebowanie firm na pracę, S podaż pracy, a pionowa oś to płaca. Przy płacy minimalnej ponad równowagą różnica S−D jest nadwyżką podaży pracy, a zatrudnienie w uproszczonym modelu ogranicza D. Szara strefa jest możliwą reakcją, nie pewnym wynikiem. Zakupy interwencyjne pociągają także koszty przechowywania i finansowania."
         ]
       ],
       "case": [
@@ -289,6 +309,10 @@ const ECON_CONTENT = {
         [
           "Nachylenie nie jest elastycznością",
           "Dla liniowego popytu Q=100−2P punktowa elastyczność wynosi Ep=−2·P/Q, jeżeli P,Q>0. Przy P=10, Q=80 daje −0,25; przy P=40, Q=20 daje −4. Nachylenie funkcji Q względem P pozostaje −2, lecz reakcja procentowa zależy od miejsca na krzywej. Elastyczność jest bez jednostki."
+        ],
+        [
+          "Czas, uzależnienie i zakres rynku",
+          "Substytuty wymagają czasu: po wzroście cen paliwa kierowca krótkookresowo może jedynie ograniczyć część przejazdów, długookresowo może zmienić pojazd lub miejsce zamieszkania. Dlatego moduł elastyczności często rośnie wraz z czasem dostosowania. Przyzwyczajenie, uzależnienie i pilność potrzeby mogą ograniczać reakcję, a moda i dostępność alternatyw ją zmieniają. Nie zakładaj, że każdy produkt w branży ma identyczną elastyczność."
         ]
       ],
       "case": [
@@ -351,6 +375,10 @@ const ECON_CONTENT = {
         [
           "Maksymalny utarg nie jest maksymalnym zyskiem",
           "Dla P=60−Q utarg TR=60Q−Q² osiąga maksimum przy Q=30, P=30, TR=900 zł. Jeśli koszt zmienny wynosi 20Q, zysk bez kosztu stałego to 40Q−Q², maksimum przy Q=20, P=40, zysk=400 zł. Przy Q=30 zysk wyniósłby 300 zł. Kryterium maksymalizacji utargu to MR=0, zysku wewnętrznego MR=MC przy odpowiedniej krzywiźnie."
+        ],
+        [
+          "Szok podaży i zmienność cen",
+          "Przy przesunięciu podaży w prawo w standardowym modelu cena spada, a sprzedaż rośnie. Przy porównywalnym szoku i lokalnym punkcie początkowym bardziej nieelastyczny popyt zwykle oznacza silniejszą zmianę ceny i słabszą zmianę ilości niż bardziej elastyczny popyt. Nie wnioskuj z samego geometrycznego nachylenia o elastyczności bez uwzględnienia punktu i skali osi. Przy elastyczności łukowej równej −1 utarg na dwóch końcach odcinka jest równy; punktowa −1 opisuje zmianę lokalną."
         ]
       ],
       "case": [
@@ -385,6 +413,10 @@ const ECON_CONTENT = {
         [
           "Udział w wydatkach",
           "Przy dochodzie 2000 zł konsument kupuje 20 jednostek dobra po 10 zł (10% dochodu). Po wzroście dochodu do 2500 zł kupuje 22 jednostki (8,8% dochodu). Bazowa elastyczność dochodowa wynosi 10%/25%=0,4: dobro normalne o reakcji mniej niż proporcjonalnej. Ilość rośnie, mimo że udział wydatków w budżecie maleje."
+        ],
+        [
+          "Do czego służy elastyczność dochodowa",
+          "Prognozy struktury konsumpcji, wybór inwestycji i szacowanie bazy podatków pośrednich korzystają z informacji o reakcji zakupów na dochód. Dla wzrostu dochodu z 1000 do 1200 zł oraz ilości z 10 do 11 szt. EI=10%/20%=0,5; dla wzrostu z 10 do 15 szt. EI=50%/20%=2,5. Przy stałych cenach pierwsze dobro ma spadający udział w budżecie, drugie rosnący. W szerszej klasyfikacji wykładowej dobra podstawowe mogą obejmować także dobra niższego rzędu; nie utożsamiaj wszystkich dóbr podstawowych z niższego rzędu."
         ]
       ],
       "case": [
@@ -450,7 +482,7 @@ const ECON_CONTENT = {
         ],
         [
           "Zmiana popytu przy różnej elastyczności podaży",
-          "Przy niezmienionej krzywej podaży wzrost popytu podnosi cenę i (z wyjątkiem pionowej podaży) ilość. Pionowa podaż oznacza dostosowanie przez cenę, pozioma — przez ilość przy stałej cenie w rozważanym zakresie. Czas na inwestycje w moce produkcyjne może zwiększać elastyczność podaży."
+          "Przy niezmienionej standardowej, rosnącej krzywej podaży wzrost popytu podnosi cenę i ilość. Pionowa podaż oznacza dostosowanie wyłącznie przez cenę, pozioma — wyłącznie przez ilość przy stałej cenie w rozważanym zakresie. Czas na inwestycje w moce produkcyjne może zwiększać elastyczność podaży."
         ],
         [
           "Ciężar podatku z modelu liniowego",
@@ -517,6 +549,10 @@ const ECON_CONTENT = {
         [
           "Dodatnia, zerowa i ujemna UK",
           "Przykładowe UK kolejnych jednostek to 12, 8, 3, 0, −2. Przy UC(0)=0 użyteczność całkowita wynosi odpowiednio 12, 20, 23, 23, 21. Malejąca UK nie oznacza od razu malejącej UC: UC rośnie przy dodatniej UK, nie zmienia się przy zerowej, maleje przy ujemnej. W tym przykładzie maksimum UC osiągają 3 i 4 jednostki, jeśli nie ma dodatkowego kosztu zakupu."
+        ],
+        [
+          "Porównywalność, przechodniość i dominacja",
+          "Kompletność preferencji oznacza możliwość porównania każdej pary koszyków, a przechodniość wymaga spójności porównań. Przy założeniu, że więcej obu pożądanych dóbr jest lepsze, (3;4) jest preferowany względem (2;4). Z koszyków (3;2) i (2;3) nie da się wybrać lepszego bez znajomości gustów. Użyteczność porządkowa pozwala ustalić kolejność, nie mówi, że koszyk o U=20 daje dwa razy większą satysfakcję niż U=10. Homo economicus to założenie o wyborze najlepszego dostępnego koszyka, a nie opis każdej rzeczywistej decyzji."
         ]
       ],
       "case": [
@@ -547,6 +583,10 @@ const ECON_CONTENT = {
         [
           "Dlaczego zachłanne UK/P może zawieść",
           "Masz 4 zł. Dobro X kosztuje 3 zł i daje UC=7; dobro Y kosztuje 2 zł, a każda z dwóch dostępnych sztuk daje UK=4. Pierwsze X ma UK/P=7/3>4/2, ale jego zakup pozostawia 1 zł i UC=7. Dwie sztuki Y kosztują 4 zł i dają UC=8. Przy dobrach niepodzielnych porównuj dostępne koszyki zamiast bezwarunkowo wybierać najwyższy stosunek."
+        ],
+        [
+          "Przesunięcie wydatków między dobrami",
+          "Jeśli przy obecnym koszyku UKx/Px=6, a UKy/Py=3, niewielkie przeniesienie 1 zł wydatków z Y na X podnosi użyteczność w przybliżeniu o 3 jednostki, przy gładkich preferencjach i możliwości dzielenia dóbr. Przy malejącej UKx i odpowiednich preferencjach różnica może się zmniejszać aż do równości. Sprawdź równocześnie budżet oraz warunki maksimum; przy dobrach niepodzielnych lub optimum narożnym nie oczekuj dokładnej równości."
         ]
       ],
       "case": [
@@ -577,6 +617,10 @@ const ECON_CONTENT = {
         [
           "Rozwiązania narożne i załamania",
           "Przy doskonałych substytutach U=2X+Y, I=12, Px=3 i Py=2, użyteczność na złotówkę wynosi 2/3 dla X i 1/2 dla Y. Optimum to (4;0). Przy doskonałych komplementach U=min(X,Y), tym samym budżecie i cenach optimum spełnia X=Y=12/5=2,4. W pierwszym przypadku optimum jest narożne, w drugim na załamaniu krzywej; warunek gładkiej styczności nie wystarcza."
+        ],
+        [
+          "Dlaczego krzywe nie przecinają się i jak maleje KSS",
+          "Załóż, że dwa różne poziomy użyteczności przecinają się w B. Jeżeli A jest obojętne względem B, a B względem C, przechodniość wymaga obojętności A i C. Gdy C zawiera więcej każdego pożądanego dobra niż A, monotoniczność przeczy temu wnioskowi. Dla U=XY=12 koszyki (2;6), (3;4), (4;3) dają tę samą użyteczność; średnia rezygnacja z Y za kolejne X maleje z 2 do 1. KSS punktowa wynosi odpowiednio 3, 4/3 i 3/4. Znak nachylenia i dodatni moduł KSS to różne konwencje."
         ]
       ],
       "case": [
@@ -607,6 +651,14 @@ const ECON_CONTENT = {
         [
           "Hicks i Slutsky — różne punkty kompensacji",
           "Dla U=XY, I=24, Px=2, Py=3 początkowy koszyk A=(6;4). Po wzroście Px do 8 koszyk C=(1,5;4). Kompensacja Hicksa zachowuje U(A)=24 i daje B=(3;8), zatem dla X efekt substytucyjny −3, dochodowy −1,5. Kompensacja Slutsky’ego pozwala kupić A po nowych cenach (dochód 60), optimum wynosi (3,75;10), więc efekty to −2,25 i −2,25. Oba podziały sumują się do −4,5, ale nie są identyczne."
+        ],
+        [
+          "Oznaczenia na wykresie wykładowym",
+          "W schemacie z liniami AF, AF′ i HH początkowe optimum oznaczono C, kompensowane D, końcowe E. AF′ ma nachylenie odpowiadające nowym cenom, HH jest do niej równoległa i styczna do pierwotnej krzywej obojętności w D. C→D to substytucja, D→E dochód, C→E efekt netto. W naszych przykładach odpowiedniki to A, B i C; litery nie zmieniają ekonomicznego znaczenia punktów."
+        ],
+        [
+          "Znaki efektów dla obu dóbr",
+          "Przy wzroście ceny X w standardowym modelu dwóch pożądanych dóbr z gładkim optimum: własny efekt substytucyjny X jest niedodatni, dla Y nieujemny. Spadek realnego dochodu zmniejsza popyt na dobro normalne, zwiększa na niższego rzędu (możliwy brak reakcji). Zatem dla X normalnego oba efekty są niedodatnie; dla X niższego rzędu wynik jest niejednoznaczny. Dla Y normalnego efekty mają przeciwne znaki; dla Y niższego rzędu są nieujemne. Przykład: dla Y substytucja +1 i dochód −3 dają netto −2, a przy +4 i −1 wynik +3."
         ]
       ],
       "case": [
@@ -641,6 +693,10 @@ const ECON_CONTENT = {
         [
           "Warunek Giffena i próg sumowania popytu",
           "Gdy cena dobra rośnie, skompensowany efekt substytucyjny nie zwiększa popytu na to dobro w standardowym modelu. Jeżeli efekt substytucyjny wynosi −3 szt., a dochodowy +2 szt., efekt netto to −1: dobro może być niższego rzędu, lecz nie Giffena. Gdy efekt dochodowy wynosi +5, efekt netto +2 wskazuje na zachowanie Giffena. Osobno: dla Q1=max(0,12−P) i Q2=max(0,8−2P) popyt rynkowy przy P=5 wynosi 7+0=7, nie 5; nie sumuj ujemnych ilości."
+        ],
+        [
+          "Popyt a prestiż przy zmianie ceny",
+          "Jeżeli wyższa cena jest równocześnie sygnałem ekskluzywności, porównujemy dobra o zmienionym postrzeganym prestiżu. Zależność łącząca sprzedaż przy różnych cenach i różnych poziomach prestiżu nie jest zwykłą krzywą popytu przy ceteris paribus. Odróżniaj to od mechanizmu Giffena, w którym zmiana ceny wpływa na realną siłę nabywczą przy stałych preferencjach. Historyczne przykłady ziemniaków są ilustracją, a nie dowodem, że każdy wzrost ich ceny zwiększy zakupy."
         ]
       ],
       "case": [
@@ -2458,6 +2514,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Malejący MP nie dowodzi malejących przychodów skali. Porównuj wielkości z właściwą jednostką."
+      ],
+      [
+        "Jak z tabeli odczytać MP i AP",
+        "Przy stałym kapitale produkcja Q dla L=0,1,2,3,4 wynosi 0,12,30,42,48. MP kolejnych pracowników to 12,18,12,6, a AP przy L=1,2,3,4 to 12,15,14,12. Gdy MP kolejnej jednostki przewyższa dotychczasowe AP, średnia rośnie; gdy jest niższy, średnia maleje. Przy 4 pracownikach produkcja wciąż rośnie, mimo malejącego MP. To nie jest test przychodów skali, bo kapitał nie zmienia się."
       ]
     ],
     "isoquant": [
@@ -2480,6 +2540,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Izokwanta to ta sama produkcja, izokoszta to ten sam koszt. Nie zamieniaj ich."
+      ],
+      [
+        "Zmiana ceny nakładu i wybór technologii",
+        "Dla Q=L·K=16, w=4 i r=1 warunek K/L=4 daje L=2, K=8, C=16. Jeśli płaca spadnie do w=1, K/L=1 i optimum to L=4, K=4, C=8. Przy tej samej produkcji firma zastępuje relatywnie droższy kapitał tańszą pracą. Dla tej funkcji i dodatnich cen rozwiązanie jest wewnętrzne; przy technologii wymagającej stałych proporcji takie zastępowanie może być niemożliwe."
       ]
     ],
     "costs": [
@@ -2502,6 +2566,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "MC nie oznacza kosztu przeciętnego. Koszt ekonomiczny obejmuje również utracone alternatywy."
+      ],
+      [
+        "Dlaczego MC przecina ATC w minimum",
+        "Niech TC=100+5Q+Q². Dla Q>0 mamy ATC=100/Q+5+Q, MC=5+2Q. Warunek MC=ATC daje Q²=100, więc Q=10 i ATC=MC=25. Przy Q=5: ATC=30, MC=15, więc ATC maleje; przy Q=20: ATC=30, MC=45, więc ATC rośnie. AVC=5+Q rośnie dla Q>0 i nie ma w tym zakresie wewnętrznego minimum. Nie szukaj na siłę każdego przecięcia."
       ]
     ],
     "profit": [
@@ -2524,6 +2592,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Ujemny zysk nie oznacza automatycznie, że firma powinna natychmiast przestać produkować."
+      ],
+      [
+        "Sprawdź ograniczenie mocy produkcyjnej",
+        "Firma cenobiorca otrzymuje P=18, ma TC=20+2Q+Q² i może produkować najwyżej 5 sztuk. Bez ograniczenia MR=MC daje Q=8. W zbiorze dopuszczalnym zysk rośnie aż do Q=5: TR=90, TC=55, zysk=35. Przy Q=0 zysk to −20. Optimum jest na granicy zdolności produkcyjnej, mimo że MR=18 i MC=12 nie są równe. Zawsze sprawdź końce dziedziny."
       ]
     ],
     "competition": [
@@ -2546,6 +2618,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Warunek P=MC nie wystarcza bez sprawdzenia opłacalności i właściwej gałęzi MC."
+      ],
+      [
+        "Próg rentowności a próg zawieszenia",
+        "Dla TC=36+4Q+Q², Q≥0, ATC=36/Q+4+Q ma minimum 16 przy Q=6, zaś AVC=4+Q ma kres dolny 4, gdy Q dąży do zera. Przy P=12 optymalna ilość to Q=4, zysk 48−68=−20; firma ogranicza stratę względem −36 przy braku produkcji. Przy P=4 lub niższej optymalnie Q=0. W tym modelu próg zawieszenia nie jest minimum AVC przy dodatnim Q."
       ]
     ],
     "monopoly": [
@@ -2568,6 +2644,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Po obliczeniu MR=MC cenę odczytaj z popytu, nie z MR."
+      ],
+      [
+        "Dyskryminacja cenowa trzeciego stopnia",
+        "Dwa rozdzielone rynki mają popyt P1=80−Q1, P2=50−Q2, a stały MC=20 i brak kosztów stałych. Jeśli odsprzedaż między rynkami jest niemożliwa, monopolista maksymalizuje zysk oddzielnie: MR1=80−2Q1=20 → Q1=30, P1=50; MR2=50−2Q2=20 → Q2=15, P2=35. Zysk=30·30+15·15=1125. Różne ceny wymagają odpowiednich warunków; sam fakt istnienia dwóch grup nie wystarcza."
       ]
     ],
     "oligopoly": [
@@ -2590,6 +2670,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nash nie oznacza porozumienia ani najlepszej łącznej wypłaty."
+      ],
+      [
+        "Cournot krok po kroku",
+        "Dwie identyczne firmy wybierają jednocześnie ilości, P=90−q1−q2, MC=30 i brak kosztów stałych. Zysk pierwszej to (60−q1−q2)q1; jej najlepsza odpowiedź to max(0,(60−q2)/2). Symetrycznie dla drugiej. W równowadze q1=q2=20, Q=40, P=50, zysk każdej=400. Jednostronne zwiększenie q1 do 21 przy q2=20 daje zysk 19·21=399, a nie poprawę. Wynik zależy od założeń o ilościach i kosztach."
       ]
     ],
     "moncomp": [
@@ -2612,6 +2696,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Zysk ekonomiczny zero nie oznacza braku wynagrodzenia właściciela ani zerowego utargu."
+      ],
+      [
+        "Zysk zerowy mimo dodatniej marży",
+        "Przy popycie firmy P=30−Q i koszcie TC=100+10Q, optimum MR=30−2Q=10 daje Q=10 i P=20. TR=200, TC=200, ATC=20, MC=10: zysk ekonomiczny wynosi zero, a marża P−MC=10. Popyt i ATC są w tym punkcie styczne (oba nachylenia −1). Jest to przykład zgodny z warunkiem zerowego zysku, a nie dowód ogólnego kształtu długookresowej równowagi dla każdej technologii."
       ]
     ],
     "welfare": [
@@ -2634,6 +2722,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie myl utraty dobrobytu z całym wpływem podatkowym: wpływ jest transferem, strata dotyczy utraconej nadwyżki."
+      ],
+      [
+        "Subsydium i rachunek dobrobytu",
+        "Popyt P=40−Q i podaż P=10+Q przecinają się przy Q=15, P=25. Subsydium 6 zł na sztukę daje Ps=Pc+6, więc Q=18, Pc=22, Ps=28. CS=½·18·18=162, PS=162, koszt budżetu=108, dobrobyt=216. Bez subsydium dobrobyt=225; DWL=9=½·6·3. Przy braku efektów zewnętrznych dodatkowe jednostki kosztują społecznie więcej, niż wynosi gotowość do zapłaty."
       ]
     ],
     "externalities": [
@@ -2656,6 +2748,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Dobro publiczne nie oznacza po prostu dobra dostarczanego przez państwo."
+      ],
+      [
+        "Dobra publiczne — sumowanie pionowe",
+        "Dwie osoby mają krańcową gotowość do zapłaty za wspólną ilość G: MB1=max(0,12−G), MB2=max(0,8−G). Koszt krańcowy wynosi 10. Dla 0≤G≤8 suma MB=20−2G, więc optimum G=5. Przy tej ilości pierwsza osoba wycenia dodatkową jednostkę na 7, druga na 3; razem 10. Dla dobra publicznego sumujemy krańcowe wyceny przy tej samej ilości, inaczej niż ilości przy wspólnej cenie na rynku dobra prywatnego."
       ]
     ],
     "information": [
@@ -2678,6 +2774,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Kluczowy jest moment i rodzaj ukrytej informacji: typ przed umową, działanie po umowie."
+      ],
+      [
+        "Rynek jakości — mechanizm selekcji",
+        "Połowa aut ma dla kupujących wartość 12 tys. zł, druga połowa 6 tys. zł; kupujący nie rozpoznają jakości i są neutralni wobec ryzyka. Przy losowym wyborze wartość oczekiwana to 9 tys. zł. Jeżeli właściciele dobrych aut nie sprzedadzą poniżej 10 tys., a słabych sprzedadzą za 6 tys., cena 9 tys. wypiera dobre auta. Po uwzględnieniu składu ofert kupujący wyceniają pozostałe auta na 6 tys. To stylizowany mechanizm, nie prognoza każdego rynku używanych aut."
       ]
     ],
     "factors": [
@@ -2700,6 +2800,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Przy sile rynkowej nie zastępuj MR ceną P bez uzasadnienia."
+      ],
+      [
+        "Zatrudnienie przy niepodzielnej pracy",
+        "Przy cenie produktu 4 zł i stałej płacy 30 zł za dodatkowy okres pracy MP kolejnych pracowników wynosi 12,10,7,5 sztuk. Wartości MP to 48,40,28,20 zł. Przyrosty zysku po odjęciu płacy: 18,10,−2,−10 zł. Optimum to dwóch pracowników, jeśli nie ma innych zmian kosztu i zatrudniamy ich kolejno. W modelu dyskretnym nie wymagamy dokładnego MRP=w."
       ]
     ],
     "trade": [
@@ -2722,6 +2826,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie wyciągaj wniosków o kosztach alternatywnych z samej liczby wyprodukowanych sztuk."
+      ],
+      [
+        "Koszyk konsumpcji poza własną GMP",
+        "A może wyprodukować 10X albo 20Y, B 10X albo 10Y. Bez handlu oboje wytwarzają po 5X, a odpowiednio 10Y i 5Y. Po specjalizacji A produkuje 20Y, B 10X. B wymienia 5X na 7,5Y: A konsumuje (5;12,5), B (5;7,5). Obie strony mają tyle samo X i więcej Y niż wcześniej, choć łączna produkcja X nadal wynosi 10. Każdy koszyk po wymianie przekracza własną liniową GMP; produkcja nie przekracza wspólnych możliwości."
       ]
     ],
     "risk": [
@@ -2744,6 +2852,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie utożsamiaj oczekiwanej użyteczności z użytecznością wartości oczekiwanej."
+      ],
+      [
+        "Ubezpieczenie a ekwiwalent pewności",
+        "Majątek końcowy bez ubezpieczenia wynosi 100 zł z prawdopodobieństwem 0,75 i 0 zł z prawdopodobieństwem 0,25. Przy u(W)=√W wartość oczekiwana to 75 zł, EU=7,5, CE=56,25 zł. Pełne ubezpieczenie gwarantujące majątek 100−s jest co najmniej tak dobre, gdy 100−s≥56,25, czyli składka s≤43,75 zł. Składka aktuarialnie uczciwa to 25 zł. Wynik zależy od użyteczności majątku, nie jest uniwersalną ceną ubezpieczenia."
       ]
     ],
     "behavior": [
@@ -2766,6 +2878,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie każda odmienna decyzja jest błędem poznawczym. Kontekst, preferencje i informacje mogą uzasadniać różnice."
+      ],
+      [
+        "Jak zaprojektować test efektu ramowania",
+        "Losowo przypisz 100 uczestników do dwóch grup po 50. Obie dostają identyczny problem i identyczne szanse wyniku, ale grupa A czyta o 90% szans powodzenia, a B o 10% szans niepowodzenia. Jeśli wybierze opcję odpowiednio 35 i 25 osób, odsetki to 70% i 50%, różnica 20 punktów procentowych. Losowanie ogranicza wpływ różnic grup, lecz pojedynczy wynik nie dowodzi istotności statystycznej ani uniwersalności efektu."
       ]
     ]
   },
