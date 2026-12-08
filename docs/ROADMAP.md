@@ -97,3 +97,6 @@ Sześć typów zadań (D, S, budżet, równowaga, GMP, przesunięcie D), klik/do
 
 ## 2026-12-08 — ECO-005, pogłębienie 20 lekcji
 Kandydat: 20 autorskich sekcji z konkretnymi rachunkami i interpretacją; 91 sekcji core + 75 rozszerzeń = 166. Pokrycie wszystkich 20 tematów podstawowych, zachowanie identyfikatorów i dotychczasowych ścieżek. Test strukturalny i kontrola wybranych obliczeń; niezależny audyt źródłowy, wizualny i rozbudowa banku rodzin nadal otwarte.
+
+## ECO-AUDIT-002 — 2026-12-08
+Kandydat: 197 sekcji mikroekonomii (107 core + 90 rozszerzeń). Integracja 15 sekcji PR #11 i 16 uzupełnień (14 tekstowych i 2 po oględzinach wykresów W2/W4). [Mapa pokrycia](ECO-AUDIT-002.md). Zarządzanie 4.0 zachowane. Kontrola grafik i pełna zgodność egzaminacyjna nadal otwarte.
