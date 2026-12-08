@@ -25,6 +25,45 @@ const MANAGEMENT_STUDY=(()=>{
  {prompt:"Nowe praktyki działają w pilotażu, lecz stary system premii nagradza dawne zachowania.",options:["Zignorować premię","Zrezygnować z kontroli","Dopasować nagrody, procedury i zachowania kierowników"],answer:2,why:"Utrwalanie wymaga spójnych bodźców i praktyk."},
  {prompt:"Pracownik otwarcie wskazuje, że nowe narzędzie pomija ważne dane.",options:["Sprawdzić zarzut i poprawić projekt, jeśli jest zasadny","Uznać każdy sprzeciw za sabotaż","Ukryć wynik testu"],answer:0,why:"Racjonalny opór dostarcza informacji zwrotnej."}
  ];
- return {DAY,intervals,validSchedule,schedule,due,priority,structures,relations,flowStep,demand,changeCases};
+
+ const quarterActions=[
+ {id:"A",name:"Inwestycja rozwojowa",cash:-2,gains:[2,0,0],delay:2,returnCash:3},
+ {id:"B",name:"Usprawnienie stabilności",cash:-1,gains:[0,2,0],delay:1,returnCash:1},
+ {id:"C",name:"Rozwój rynku",cash:-2,gains:[0,0,2],delay:3,returnCash:4},
+ {id:"D",name:"Zrównoważona poprawa",cash:-2,gains:[1,1,1],delay:0,returnCash:0},
+ {id:"E",name:"Redukcja kosztów rozwoju",cash:2,gains:[-1,0,0],delay:0,returnCash:0},
+ {id:"F",name:"Utrzymanie działalności",cash:1,gains:[0,0,0],delay:0,returnCash:0}
+ ];
+ function quarterStart(){return {round:0,cash:10,metrics:[0,0,0],pending:{}}}
+ function quarterStep(s,id){const a=quarterActions.find(x=>x.id===id);if(!a||s.round>=12||s.round<0)return {error:"Nieprawidłowa decyzja lub koniec gry."};
+ const round=s.round+1,incoming=s.pending[round]||0,available=s.cash+incoming,after=available+a.cash,metrics=s.metrics.map((x,i)=>x+a.gains[i]);
+ if(after<(round>=4?1:0))return {error:"Brak środków lub wymaganej rezerwy płynnościowej."};
+ if(metrics.some(x=>x<0))return {error:"Wskaźnik nie może spaść poniżej zera."};
+ const pending={...s.pending};delete pending[round];if(a.delay&&round+a.delay<=12)pending[round+a.delay]=(pending[round+a.delay]||0)+a.returnCash;
+ const milestone=round===4?4:round===8?7:Infinity,bonus=Number(metrics.every(x=>x>=milestone)),success=round===12&&metrics.every(x=>x>=10),finalBonus=success?metrics.filter(x=>x>=11).length:0;
+ return {round,cash:after+bonus+finalBonus,metrics,pending,incoming,available,after,bonus,finalBonus,success,action:id};
+ }
+ const object=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
+ const nonnegative=x=>Number.isSafeInteger(x)&&x>=0;
+ function validateProgress(raw,topics,questions,cards){
+ if(!object(raw))throw Error("Nieprawidłowa struktura zapisu.");
+ const result={read:{},answers:{},flash:{},srs:{},exams:[],lastLesson:null};
+ for(const k of ["read","answers","flash","srs"])if(!object(raw[k]))throw Error("Brak lub błędna sekcja "+k+".");
+ if(!Array.isArray(raw.exams)||raw.exams.length>50)throw Error("Nieprawidłowa historia testów.");
+ const topicIds=new Set(topics.map(t=>t.id)),questionIds=new Set(questions.map(q=>q.id)),cardIds=new Set(cards.map(q=>q.id));
+ for(const [id,v] of Object.entries(raw.read)){if(!topicIds.has(id)||v!==true)throw Error("Nieznana lub błędna lekcja.");result.read[id]=true}
+ for(const [id,v] of Object.entries(raw.answers)){if(!questionIds.has(id)||!object(v)||!nonnegative(v.ok)||!nonnegative(v.wrong)||v.ok+v.wrong>Number.MAX_SAFE_INTEGER-1||typeof v.lastCorrect!=="boolean")throw Error("Błędna odpowiedź w zapisie.");result.answers[id]={ok:v.ok,wrong:v.wrong,lastCorrect:v.lastCorrect}}
+ for(const [id,v] of Object.entries(raw.flash)){if(!cardIds.has(id)||!["known","again"].includes(v))throw Error("Błędna ocena fiszki.");result.flash[id]=v}
+ for(const [id,v] of Object.entries(raw.srs)){if(!cardIds.has(id)||!validSchedule(v))throw Error("Błędny termin powtórki.");result.srs[id]={level:v.level,due:v.due,last:v.last}}
+ for(const v of raw.exams){if(!object(v)||!nonnegative(v.score)||!Number.isInteger(v.count)||v.count<1||v.count>questions.length||v.score>v.count||typeof v.date!=="string"||!Number.isFinite(Date.parse(v.date)))throw Error("Błędny wynik testu.");result.exams.push({date:v.date,score:v.score,count:v.count})}
+ if(raw.lastLesson!==null&&!topicIds.has(raw.lastLesson))throw Error("Nieznana ostatnia lekcja.");result.lastLesson=raw.lastLesson;
+ return result;
+ }
+ function learningPlan(topics,questions,cards,state,now){
+ const groups=[...new Set(topics.map(t=>t.group))].map(group=>{const qs=questions.filter(q=>q.group===group),answered=qs.filter(q=>state.answers[q.id]),wrong=answered.filter(q=>!state.answers[q.id].lastCorrect);return {group,total:qs.length,answered:answered.length,wrong:wrong.length,accuracy:answered.length?(answered.length-wrong.length)/answered.length:null}});
+ const weak=groups.filter(g=>g.wrong>0).sort((a,b)=>b.wrong-a.wrong||a.accuracy-b.accuracy)[0]||null;
+ return {next:topics.find(t=>!state.read[t.id])||null,due:cards.filter(q=>due(state.srs[q.id],now)).length,groups,weak};
+ }
+ return {DAY,intervals,validSchedule,schedule,due,priority,structures,relations,flowStep,demand,changeCases,quarterActions,quarterStart,quarterStep,validateProgress,learningPlan};
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=MANAGEMENT_STUDY;
