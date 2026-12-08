@@ -97,3 +97,7 @@ Sześć typów zadań (D, S, budżet, równowaga, GMP, przesunięcie D), klik/do
 
 ## 2026-12-08 — ECO-005, pogłębienie 20 lekcji
 Kandydat: 20 autorskich sekcji z konkretnymi rachunkami i interpretacją; 91 sekcji core + 75 rozszerzeń = 166. Pokrycie wszystkich 20 tematów podstawowych, zachowanie identyfikatorów i dotychczasowych ścieżek. Test strukturalny i kontrola wybranych obliczeń; niezależny audyt źródłowy, wizualny i rozbudowa banku rodzin nadal otwarte.
+
+## ECO-014 — pogłębienie 15 rozdziałów rozszerzających (2026-12-08)
+
+15 nowych autorskich przykładów: 90 sekcji rozszerzeń i 91 podstawowych, 181 łącznie. Między innymi Cournot, dyskryminacja cenowa, próg zawieszenia produkcji, subsydium, dobra publiczne, asymetria informacji, handel i ubezpieczenie. Bez zmian generatorów, identyfikatorów i postępów. Rozszerzenia podręcznikowe nie są potwierdzonym zakresem egzaminu; pełna recenzja pozostaje otwarta.
