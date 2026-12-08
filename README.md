@@ -63,6 +63,10 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 
 56 lekcji w siedmiu modułach, 159 sekcji teorii, 221 fiszek (w tym 62 zachowane karty poprzedniej wersji), 112 pytań ABCD, 63 pytania otwarte i 12 laboratoriów. Lekcje mają podsekcje, przykład, rozróżnienia, słownik i pytanie do samodzielnego przypomnienia. Tryb czytania ukrywa nawigację przedmiotową i boczną; ostatnia lekcja zapisywana lokalnie. Fiszki można filtrować po module/lekcji, wybrać wielkość sesji i wrócić do kart znanych lub wymagających powtórki. Istniejące ID lekcji, pytań i 62 kart zachowano. Klucz postępów bez zmian. Nowe laboratoria: koszt skali, produktywność, Lean push/pull, macierz decyzji, wartość oczekiwana, Vroom, Yerkes–Dodson, siatka kierownicza, budżet kontroli. Każdy model zawiera założenia i ograniczenia; symulacje nie są kopiami ćwiczeń. Rozszerzenia podręcznikowe są oznaczone. Brak kont i synchronizacji, kalendarza powtórek oraz gwarancji kompletności egzaminacyjnej.
 
+## Mikroekonomia — nauka w krótkich sesjach (kandydat)
+
+130 pytań sytuacyjnych (70 nowych, po dwa na każdy temat), 35 autorskich pytań otwartych z modelowymi odpowiedziami w lekcjach i osobnym trybie. Bank dodatkowy: 157 pytań (130 sytuacyjnych + 12 metod + 15 rozdziałów). Fiszki i quizy: wybór działu/tematu, 5/10/20 lub cały zakres, powtórka nieznanych kart i błędnych pytań. Samoocena nie zwiększa mastery. Zarządzanie 2.0 pozostaje bez zmian.
+
 ## Zarządzanie — kurs 3.0
 
 66 lekcji, 189 sekcji, 251 fiszek, 132 ABCD, 73 pytania otwarte. Dodatkowo 7 schematów organizacyjnych z wyborem stanowiska i opisem relacji, 2 symulacje wieloetapowe oraz powtórki interwałowe (1/3/7/14/30/60 dób, błędna karta po 10 min). Dane wcześniejsze zachowane; starsze oceny kart bez daty nie otrzymują wymyślonej historii i są gotowe do ponownego zaplanowania. Interwały to czas upływający, nie lokalna północ. Symulacje autorskie; brak synchronizacji urządzeń i gwarancji kompletności egzaminacyjnej.
