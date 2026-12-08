@@ -5684,6 +5684,18 @@ const MANAGEMENT_TOPICS = [
       [
         "Macierz Harrisona i Handy’ego",
         "Na osi poziomej: centralizacja po lewej i decentralizacja po prawej. Na pionowej: wysoka formalizacja u góry, niska na dole. Apollo — rola (centralizacja, wysoka formalizacja), Atena — zadanie (decentralizacja, wysoka formalizacja w tym modelu), Zeus — władza (centralizacja, niska formalizacja), Dionizos — osoba (decentralizacja, niska formalizacja). Jest to schemat typologiczny, nie pomiar każdej rzeczywistej organizacji."
+      ],
+      [
+        "Pięć osi jednowymiarowych — jak je odróżniać",
+        "Siła kultury dotyczy stopnia zgodności i przywiązania do norm; pozytywność dotyczy wspierania długofalowych celów. Introwersja oznacza zamknięcie na otoczenie, ekstrawersja większą otwartość. Konserwatyzm chroni utrwalone wzorce, innowacyjność sprzyja próbom nowych rozwiązań. Biurokratyczność akcentuje procedury i hierarchię, pragmatyzm rezultat oraz elastyczny dobór środków. Silna kultura może być negatywna lub innowacyjna — te osie nie są synonimami."
+      ],
+      [
+        "Syndromy kultury negatywnej",
+        "Przydatne sygnały diagnostyczne to unikanie emocji, bezosobowość relacji, bierne oczekiwanie na polecenia, sztywność wobec zmian, izolowanie się w ramach własnych obowiązków i traktowanie innych jako przeciwników. Ich przeciwieństwa to m.in. samodzielna aktywność, elastyczność i współpraca. W ujęciu Hodgsona problemem jest także brak jasności zadań, mikrozarządzanie ekspertami, nieadekwatne nagrody i obciążanie liderów zbędnymi czynnościami administracyjnymi. To wskaźniki wymagające diagnozy, nie automatyczne etykiety."
+      ],
+      [
+        "Typologia a ocena dopasowania",
+        "Typologia klasyfikuje według określonej cechy, a niekoniecznie ocenia kulturę jako dobrą lub złą. Przykład: organizacja może mieć silną kulturę opartą na regułach, która sprzyja niezawodności, lecz utrudnia szybkie eksperymenty. Ocena dopasowania wymaga uwzględnienia strategii, zadań, otoczenia i subkultur. Nie utożsamiaj wysokiej formalizacji z nieetycznością ani niskiej z efektywnością."
       ]
     ],
     "example": "Zespół ekspertów tworzący projekty według potrzeb klientów może przypominać kulturę zadania.",
@@ -6085,6 +6097,14 @@ const MANAGEMENT_TOPICS = [
       [
         "Sikorski",
         "Funkcja integracyjna spaja grupę; percepcyjna dostarcza wspólnego sposobu interpretacji świata; adaptacyjna ułatwia dostosowanie. Wspólne interpretacje mogą też ograniczać dostrzeganie nowych informacji."
+      ],
+      [
+        "Dodatkowe funkcje i skutki świadomości kulturowej",
+        "Sułkowski wyróżnia także budowanie tożsamości grupowej i stymulowanie zmian przez ujawnianie oraz regulowanie konfliktów. Kultura może oddziaływać na otoczenie przez przekazywanie własnych wzorców i jednocześnie reagować na jego oczekiwania (Zbiegień-Maciąg). W ujęciu Sikorskiego wysoka świadomość wzorców ułatwia krytyczną ocenę własnych interpretacji i dostosowanie do nowych warunków; niska sprzyja stereotypom i próbom wymuszenia zgodności otoczenia z własną kulturą. Silna integracja może więc zarówno wspierać koordynację, jak i tworzyć podziały «my–oni»."
+      ],
+      [
+        "Korzyści i ryzyka silnego wspólnego systemu",
+        "Wspólne normy mogą redukować złożoność decyzji, usprawniać przepływ informacji, przyspieszać realizację planów, ograniczać formalną kontrolę i wzmacniać lojalność. Jednocześnie utrwalanie dawnych wzorców sukcesu, izolacja, zbiorowe unikanie odpowiedzialności i zamknięcie na nowe informacje ograniczają adaptację. Przykład: zespół szybko uzgadnia standardowe zamówienia, ale odrzuca ostrzeżenia o zmianie potrzeb klientów. Korzyści z integracji nie eliminują ryzyka konformizmu."
       ]
     ],
     "body": "Wspólny język, granice grupy, zasady statusu i władzy, poczucie bezpieczeństwa i przynależności, reguły nagród i sankcji. Kultura pomaga przewidywać zachowania innych. Wspólne rozumienie misji, celów, metod działania, kryteriów oceny oraz sposobów korygowania działań wobec zmian otoczenia. Funkcja integracyjna spaja grupę; percepcyjna dostarcza wspólnego sposobu interpretacji świata; adaptacyjna ułatwia dostosowanie. Wspólne interpretacje mogą też ograniczać dostrzeganie nowych informacji.",
@@ -7027,6 +7047,18 @@ const MANAGEMENT_TOPICS = [
       [
         "Ograniczenia etyczne",
         "W literaturze opisano również manipulowanie uwagą czy wywoływanie kryzysu. Nie są to zalecenia tego kursu: ukrywanie informacji i sztuczny kryzys mogą naruszyć zaufanie. Preferuj przejrzystą komunikację, wsparcie osób narażonych na skutki i uczciwą ocenę projektu."
+      ],
+      [
+        "Sygnały oporu i zakres interwencji",
+        "Wzrost absencji, rotacji, plotek, unikania odpowiedzi i rozbieżności między deklaracjami a zachowaniem mogą sygnalizować opór, lecz nie stanowią dowodu jego przyczyny. Diagnoza obejmuje przewidywane zachowania, źródła, nasilenie i uczestników. Działania bieżące dotyczą konkretnej zmiany, np. szkolenia i wsparcie; długofalowe rozwijają postawy, komunikację i bezpieczeństwo psychologiczne."
+      ],
+      [
+        "Klasyfikacje metod ograniczania oporu",
+        "Sobczak rozróżnia metody manipulacyjne, sposoby realizacji zmiany, partycypację i długofalowe oddziaływanie na postawy. Praktyczne działania obejmują rzetelną informację, szkolenia, selekcję liderów sprzyjających zmianie, rotację rozwijającą rozumienie pracy, wspieranie twórczości, dialog z nieformalnymi liderami i współprojektowanie programu. Manipulacja lub sztuczny kryzys są opisywanymi metodami, lecz niosą ryzyko utraty zaufania i nie są zalecane. Dobieraj działania do przyczyn, nie wyłącznie objawów."
+      ],
+      [
+        "Przygotowanie i utrwalanie zmian",
+        "Z wyprzedzeniem wyjaśnij cele i skutki, włącz szczególnie zainteresowane osoby, zapewnij możliwość zgłaszania problemów, szanuj istniejące relacje i wspieraj osoby ponoszące koszty zmian. Małe wczesne sukcesy mogą wzmacniać motywację; następnie utrwal nowe zachowania, monitoruj efekty i koryguj plan. Przykład: pilotaż nowego systemu z pomocą mentorów zamiast wymuszania natychmiastowej zmiany u wszystkich."
       ]
     ],
     "body": "Opór może wskazywać brak informacji, realne zagrożenie, niepewność, brak umiejętności lub utratę wpływów. Rozróżnij przyczynę, jawność i świadomość; nie przypisuj wszystkim tej samej motywacji. Informacyjna wyjaśnia zmianę, stymulacyjna pokazuje możliwe korzyści, edukacyjna rozwija kompetencje, partycypacyjna włącza pracowników. Można wykorzystać wsparcie nieformalnych liderów, konstruktywny spór i pilotaż. W literaturze opisano również manipulowanie uwagą czy wywoływanie kryzysu. Nie są to zalecenia tego kursu: ukrywanie informacji i sztuczny kryzys mogą naruszyć zaufanie. Preferuj przejrzystą komunikację, wsparcie osób narażonych na skutki i uczciwą ocenę projektu.",
@@ -7116,6 +7148,18 @@ const MANAGEMENT_TOPICS = [
       [
         "Budowa zaufania",
         "To długofalowy proces, zależny od historii, stabilności reguł, doświadczeń oraz współpracy ludzi. Może ułatwiać dzielenie wiedzy, podejmowanie inicjatyw i ograniczać zbędną kontrolę. Nie znosi potrzeby proporcjonalnej kontroli ani odpowiedzialności."
+      ],
+      [
+        "Program etyczny — elementy i zastosowanie",
+        "Kodeks wskazuje standardy i granice zachowania; procedury przekładają je na konkretne decyzje, kontrola etyczna bada praktykę i uzasadnienia, szkolenia pozwalają przećwiczyć dylematy. Program etyczny łączy misję, wizję, wartości, reguły organizacyjne, kodeks, strategię, standardy zachowania, procedury, ocenę i raportowanie rozwiązanych problemów. Przykład: procedura konfliktu interesów wymaga ujawnienia powiązania, odsunięcia od decyzji i udokumentowania rozstrzygnięcia. Sam kodeks bez działania nie gwarantuje uczciwości."
+      ],
+      [
+        "Model zaufania Sztompki i zastosowanie organizacyjne",
+        "Model rozróżnia dziedzictwo historyczne, kontekst strukturalny oraz wyposażenie podmiotowe (cechy i zasoby społeczne). Kontekst obejmuje stabilność norm, przewidywalność porządku, przejrzystość działania, podporządkowanie władzy regułom oraz egzekwowanie praw i obowiązków. W organizacji można poprawiać jasność zasad, dostęp do informacji, możliwość odwołania, konsekwencję decyzji i kompetencje społeczne. Nie można wymazać historii, ale można budować nowe doświadczenia współpracy."
+      ],
+      [
+        "Zaufanie w obu kierunkach",
+        "Kierownik może ufać kompetencjom i rzetelności pracownika, delegując decyzje; pracownik może ufać uczciwości lidera oraz realności deklarowanych celów. Przejrzysta rekrutacja, wynagrodzenia, oceny i udział w decyzjach wspierają wiarygodność. Budowa zaufania wymaga czasu, współpracy, dopasowania do dojrzałości organizacji i rozwoju umiejętności kierowniczych. Zaufanie może ograniczyć zbędną kontrolę, ale nie jest gwarancją wydajności ani podstawą do rezygnacji ze wszystkich zabezpieczeń."
       ]
     ],
     "body": "Zaufanie jest oczekiwaniem, że druga strona postąpi rzetelnie i uwzględni nasze interesy. Warunki obejmują wiarygodność, życzliwość i przestrzeganie zasad. Zaufanie kształtuje kulturę i jest przez nią kształtowane. Kodeksy postępowania, procedury, szkolenia, kontrola etyczna i programy etyczne wspierają zgodność działań z wartościami. Sam dokument nie wystarcza: potrzebne są zachowania liderów, mechanizmy zgłaszania problemów i rzeczywista reakcja. To długofalowy proces, zależny od historii, stabilności reguł, doświadczeń oraz współpracy ludzi. Może ułatwiać dzielenie wiedzy, podejmowanie inicjatyw i ograniczać zbędną kontrolę. Nie znosi potrzeby proporcjonalnej kontroli ani odpowiedzialności.",
