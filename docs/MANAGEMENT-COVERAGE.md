@@ -127,3 +127,26 @@ Odzyskano dostęp do archiwum 18 materiałów ćwiczeniowych. Sprawdzono instruk
 - 4.8: warunki zaufania i etyka (culture-trust-ethics).
 
 Ocena: wszystkie siedem głównych obszarów i sześć ćwiczeń ma materiał, ale nie jest to potwierdzenie 100% szczegółowego pokrycia. Otwarte: dodatkowe subtelne klasyfikacje książkowe, pełne rozgrywki wieloturowe doboru kadry i motywowania, test użytkownika na rzeczywistym telefonie. Nie publikować źródeł prywatnych.
+
+## ZAR-FINAL — rozszerzenie szczegółowe
+
+Poniższa mapa jest indeksem treści dydaktycznych, nie kopią materiałów. Uzupełnienia w tej iteracji: 29 sekcji i 4 fiszki. Ponowne odczytanie siedmiu wykładów (73 strony PDF), wybranych fragmentów dwóch rozdziałów i teorii oraz instrukcji ćwiczeń. Status PASS oznacza pokrycie wskazanego zagadnienia, PARTIAL — uproszczenie albo otwarte szczegóły. Nie jest to niezależny audyt każdego zdania ani gwarancja wyniku egzaminu.
+
+| Obszar | Lekcje | Status |
+|---|---|---|
+| W1 · podstawy, zasoby, role, funkcje, Drucker, AI | org, eff, functions, manager, system, drucker, modern | PASS — wskazane zagadnienia |
+| W2 · klasyczne i nowe nurty, prawa organizacji | taylor, fayol, weber, schools, laws, scale, history | PASS — wskazane zagadnienia |
+| W3 · planowanie, cele, racjonalność, decyzje | plans, planning, mbo, decision, rationality, criteria, goals, quarter-plan | PASS — wskazane zagadnienia |
+| W4 · struktury, więzi, zasady, Likert | structure, span, design, types, likert, design-rules, staffing-capacity | PASS — wskazane zagadnienia |
+| W5 · potrzeby, proces, wzmocnienia, nagrody | motivation, xy, needs, herzberg, process, expectancy, reinforcement, reward-system, motivation-budget | PASS — wskazane zagadnienia |
+| W6 · kontrola, formy, kryteria, etyka | control, controltypes, controlsystem, strategic-control, efficiency, control-scoring | PASS — wskazane zagadnienia |
+| W7 · podstawowe modele, funkcje, profile i zmiany | culture, hofstede, profiles, typologies, socialization, change-course, culture-context | PASS — wskazane zagadnienia |
+| Kultura · osiem wariantów Zarębskiej | culture-change-axes | PASS — wskazane zagadnienia |
+| Kultura · Sztompka, Czajkowska, program etyczny | culture-trust-ethics | PASS — wskazane zagadnienia |
+| Kadry · 4 tury, kompetencje, rekrutacja, struktura | staffing-capacity, staffingGame | PASS — wskazane zagadnienia |
+| Motywowanie · 4 tury, budżety, H/M, Z/P | motivation-budget, motivationGame | PASS — wskazane zagadnienia |
+| Rozdziały książki: wszystkie szczegółowe klasyfikacje i przykłady, pełne odwzorowanie wszystkich schematów | W7 | PARTIAL — brak niezależnego audytu każdego elementu |
+| Oryginalne karty, matryce, scenariusze i wyniki | ćwiczenia 1–6 | PARTIAL — świadomie zastąpione autorskimi danymi |
+| Bank 250 ABCD: zgodność merytoryczna każdego pytania ze źródłem | wszystkie moduły | PARTIAL — testy strukturalne i kontrola wybranych pytań, bez niezależnej recenzji wszystkich 250 |
+
+Niespójności źródłowe: tabela paradygmatów zawiera cztery kolumny mimo zapowiedzi pięciu; wcześniejsze zastrzeżenia do schematów typologicznych pozostają. W symulacjach nie odtwarzamy oryginalnych zestawów kart. W części etycznej dodano jawnie oznaczone zastosowanie praktyczne. Aktualizacja nie zmienia istniejących pytań ani identyfikatorów postępów. Statusy z poprzednich wersji są historyczne.

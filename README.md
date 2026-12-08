@@ -78,3 +78,7 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 ## Zarządzanie — kurs 4.0
 
 80 lekcji, 231 sekcji, 307 fiszek, 250 pytań ABCD (132 podstawowe, 63 średnie, 55 trudne), 101 pytań otwartych. 18 laboratoriów, 3 symulacje wieloetapowe i 7 schematów organizacyjnych. Rozszerzenie obejmuje metodykę sześciu ćwiczeń: pomiar Order Flow, przydział pracowników do operacji, reguły zamówień, plan kwartalny, kompetencje kadry, H/M i kontrolę z punktacją. Dane, scenariusze i karty są autorskie; nie publikujemy oryginalnych zestawów. Próbne egzaminy 10/20/40, poziomy, krótkie sesje, porównania, plan i analiza słabych stron, eksport/import JSON z walidacją i potwierdzeniem zastąpienia. Klucz postępów i dotychczasowe identyfikatory zachowane. Brak kont i synchronizacji. Nie deklarujemy 100% pokrycia egzaminacyjnego.
+
+## Zarządzanie — domknięcie zakresu (ZAR-FINAL)
+
+80 lekcji, 260 sekcji, 311 fiszek, 250 ABCD, 101 otwartych; 18 laboratoriów i 5 symulacji wieloetapowych. Doprecyzowano 29 obszarów z wykładów, teorii ćwiczeń i rozdziałów o kulturze. Dwie nowe symulacje: kadry w czterech turach z budżetem 12–15, ograniczeniem zmian składu, przydziałem pracy i końcową strukturą; motywowanie w czterech turach z 10/14 osobami, 18 kartami, budżetami, H/M i punktacją Z/P. Dane i karty są autorskie. Mapa zakresu wskazuje ograniczenia; nie potwierdzamy pełnego odwzorowania wszystkich oryginalnych kart, rysunków ani każdego szczegółu egzaminacyjnego.

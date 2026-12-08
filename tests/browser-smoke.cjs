@@ -20,6 +20,7 @@ const server=http.createServer((req,res)=>{
  const has=async text=>{const actual=await page.locator('#view').innerText();assert.ok(actual.toLocaleLowerCase('pl').includes(text.toLocaleLowerCase('pl')),text+' / '+actual.slice(0,200)+' / errors: '+errors.join('; '))};
  await page.goto(base);
  await has('Mikroekonomia');
+ for(const width of [360,390,430]){await page.setViewportSize({width,height:800});await click('#nav [data-mgmt-mode=simulations]');for(const kind of ['staffing','motivation']){await page.locator('#mgSimulation').selectOption(kind);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'management simulation overflow '+width+' '+kind)}}
  await click('#macro');await has('Kurs nie jest jeszcze dostępny');
  await click('#micro');await click('#nav [data-mode=compendium]');
  await page.locator('#search').fill('monopol');await click('[data-ext=monopoly]');
@@ -57,6 +58,12 @@ const server=http.createServer((req,res)=>{
  await click('#nav [data-mgmt-mode=structures]');await page.locator('#mgStructure').selectOption('matrix');await page.locator('#mgStructureNode').selectOption('w1');await has('polecenia funkcjonalne');await has('koordynacja projektowa');
  await click('#nav [data-mgmt-mode=simulations]');for(let i=0;i<6;i++)await click('#mgSimForm button[type=submit]');await has('Symulacja zakończona');assert.equal(await page.locator('#mgSimBody section').count(),6);await page.locator('#mgSimulation').selectOption('change');for(const n of [0,1,2,0]){await click('[data-mg-choice="'+n+'"]');await click('#mgSimNext')}await has('Wynik: 4/4');
  await page.locator('#mgSimulation').selectOption('quarter');for(const a of ['A','B','C','D','D','D','A','B','C','D','D','D'])await click('[data-mg-quarter="'+a+'"]');await has('Cel strategiczny osiągnięty');await has('Kapitał końcowy: 4');
+ await page.locator('#mgSimulation').selectOption('staffing');for(const id of ['A','B','C','D','E','G'])await page.locator('[data-staff-person="'+id+'"]').check();
+ await click('#mgStaffConfirm');await page.locator('[data-staff-task="0"][data-staff-slot="0"]').selectOption('E');assert.equal(await page.locator('#mgStaffSubmit').isDisabled(),true);await page.locator('[data-staff-task="0"][data-staff-slot="1"]').selectOption('G');await click('#mgStaffSubmit');await has('T1: 1/6');
+ for(let i=0;i<3;i++){await click('#mgStaffConfirm');await click('#mgStaffSubmit')}
+ await page.locator('#mgStaffManager').selectOption('A');await page.locator('#mgStaffGroup0').fill('Obsługa');await page.locator('#mgStaffLeader0').selectOption('B');for(const id of ['B','D','G'])await page.locator('[data-staff-group="0"][value="'+id+'"]').check();
+ await page.locator('#mgStaffGroup1').fill('Operacje');await page.locator('#mgStaffLeader1').selectOption('E');for(const id of ['E','C'])await page.locator('[data-staff-group="1"][value="'+id+'"]').check();await click('#mgStaffFinish');await has('Struktura poprawna');
+ await page.locator('#mgSimulation').selectOption('motivation');await page.locator('[data-mot-card="1"]').selectOption('1');await has('skuteczne 1/10');await click('#mgMotSubmit');await has('Tura 2/4');for(let i=0;i<3;i++)await click('#mgMotSubmit');await has('Symulacja zakończona');assert.equal(await page.locator('#mgSimBody details').count(),4);
  await click('#nav [data-mgmt-mode=compare]');await page.locator('#mgCompare').selectOption('4');await has('Herzberg');
  await click('#nav [data-mgmt-mode=plan]');await has('Gotowe do powtórki');await click('#mgPlanQuiz');await has('sesja: 5');
  await click('#nav [data-mgmt-mode=open]');await has('Pytania otwarte');assert.equal(await page.locator('#view details').count(),101);
