@@ -24,7 +24,7 @@ test('content asset and subject modes are wired into the page',()=>{
  assert.ok(html.includes('function compendium()'));assert.ok(html.includes('function flash()'));assert.ok(html.includes('function quizMode('));
 });
 
-test('expanded sections cover every textbook chapter',()=>{assert.deepEqual(Object.keys(c.extensionDetails).sort(),c.extension.map(l=>l[0]).sort());for(const sections of Object.values(c.extensionDetails)){assert.equal(sections.length,5);assert.ok(sections.every(x=>x[0]&&x[1]));}assert.equal(Object.values(c.extensionDetails).flat().length,75);});
+test('expanded sections cover every textbook chapter',()=>{assert.deepEqual(Object.keys(c.extensionDetails).sort(),c.extension.map(l=>l[0]).sort());for(const sections of Object.values(c.extensionDetails)){assert.equal(sections.length,6);assert.ok(sections.every(x=>x[0]&&x[1]));}assert.equal(Object.values(c.extensionDetails).flat().length,90);});
 
 test('guided lessons cover all 35 topics and answer choices are valid',()=>{
  const g=require('../micro-lessons.js').GUIDED;
@@ -46,4 +46,12 @@ test('deep reading expansion preserves all core topics and adds a distinct worke
  assert.deepEqual(Object.keys(expected).sort(),Object.keys(c.core).sort());
  for(const [id,title] of Object.entries(expected)){const sections=c.core[id].sections;assert.equal(new Set(sections.map(s=>s[0])).size,sections.length,id);const section=sections.find(s=>s[0]===title);assert.ok(section && section[1].length>=180 && /[0-9]/.test(section[1]),id);}
  assert.equal(Object.values(c.core).flatMap(l=>l.sections).length,91);
+});
+
+
+test('all 15 advanced lessons contain new distinct worked applications',()=>{
+ const expected={producer:'Jak z tabeli odczytać MP i AP',isoquant:'Zmiana ceny nakładu i wybór technologii',costs:'Dlaczego MC przecina ATC w minimum',profit:'Sprawdź ograniczenie mocy produkcyjnej',competition:'Próg rentowności a próg zawieszenia',monopoly:'Dyskryminacja cenowa trzeciego stopnia',oligopoly:'Cournot krok po kroku',moncomp:'Zysk zerowy mimo dodatniej marży',welfare:'Subsydium i rachunek dobrobytu',externalities:'Dobra publiczne — sumowanie pionowe',information:'Rynek jakości — mechanizm selekcji',factors:'Zatrudnienie przy niepodzielnej pracy',trade:'Koszyk konsumpcji poza własną GMP',risk:'Ubezpieczenie a ekwiwalent pewności',behavior:'Jak zaprojektować test efektu ramowania'};
+ assert.deepEqual(Object.keys(expected).sort(),Object.keys(c.extensionDetails).sort());
+ for(const [id,title] of Object.entries(expected)){const sections=c.extensionDetails[id];assert.equal(new Set(sections.map(s=>s[0])).size,sections.length,id);const section=sections.find(s=>s[0]===title);assert.ok(section && section[1].length>=180 && /[0-9]/.test(section[1]),id);}
+ assert.equal(Object.values(c.core).flatMap(x=>x.sections).length+Object.values(c.extensionDetails).flat().length,181);
 });
