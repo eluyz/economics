@@ -1,4 +1,4 @@
-/* Autorskie opracowanie W1–W4; rozszerzenia podręcznikowe są oznaczone osobno. */
+/* Autorskie opracowanie W1–W4; rozszerzenia i nowe pytania treningowe są autorskie. */
 const ECON_CONTENT = {
   "core": {
     "basics": {
@@ -1515,6 +1515,846 @@ const ECON_CONTENT = {
       ],
       0,
       "Pierwsza liczba staje się punktem odniesienia."
+    ],
+    [
+      "basics",
+      "Wybierasz bezpłatny kurs zamiast płatnej pracy. Co może być kosztem kursu?",
+      [
+        "Utracony dochód z najlepszej alternatywy",
+        "Wyłącznie cena kursu",
+        "Wszystkie możliwe zarobki dodane razem",
+        "Koszt zawsze wynosi zero"
+      ],
+      0,
+      "Koszt ekonomiczny obejmuje utraconą najlepszą możliwość, także gdy cena pieniężna wynosi zero."
+    ],
+    [
+      "basics",
+      "Która sytuacja obrazuje problem alokacji?",
+      [
+        "Podział ograniczonej ziemi między uprawy",
+        "Dowolna produkcja bez ograniczeń",
+        "Brak konieczności wyboru",
+        "Samo obliczenie inflacji"
+      ],
+      0,
+      "Ziemia jest zasobem ograniczonym i ma konkurencyjne zastosowania."
+    ],
+    [
+      "systems",
+      "Które zdanie ma charakter normatywny?",
+      [
+        "Państwo powinno obniżyć podatek",
+        "Podatek wynosi 5 zł",
+        "Cena wzrosła o 10%",
+        "Sprzedaż spadła o 2 sztuki"
+      ],
+      0,
+      "Słowo „powinno” wyraża zalecenie; trzy pozostałe zdania mają charakter opisowy."
+    ],
+    [
+      "systems",
+      "Dwie zmienne rosną razem. Czy dowodzi to przyczynowości?",
+      [
+        "Nie, możliwy jest wspólny czynnik",
+        "Tak, zawsze",
+        "Tak, jeśli wzrost trwa rok",
+        "Tak, jeśli dane są nominalne"
+      ],
+      0,
+      "Współzmienność nie rozstrzyga kierunku ani mechanizmu przyczynowego."
+    ],
+    [
+      "productivity",
+      "Produkcja rośnie z 60 do 90 przy wzroście godzin z 10 do 15. Co z produktem przeciętnym?",
+      [
+        "Pozostaje 6 szt./h",
+        "Rośnie do 9 szt./h",
+        "Maleje do 4 szt./h",
+        "Wzrasta o 30 szt./h"
+      ],
+      0,
+      "60/10=6, 90/15=6; całkowita produkcja wzrosła, ale przeciętna produktywność nie."
+    ],
+    [
+      "productivity",
+      "Płaca nominalna rośnie o 5%, ceny o 10%. Co dzieje się z płacą realną?",
+      [
+        "Spada",
+        "Rośnie o 5%",
+        "Nie zmienia się",
+        "Rośnie o 15%"
+      ],
+      0,
+      "Mnożnik realny to 1,05/1,10, czyli mniej niż jeden."
+    ],
+    [
+      "ppf",
+      "Zasoby są niewykorzystane, a punkt leży wewnątrz standardowej GMP. Co jest możliwe?",
+      [
+        "Zwiększenie przynajmniej jednej produkcji bez redukcji drugiej",
+        "Produkcja poza GMP bez zmiany zasobów",
+        "Brak poprawy",
+        "Tylko zmniejszenie obu produkcji"
+      ],
+      0,
+      "Punkt wewnątrz zbioru możliwości nie jest efektywny produkcyjnie."
+    ],
+    [
+      "ppf",
+      "GMP jest linią prostą. Jak zachowuje się koszt alternatywny X?",
+      [
+        "Jest stały na całym odcinku",
+        "Zawsze rośnie",
+        "Zawsze maleje",
+        "Jest nieskończony"
+      ],
+      0,
+      "Nachylenie prostej jest stałe; koszt jednostkowy to moduł nachylenia."
+    ],
+    [
+      "market",
+      "Która wielkość zależy od ceny na tej samej krzywej D?",
+      [
+        "Wielkość zapotrzebowania",
+        "Liczba nabywców zawsze",
+        "Technologia produkcji zawsze",
+        "Sam wyraz wolny funkcji D"
+      ],
+      0,
+      "Zmiana ceny własnej oznacza ruch po krzywej."
+    ],
+    [
+      "market",
+      "Qd=max(0,40−P). Co model przewiduje przy P=50?",
+      [
+        "Zapotrzebowanie równe zero",
+        "Zapotrzebowanie −10",
+        "Zapotrzebowanie 10",
+        "Sprzedaż zawsze 40"
+      ],
+      0,
+      "Ujemna ilość nie ma tu sensu ekonomicznego; funkcję ograniczono do zera."
+    ],
+    [
+      "shifts",
+      "Dochody rosną, analizowane dobro jest normalne. Co z D przy stałych cenach?",
+      [
+        "Przesuwa się w prawo",
+        "Przesuwa się w lewo",
+        "Zmienia się wyłącznie położenie po D",
+        "Przesuwa się tylko S"
+      ],
+      0,
+      "Popyt jest większy przy każdej rozważanej cenie."
+    ],
+    [
+      "shifts",
+      "Nowa technologia obniża koszt produkcji przy każdej ilości. Jaki typowy skutek?",
+      [
+        "Podaż rośnie",
+        "Popyt maleje",
+        "Ruch po starej podaży",
+        "Podaż maleje"
+      ],
+      0,
+      "Niższe koszty sprzyjają większej ilości oferowanej przy danej cenie."
+    ],
+    [
+      "equilibrium",
+      "Przy P=20 Qd=40 i Qs=55. Co występuje?",
+      [
+        "Nadwyżka 15",
+        "Niedobór 15",
+        "Nadwyżka 95",
+        "Równowaga"
+      ],
+      0,
+      "Qs−Qd=55−40=15."
+    ],
+    [
+      "equilibrium",
+      "Qd=80−2P, Qs=2P. Który wynik spełnia oba równania?",
+      [
+        "P=20, Q=40",
+        "P=40, Q=20",
+        "P=10, Q=60",
+        "P=30, Q=60"
+      ],
+      0,
+      "80−2·20=40 i 2·20=40."
+    ],
+    [
+      "controls",
+      "P*=30 zł, cena maksymalna 40 zł. Co w prostym modelu?",
+      [
+        "Regulacja nie zmienia równowagi",
+        "Cena zawsze 40 zł",
+        "Niedobór zawsze wystąpi",
+        "Nadwyżka zawsze wystąpi"
+      ],
+      0,
+      "Cena równowagi mieści się pod limitem."
+    ],
+    [
+      "controls",
+      "Cena minimalna przewyższa P*, bez zakupów państwa. Co ogranicza sprzedaż?",
+      [
+        "Wielkość zapotrzebowania",
+        "Wielkość podaży",
+        "Suma Qd i Qs",
+        "Zawsze wcześniejsze Q*"
+      ],
+      0,
+      "Przy wiążącej cenie minimalnej oferowana ilość przewyższa zapotrzebowanie; transakcje ogranicza krótsza strona."
+    ],
+    [
+      "price",
+      "Cena rośnie o 4%, ilość maleje o 2%. Ep?",
+      [
+        "−0,5",
+        "−2",
+        "+0,5",
+        "+2"
+      ],
+      0,
+      "−2/4=−0,5, więc popyt jest nieelastyczny."
+    ],
+    [
+      "price",
+      "Przy dodatnim Q elastyczność punktowa wynosi −3. Co oznacza lokalnie wzrost ceny o około 1%?",
+      [
+        "Spadek ilości o około 3%",
+        "Wzrost ilości o 3 sztuki",
+        "Spadek ceny o 3%",
+        "Spadek ilości dokładnie o 1%"
+      ],
+      0,
+      "Elastyczność jest bezwymiarowym ilorazem procentowych reakcji; interpretacja dotyczy małych zmian."
+    ],
+    [
+      "arc",
+      "Cena 10→14, ilość 100→80. Jaka jest średnia cena?",
+      [
+        "12",
+        "10",
+        "14",
+        "4"
+      ],
+      0,
+      "Średnia arytmetyczna dwóch cen: (10+14)/2=12."
+    ],
+    [
+      "arc",
+      "Cena się nie zmienia, a ilość maleje. Czy można policzyć łukową elastyczność względem ceny z tych dwóch punktów?",
+      [
+        "Nie, mianownik jest zerowy",
+        "Tak, wynik wynosi zero",
+        "Tak, wynik wynosi −1",
+        "Tak, wynik wynosi 100"
+      ],
+      0,
+      "Bez zmiany ceny iloraz procentowych zmian nie jest zdefiniowany."
+    ],
+    [
+      "revenue",
+      "Cena 8 zł, sprzedaż 25 szt., koszty 150 zł. Ile wynosi utarg?",
+      [
+        "200 zł",
+        "50 zł",
+        "150 zł",
+        "350 zł"
+      ],
+      0,
+      "TR=8·25=200; zysk to osobno 50 zł."
+    ],
+    [
+      "revenue",
+      "Popyt nieelastyczny na rozpatrywanym odcinku, cena rośnie. Co z utargiem?",
+      [
+        "Rośnie",
+        "Zawsze maleje",
+        "Zawsze jest stały",
+        "Jest równy kosztowi"
+      ],
+      0,
+      "Przy metodzie łukowej i module mniejszym od 1 wzrost ceny przeważa nad spadkiem ilości."
+    ],
+    [
+      "income",
+      "Dochód rośnie o 10%, ilość kupowana maleje o 5%. EI?",
+      [
+        "−0,5",
+        "+0,5",
+        "−2",
+        "+2"
+      ],
+      0,
+      "−5/10=−0,5; dobro jest niższego rzędu w badanym zakresie."
+    ],
+    [
+      "income",
+      "EI=0,3. Jaka klasyfikacja jest poprawna?",
+      [
+        "Normalne podstawowe",
+        "Niższego rzędu",
+        "Luksusowe",
+        "Giffena na pewno"
+      ],
+      0,
+      "0<EI<1, reakcja ilości słabsza proporcjonalnie niż dochodu."
+    ],
+    [
+      "cross",
+      "Cena benzyny rośnie, popyt na przejazdy autem maleje. Jaki znak EXY?",
+      [
+        "Ujemny",
+        "Dodatni",
+        "Zawsze zerowy",
+        "Nie istnieje przy żadnej zmianie ceny"
+      ],
+      0,
+      "Spadek popytu przy wzroście ceny drugiego dobra daje znak ujemny."
+    ],
+    [
+      "cross",
+      "EXY=+0,8. Co jest w liczniku wzoru?",
+      [
+        "Procentowa zmiana zapotrzebowania na X",
+        "Procentowa zmiana ceny X",
+        "Dochód konsumenta",
+        "Cena Y w złotych"
+      ],
+      0,
+      "Badamy reakcję ilości X na procentową zmianę ceny Y."
+    ],
+    [
+      "supply",
+      "Podatek 8 zł, kupujący płaci 34 zł. Ile otrzymuje sprzedawca netto?",
+      [
+        "26 zł",
+        "42 zł",
+        "8 zł",
+        "34 zł"
+      ],
+      0,
+      "Pc−Ps=8, więc Ps=34−8=26."
+    ],
+    [
+      "supply",
+      "W standardowym konkurencyjnym modelu popyt jest znacznie mniej elastyczny niż podaż. Kto ponosi większą część małego podatku?",
+      [
+        "Kupujący",
+        "Sprzedawcy",
+        "Zawsze po połowie",
+        "Wyłącznie podmiot odprowadzający podatek"
+      ],
+      0,
+      "Mniej elastyczna strona ma mniejszą zdolność dostosowania ilości."
+    ],
+    [
+      "budget",
+      "I=30, Px=5, Py=3. Maksymalna ilość X?",
+      [
+        "6",
+        "10",
+        "15",
+        "30"
+      ],
+      0,
+      "Przy Y=0 mamy 5X=30, więc X=6."
+    ],
+    [
+      "budget",
+      "Obie ceny i dochód podwajają się. Co z linią budżetową?",
+      [
+        "Pozostaje bez zmian",
+        "Obraca się",
+        "Przesuwa się w lewo",
+        "Przesuwa się w prawo"
+      ],
+      0,
+      "Podzielenie obu stron nowego ograniczenia przez 2 daje stare ograniczenie."
+    ],
+    [
+      "utility",
+      "UK kolejnych sztuk: 9, 6, 3. Jaka jest UC trzech sztuk?",
+      [
+        "18",
+        "3",
+        "9",
+        "27"
+      ],
+      0,
+      "W addytywnym przykładzie UC=9+6+3=18."
+    ],
+    [
+      "utility",
+      "UK ostatniej jednostki wynosi −2. Co dzieje się z UC po jej dodaniu?",
+      [
+        "Maleje o 2",
+        "Rośnie o 2",
+        "Jest równa −2 zawsze",
+        "Pozostaje stała"
+      ],
+      0,
+      "UK jest przyrostem UC, więc ujemny przyrost oznacza spadek."
+    ],
+    [
+      "optimum",
+      "MUx/Px=6, MUy/Py=3 w podzielnym wewnętrznym koszyku. Co sugeruje małe przesunięcie wydatków?",
+      [
+        "Z Y na X zwiększa użyteczność lokalnie",
+        "Z X na Y zwiększa użyteczność lokalnie",
+        "Obie wartości są równe",
+        "Koszyk zawsze optymalny"
+      ],
+      0,
+      "Dodatkowa złotówka wydana na X daje większy przyrost użyteczności."
+    ],
+    [
+      "optimum",
+      "Czy optymalny koszyk dóbr niepodzielnych musi wydać każdą złotówkę?",
+      [
+        "Nie, reszta może nie wystarczyć na kolejną jednostkę",
+        "Tak, zawsze",
+        "Nie, ponieważ ceny nie mają znaczenia",
+        "Tak, tylko gdy X=Y"
+      ],
+      0,
+      "Przy niepodzielnych dobrach reszta budżetu może pozostać niewykorzystana."
+    ],
+    [
+      "indifference",
+      "Dwie standardowe krzywe obojętności tej samej osoby przecinają się. Co to oznacza?",
+      [
+        "Sprzeczność ze spójnym uporządkowaniem różnych poziomów użyteczności",
+        "Zawsze optimum",
+        "Dowód na wzrost dochodu",
+        "Brak jakichkolwiek założeń o preferencjach"
+      ],
+      0,
+      "Koszyk w punkcie przecięcia nie może reprezentować dwóch różnych poziomów uporządkowanych preferencji."
+    ],
+    [
+      "indifference",
+      "U=X·Y, koszyk (4;2). Jaki jest moduł KSS?",
+      [
+        "0,5",
+        "2",
+        "8",
+        "6"
+      ],
+      0,
+      "MUx=Y, MUy=X, zatem KSS=Y/X=2/4."
+    ],
+    [
+      "effects",
+      "Przy wzroście ceny X, kompensowany popyt na X w standardowym modelu zmienia się jak?",
+      [
+        "Nie rośnie",
+        "Zawsze rośnie",
+        "Zawsze podwaja się",
+        "Zależy wyłącznie od nominalnego dochodu"
+      ],
+      0,
+      "Efekt substytucyjny własnej ceny jest niedodatni w standardowym modelu wyboru."
+    ],
+    [
+      "effects",
+      "Efekt substytucyjny −4, dochodowy +2. Jak zmienia się X netto?",
+      [
+        "−2",
+        "−6",
+        "+6",
+        "+2"
+      ],
+      0,
+      "Dodajemy zmiany ze znakami: −4+2=−2."
+    ],
+    [
+      "giffen",
+      "Czy każde dobro niższego rzędu jest dobrem Giffena?",
+      [
+        "Nie, efekt dochodowy musi przeważyć nad substytucyjnym",
+        "Tak, definicyjnie",
+        "Tak, jeśli cena jest dodatnia",
+        "Nie, bo Giffen zawsze jest dobrem luksusowym"
+      ],
+      0,
+      "Ujemna elastyczność dochodowa nie wystarcza do dodatniej reakcji na wzrost ceny."
+    ],
+    [
+      "giffen",
+      "Przy P=10 klient A kupuje 5, B kupuje 0, C kupuje 3. Popyt rynku?",
+      [
+        "8",
+        "3",
+        "5",
+        "15"
+      ],
+      0,
+      "Przy wspólnej cenie dodajemy ilości, również zero."
+    ],
+    [
+      "producer",
+      "Przy L=2 produkcja wynosi 18, przy L=3 wynosi 24. MP trzeciej jednostki?",
+      [
+        "6",
+        "8",
+        "24",
+        "42"
+      ],
+      0,
+      "24−18=6; AP dla L=3 wynosi natomiast 8."
+    ],
+    [
+      "producer",
+      "Wszystkie nakłady rosną o 20%, produkcja o 10%. Jakie są przychody skali?",
+      [
+        "Malejące",
+        "Stałe",
+        "Rosnące",
+        "Nie można rozpoznać, bo Q rośnie"
+      ],
+      0,
+      "Produkcja rośnie proporcjonalnie słabiej niż wszystkie nakłady."
+    ],
+    [
+      "isoquant",
+      "Q=L·K. Które koszyki dają tę samą produkcję?",
+      [
+        "(2;6) i (3;4)",
+        "(2;6) i (2;4)",
+        "(2;6) i (6;6)",
+        "(3;3) i (4;4)"
+      ],
+      0,
+      "2·6=3·4=12; oba koszyki są na tej samej izokwancie."
+    ],
+    [
+      "isoquant",
+      "w=4, r=2. Jakie jest nachylenie izokoszty przy L na osi poziomej?",
+      [
+        "−2",
+        "+2",
+        "−0,5",
+        "+0,5"
+      ],
+      0,
+      "K=(C−wL)/r, więc nachylenie to −w/r."
+    ],
+    [
+      "costs",
+      "FC=100, VC=60, Q=10. ATC?",
+      [
+        "16",
+        "6",
+        "10",
+        "160"
+      ],
+      0,
+      "TC=160, ATC=160/10=16; AVC=6."
+    ],
+    [
+      "costs",
+      "TC=20+3Q+Q². MC przy Q=4 w modelu ciągłym?",
+      [
+        "11",
+        "7",
+        "48",
+        "4"
+      ],
+      0,
+      "Pochodna TC to 3+2Q; po podstawieniu 4 uzyskujemy 11."
+    ],
+    [
+      "profit",
+      "TR=500, jawne koszty 300, koszt własnej pracy 120. Zysk ekonomiczny?",
+      [
+        "80",
+        "200",
+        "380",
+        "−80"
+      ],
+      0,
+      "500−300−120=80; koszt własnej pracy jest utraconą alternatywą."
+    ],
+    [
+      "profit",
+      "Firma zwiększa produkcję, MR=15 i MC=10 dla następnej jednostki. Co z zyskiem?",
+      [
+        "Rośnie o 5",
+        "Maleje o 5",
+        "Rośnie o 25",
+        "Nie zmienia się"
+      ],
+      0,
+      "Przyrost zysku to przyrost utargu minus przyrost kosztu: 15−10."
+    ],
+    [
+      "competition",
+      "Przy ilości maksymalizującej zysk P=12, ATC=15, AVC=9. Co robi firma krótkookresowo przy nieuniknionych FC?",
+      [
+        "Produkuje mimo straty",
+        "Zawiesza zawsze",
+        "Osiąga dodatni zysk",
+        "Podnosi cenę jako cenobiorca"
+      ],
+      0,
+      "Cena pokrywa koszt zmienny i część stałego; produkcja ogranicza stratę."
+    ],
+    [
+      "competition",
+      "W standardowej długookresowej równowadze konkurencji z wolnym wejściem P=min ATC. Zysk ekonomiczny?",
+      [
+        "Zero",
+        "Zawsze dodatni",
+        "Zawsze ujemny",
+        "Równy FC"
+      ],
+      0,
+      "Przychód pokrywa wszystkie koszty ekonomiczne."
+    ],
+    [
+      "monopoly",
+      "P=50−Q, MC=10, FC=0. Ilość monopolu jednolitej ceny?",
+      [
+        "20",
+        "40",
+        "10",
+        "50"
+      ],
+      0,
+      "MR=50−2Q=10 daje Q=20, a cena z popytu P=30."
+    ],
+    [
+      "monopoly",
+      "Dlaczego monopolista na malejącym popycie ma zwykle MR mniejsze od P?",
+      [
+        "Sprzedaż kolejnej jednostki wymaga obniżenia ceny także wcześniejszych przy jednolitej cenie",
+        "Ponieważ MC zawsze równa się P",
+        "Ponieważ nie ma kosztów",
+        "Ponieważ popyt jest pionowy"
+      ],
+      0,
+      "Zmiana TR obejmuje przychód z nowej jednostki i utratę części utargu na wcześniejszych."
+    ],
+    [
+      "oligopoly",
+      "Co oznacza równowaga Nasha?",
+      [
+        "Żaden gracz nie poprawi wypłaty jednostronną zmianą przy stałych strategiach innych",
+        "Wszyscy maksymalizują łączny zysk",
+        "Wszyscy mają identyczne wypłaty",
+        "Każdy wybiera losowo"
+      ],
+      0,
+      "Nash oznacza wzajemne najlepsze odpowiedzi, nie koniecznie efektywny wynik."
+    ],
+    [
+      "oligopoly",
+      "W modelu Cournota firmy bezpośrednio wybierają?",
+      [
+        "Ilości produkcji",
+        "Ceny przy danej ilości konkurenta",
+        "Wysokość podatków",
+        "Dochody konsumentów"
+      ],
+      0,
+      "Model Cournota opisuje strategiczny wybór ilości, a cena wynika z popytu."
+    ],
+    [
+      "moncomp",
+      "Co odróżnia konkurencję monopolistyczną od doskonałej?",
+      [
+        "Zróżnicowanie produktu i pewna siła cenowa",
+        "Wyłącznie jedna firma",
+        "Brak konsumentów",
+        "Brak możliwości wejścia zawsze"
+      ],
+      0,
+      "Różnice między ofertami dają firmom pewną swobodę ustalania ceny."
+    ],
+    [
+      "moncomp",
+      "Przy P=ATC i P>MC w standardowej równowadze długookresowej firma ma?",
+      [
+        "Zerowy zysk ekonomiczny, lecz cena przewyższa MC",
+        "Dodatni zysk równy P−MC razy Q",
+        "Ujemny zysk zawsze",
+        "P=MC"
+      ],
+      0,
+      "Zysk na jednostkę to P−ATC, nie P−MC."
+    ],
+    [
+      "welfare",
+      "Gotowość do zapłaty 25 zł, cena 18 zł. Nadwyżka nabywcy jednej sztuki?",
+      [
+        "7 zł",
+        "43 zł",
+        "18 zł",
+        "25 zł"
+      ],
+      0,
+      "25−18=7."
+    ],
+    [
+      "welfare",
+      "Podatek generuje wpływy 100 zł i stratę dobrobytu 20 zł. Czy całe 100 zł jest dodatkową stratą dobrobytu?",
+      [
+        "Nie, wpływy to transfer w standardowym rachunku",
+        "Tak, zawsze",
+        "Tak, bo państwo nie jest częścią rynku",
+        "Nie, dlatego DWL wynosi zero"
+      ],
+      0,
+      "Transfer i utracona nadwyżka z niezrealizowanych transakcji to różne wielkości."
+    ],
+    [
+      "externalities",
+      "Produkcja generuje zanieczyszczenie, którego firma nie wycenia. Co w standardowym modelu?",
+      [
+        "MSC>MPC",
+        "MSC<MPC zawsze",
+        "MSC=0",
+        "Popyt musi być pionowy"
+      ],
+      0,
+      "Koszt społeczny obejmuje prywatny koszt i dodatnią szkodę zewnętrzną."
+    ],
+    [
+      "externalities",
+      "Które dobro najlepiej ilustruje rywalizacyjny, trudno wykluczalny zasób?",
+      [
+        "Wspólne łowisko o ograniczonej liczbie ryb",
+        "Prywatna kanapka",
+        "Szyfrowana płatna transmisja",
+        "Nieograniczona informacja publiczna"
+      ],
+      0,
+      "Połów jednej osoby ogranicza dostępny zasób dla innych, a wykluczenie może być trudne."
+    ],
+    [
+      "information",
+      "Sprzedający wie więcej o ukrytej jakości używanego auta niż kupujący przed transakcją. Co ilustruje przypadek?",
+      [
+        "Asymetrię informacji o jakości",
+        "Wyłącznie pokusę nadużycia po umowie",
+        "Koszt utopiony",
+        "Doskonałą informację"
+      ],
+      0,
+      "Ukryta jakość przed zakupem może prowadzić do selekcji negatywnej."
+    ],
+    [
+      "information",
+      "Pracownik po podpisaniu umowy podejmuje trudne do obserwacji działania. Jaki problem może powstać?",
+      [
+        "Pokusa nadużycia",
+        "Selekcja negatywna wyłącznie przed umową",
+        "Popyt Giffena",
+        "Równowaga rynkowa"
+      ],
+      0,
+      "Ukryte działanie po umowie to klasyczny problem bodźców i monitorowania."
+    ],
+    [
+      "factors",
+      "Przy cenie produktu 4 zł i MP pracy 6 szt./h VMP wynosi?",
+      [
+        "24 zł/h",
+        "10 zł/h",
+        "2 zł/h",
+        "6 zł/h"
+      ],
+      0,
+      "P·MP=4·6=24."
+    ],
+    [
+      "factors",
+      "Dlaczego popyt na pracę określa się jako pochodny?",
+      [
+        "Wynika m.in. z popytu na wytwarzany produkt",
+        "Nie zależy od produkcji",
+        "Zawsze równy podaży pracy",
+        "Jest to popyt wyłącznie gospodarstw domowych"
+      ],
+      0,
+      "Praca służy wytworzeniu produktu, który generuje utarg firmy."
+    ],
+    [
+      "trade",
+      "A rezygnuje z 2Y za X, B z 3Y za X. Kto ma przewagę komparatywną w X?",
+      [
+        "A",
+        "B",
+        "Obaj na pewno",
+        "Żaden"
+      ],
+      0,
+      "A ponosi niższy koszt alternatywny."
+    ],
+    [
+      "trade",
+      "Czy przewaga absolutna w obu dobrach uniemożliwia obopólne korzyści z handlu?",
+      [
+        "Nie, istotne są różnice kosztów względnych",
+        "Tak, zawsze",
+        "Tak, jeśli kraje mają różne zasoby",
+        "Nie, lecz tylko gdy koszty względne są identyczne"
+      ],
+      0,
+      "Korzyści ze specjalizacji wynikają z przewagi komparatywnej przy odpowiednich warunkach wymiany."
+    ],
+    [
+      "risk",
+      "Loteria: 25% szans na 80 zł, 75% na 0 zł. EV?",
+      [
+        "20 zł",
+        "60 zł",
+        "80 zł",
+        "40 zł"
+      ],
+      0,
+      "0,25·80+0,75·0=20."
+    ],
+    [
+      "risk",
+      "EV=60 zł, CE=45 zł. Premia za ryzyko?",
+      [
+        "15 zł",
+        "105 zł",
+        "45 zł",
+        "−15 zł"
+      ],
+      0,
+      "EV−CE=60−45=15."
+    ],
+    [
+      "behavior",
+      "Ta sama oferta: „oszczędzasz 20 zł” lub „unikasz straty 20 zł”. Różne reakcje mogą ilustrować?",
+      [
+        "Ramowanie",
+        "Przychody skali",
+        "Popyt pochodny",
+        "Koszt krańcowy"
+      ],
+      0,
+      "Sposób przedstawienia ekonomicznie równoważnego wyniku może wpływać na decyzję."
+    ],
+    [
+      "behavior",
+      "Niedawna wiadomość o wypadku powoduje zawyżoną ocenę prawdopodobieństwa podobnego zdarzenia. Co to ilustruje?",
+      [
+        "Heurystykę dostępności",
+        "Efekt skali",
+        "Izokosztę",
+        "Konkurencję doskonałą"
+      ],
+      0,
+      "Łatwo przywołany przykład może otrzymać zbyt dużą wagę względem danych."
     ]
   ],
   "extensionDetails": {
@@ -1922,6 +2762,183 @@ const ECON_CONTENT = {
       "kotwiczenie — wpływ informacji początkowej",
       "awersja do strat — większa waga straty względem punktu odniesienia niż równego zysku"
     ]
-  }
+  },
+  "openQuestions": [
+    [
+      "basics",
+      "Wyjaśnij różnicę między kosztem pieniężnym i alternatywnym na przykładzie dwóch godzin nauki.",
+      "Koszt pieniężny to faktyczny wydatek. Jeśli zamiast nauki można pracować za 30 zł/h i jest to najlepsza utracona alternatywa, koszt alternatywny czasu wynosi 60 zł. Darmowy kurs nie musi być ekonomicznie darmowy."
+    ],
+    [
+      "systems",
+      "Podaj po jednym zdaniu pozytywnym i normatywnym dotyczącym podatku. Wyjaśnij różnicę.",
+      "„Podatek zwiększa cenę płaconą przez nabywców w tym modelu” jest twierdzeniem pozytywnym, możliwym do weryfikacji. „Podatek powinien być niższy” jest zaleceniem normatywnym. Pierwsze opisuje zależność, drugie zawiera ocenę."
+    ],
+    [
+      "productivity",
+      "Produkcja 120 szt. w 6 h; płaca 2400 zł i indeks cen 120 (baza 100). Oblicz i zinterpretuj oba wskaźniki.",
+      "Produktywność 120/6=20 szt./h. Indeks 120 oznacza mnożnik cen 1,2. Płaca w cenach bazowych =2400/1,2=2000 zł. Pierwsza miara opisuje wydajność, druga siłę nabywczą."
+    ],
+    [
+      "ppf",
+      "GMP: A=(5;45), B=(10;35), wartości w tysiącach sztuk. Oblicz całkowity i jednostkowy koszt zwiększenia X.",
+      "Przyrost X=10−5=5 tys., utrata Y=45−35=10 tys. Cały koszt przejścia: 10 tys. Y. Średni koszt jednostkowy: 10/5=2 jednostki Y na jednostkę X. To dwie różne wielkości."
+    ],
+    [
+      "market",
+      "Narysuj na kartce Qd=100−2P, z P pionowo. Wyjaśnij oba przecięcia.",
+      "Przy P=0, Q=100; przy Q=0, P=50. Zaznacz (Q;P)=(100;0) i (0;50), połącz odcinkiem. Cena zero oznacza teoretyczne zapotrzebowanie, nie pewną transakcję."
+    ],
+    [
+      "shifts",
+      "Wytłumacz różnicę między wzrostem popytu na kawę a wzrostem wielkości zapotrzebowania na kawę.",
+      "Jeśli spada cena kawy przy innych czynnikach stałych, przesuwamy się po D. Jeśli rośnie popularność kawy przy tej samej cenie, popyt rośnie i cała krzywa przesuwa się w prawo."
+    ],
+    [
+      "equilibrium",
+      "Dla Qd=100−2P i Qs=3P−50 oblicz równowagę i sprawdź wynik.",
+      "Przyrównaj 100−2P=3P−50. Dodaj 2P i 50 do obu stron: 150=5P, P=30. Qd=100−60=40, Qs=90−50=40. Obie ilości są równe."
+    ],
+    [
+      "controls",
+      "Co się stanie po wprowadzeniu ceny maksymalnej 25 zł, jeśli równowaga to 30 zł, a Qd=50 i Qs=25 przy 25 zł?",
+      "Limit jest wiążący, bo 25<30. Niedobór=50−25=25 szt. Przy braku dodatkowej podaży transakcje mogą objąć najwyżej 25 szt.; może wystąpić pozacenowa reglamentacja."
+    ],
+    [
+      "price",
+      "Dlaczego prosta liniowa krzywa popytu nie ma stałej elastyczności?",
+      "Nachylenie dQ/dP jest stałe, lecz Ep=(dQ/dP)·P/Q zależy także od punktu. Dla Q=100−2P: przy P=10, Q=80, Ep=−0,25; przy P=40, Q=20, Ep=−4."
+    ],
+    [
+      "arc",
+      "Oblicz elastyczność łukową przy cenie 4→6 zł i ilości 110→90. Wyjaśnij znak.",
+      "Średnia cena 5, średnia ilość 100. Zmiany +2 i −20. Eł=(−20/100)/(2/5)=−0,5. Minus oznacza przeciwny kierunek zmian, moduł mniejszy od 1 oznacza popyt nieelastyczny."
+    ],
+    [
+      "revenue",
+      "Wyjaśnij na przykładzie, dlaczego wzrost utargu nie musi oznaczać wzrostu zysku.",
+      "Przed: TR=100, TC=70, zysk=30. Po: TR=120, TC=100, zysk=20. Utarg wzrósł o 20, koszty o 30, więc zysk spadł o 10."
+    ],
+    [
+      "income",
+      "Porównaj dobro normalne podstawowe, luksusowe i niższego rzędu.",
+      "W badanym zakresie EI<0 oznacza dobro niższego rzędu; 0<EI<1 normalne podstawowe; EI>1 luksusowe. Przykład: przy wzroście dochodu o 10% reakcje ilości −5%, +4%, +20% dają odpowiednio −0,5, 0,4, 2."
+    ],
+    [
+      "cross",
+      "Jak odróżnić substytuty od komplementów za pomocą elastyczności mieszanej?",
+      "EXY = procentowa zmiana Qx / procentowa zmiana Py. Dodatni znak wskazuje substytucję w badanym zakresie, ujemny komplementarność. Zerowy wynik mówi o braku zaobserwowanej reakcji w tym zakresie."
+    ],
+    [
+      "supply",
+      "Przed podatkiem P*=30; po podatku Pc=36 i Ps=26. Oblicz klin i podział obciążenia.",
+      "Klin=36−26=10 zł/szt. Kupujący płaci 6 zł więcej, sprzedawca otrzymuje 4 zł mniej. Udziały 60% i 40%. Podział ekonomiczny nie musi odpowiadać temu, kto formalnie odprowadza podatek."
+    ],
+    [
+      "budget",
+      "I=24, Px=3, Py=4. Oblicz przecięcia i wyjaśnij, co zmienia wzrost Px do 6.",
+      "Pierwotnie Xmax=8, Ymax=6. Po zmianie Xmax=4, Ymax=6. Linia obraca się wokół niezmienionego przecięcia Y; nachylenie zmienia się z −3/4 na −6/4."
+    ],
+    [
+      "utility",
+      "Wyjaśnij, dlaczego malejąca UK nie musi oznaczać malejącej UC.",
+      "UC jest sumą przyrostów w przykładzie addytywnym. UK=10,6,2 daje UC=10,16,18. Dodatnie, choć malejące UK wciąż zwiększają UC; ujemna UK zmniejsza UC."
+    ],
+    [
+      "optimum",
+      "Jak znaleźć optimum, gdy X i Y są niepodzielne, a UK/P nie da się zrównać?",
+      "Wylicz wszystkie dostępne kombinacje całkowite w zakresie danych. Dla każdej dodaj UK kolejnych jednostek obu dóbr (przy addytywności). Porównaj UC; każdy dostępny koszyk z maksymalną UC jest optymalny."
+    ],
+    [
+      "indifference",
+      "Dla U=X·Y podaj dwa koszyki o U=12 i wyjaśnij nachylenie w (2;6).",
+      "Koszyki (2;6) i (3;4) dają U=12. W punkcie (2;6) KSS=Y/X=3; nachylenie krzywej to −3. Lokalnie dodatkowa jednostka X odpowiada rezygnacji z około 3 jednostek Y przy tej samej użyteczności."
+    ],
+    [
+      "effects",
+      "Odróżnij efekty substytucyjny i dochodowy po wzroście ceny dobra normalnego X.",
+      "W modelu Hicksa efekt substytucyjny pokazuje reakcję na zmianę względnych cen przy utrzymaniu użyteczności; ilość X nie rośnie. Efekt dochodowy wynika ze spadku siły nabywczej i dla dobra normalnego zmniejsza X. Oba efekty sumują się."
+    ],
+    [
+      "giffen",
+      "Dlaczego dobro Giffena jest dobrem niższego rzędu, lecz odwrotne twierdzenie nie zachodzi?",
+      "Przy wzroście ceny X efekt substytucyjny jest niedodatni. Aby całkowita reakcja ilości była dodatnia, dodatni efekt dochodowy musi go przewyższyć. Dobro niższego rzędu może mieć dodatni efekt dochodowy zbyt mały, aby tak się stało."
+    ],
+    [
+      "producer",
+      "Odróżnij produkt krańcowy od przychodów skali.",
+      "MP bada zmianę produkcji po zwiększeniu jednego nakładu przy pozostałych stałych. Przychody skali badają proporcjonalną zmianę wszystkich nakładów. Malejący MP nie przesądza o przychodach skali."
+    ],
+    [
+      "isoquant",
+      "Q=L·K, wymagane Q=8, w=20, r=10. Jak znaleźć minimum kosztu?",
+      "Dla wnętrza K/L=w/r=2. Podstaw K=2L do L·K=8: 2L²=8, L=2, K=4. Koszt=20·2+10·4=80. Dodatnie ceny i wypukła izokwanta uzasadniają minimum w tym modelu."
+    ],
+    [
+      "costs",
+      "TC=60+2Q+Q². Przy Q=4 oblicz FC, VC, TC, ATC i MC.",
+      "FC=60. VC=2·4+16=24. TC=84. ATC=84/4=21. MC=dTC/dQ=2+2Q=10. MC dotyczy lokalnej zmiany kosztu, nie przeciętnego kosztu."
+    ],
+    [
+      "profit",
+      "Dlaczego samo MR=MC nie wystarcza do potwierdzenia maksimum zysku?",
+      "To warunek stacjonarny dla gładkiego wewnętrznego optimum. Sprawdź zmianę znaku MR−MC z dodatniego na ujemny lub porównaj zysk w dostępnych punktach, w tym Q=0. Uwzględnij ograniczenia i możliwe rozwiązania brzegowe."
+    ],
+    [
+      "competition",
+      "P=10, Q=20, AVC=8, ATC=12 przy optimum produkcyjnym. Porównaj produkcję i zawieszenie.",
+      "TR=200, VC=160, TC=240, zysk=−40. FC=80. Jeżeli FC są nieuniknione, przy Q=0 strata wynosi 80. Produkcja ogranicza stratę do 40."
+    ],
+    [
+      "monopoly",
+      "P=100−Q, MC=20, FC=0. Porównaj monopol jednolitej ceny z konkurencją.",
+      "MR=100−2Q. Monopol Q=40, P=60, zysk=1600. Konkurencja P=MC=20, Q=80. DWL=0,5·(80−40)·(60−20)=800 w prostym modelu dobrobytu."
+    ],
+    [
+      "oligopoly",
+      "Wyjaśnij, jak znaleźć równowagę Nasha w macierzy wypłat dwóch graczy.",
+      "Dla każdej strategii B znajdź najlepszą odpowiedź A, porównując wypłaty A. Powtórz dla B przy każdej strategii A. Komórka, w której obie odpowiedzi są najlepsze, jest równowagą Nasha w strategiach czystych. Może być ich kilka lub żadna."
+    ],
+    [
+      "moncomp",
+      "Dlaczego w konkurencji monopolistycznej zerowy zysk ekonomiczny może współistnieć z P>MC?",
+      "Wejście nowych firm ogranicza popyt pojedynczej firmy aż P=ATC w standardowym długim okresie. Zróżnicowany produkt pozwala zachować malejący popyt i MR<P, więc przy MR=MC nadal P>MC."
+    ],
+    [
+      "welfare",
+      "Przy Q=40, P=30, liniowy popyt przecina oś P w 50, a podaż w 10. Oblicz obie nadwyżki.",
+      "CS=0,5·40·(50−30)=400. PS=0,5·40·(30−10)=400. Łączna nadwyżka=800. Obszary to trójkąty tylko dlatego, że krzywe są liniowe."
+    ],
+    [
+      "externalities",
+      "MB=40−Q, MPC=10+Q, MEC=6. Wyznacz optimum prywatne i społeczne.",
+      "Prywatnie 40−Q=10+Q, Q=15. MSC=16+Q, społecznie 40−Q=16+Q, Q=12. Podatek 6 zł na sztukę internalizuje stałą szkodę w tym modelu."
+    ],
+    [
+      "information",
+      "Porównaj selekcję negatywną z pokusą nadużycia na przykładzie ubezpieczenia.",
+      "Selekcja negatywna: przed zawarciem umowy ubezpieczyciel nie zna typu ryzyka klienta. Pokusa nadużycia: po zawarciu umowy ochrona może zmienić ostrożność klienta. Screening pomaga ujawniać typ, udział własny może ograniczać problem ukrytego działania."
+    ],
+    [
+      "factors",
+      "P=5 zł/szt., MP pracy=8 szt./h, płaca 30 zł/h. Oceń zatrudnienie dodatkowej godziny.",
+      "VMP=5·8=40 zł/h przy cenobiorcy. Dodatkowy koszt pracy=30 zł/h. Przy innych kosztach stałych przyrost zysku wynosi 10 zł. Wniosek dotyczy tej dodatkowej godziny."
+    ],
+    [
+      "trade",
+      "A może wyprodukować 10X albo 20Y, B 10X albo 10Y. Wyjaśnij specjalizację i korzystne warunki wymiany.",
+      "Koszt X w A=2Y, w B=1Y. B ma przewagę komparatywną w X, A w Y. Wymiana 1X za 1,5Y leży pomiędzy kosztami i może być korzystna dla obu przy liniowych GMP i braku kosztów handlu."
+    ],
+    [
+      "risk",
+      "Loteria: 50% na 100 zł i 50% na 0 zł, U=√x. Oblicz EV, EU, CE i premię za ryzyko.",
+      "EV=50 zł. EU=0,5·10+0,5·0=5. CE spełnia √CE=5, więc CE=25 zł. Premia=50−25=25 zł; wklęsła użyteczność oznacza awersję do ryzyka."
+    ],
+    [
+      "behavior",
+      "Podaj przykład kotwiczenia, ramowania i awersji do strat; czym się różnią?",
+      "Kotwiczenie: cena początkowa wpływa na ocenę kolejnej ceny. Ramowanie: równoważny opis „90% sukcesu” i „10% porażki” zmienia wybór. Awersja do strat: strata względem punktu odniesienia może ważyć więcej niż równy zysk. To odrębne mechanizmy, nie uniwersalne diagnozy każdej decyzji."
+    ]
+  ]
 };
 if(typeof module!=="undefined") module.exports=ECON_CONTENT;

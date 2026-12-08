@@ -17,7 +17,7 @@ test('extension chapters and questions have unique ids and valid answer keys',()
  for(const l of c.extension){assert.ok(l[3]&&l[4]&&l[5]&&l[8]);assert.ok(l[7]>=0&&l[7]<l[6].length);}
  for(const q of c.scenarios){assert.ok(c.core[q[0]]||c.extension.some(l=>l[0]===q[0]));assert.ok(q[3]>=0&&q[3]<q[2].length);}
  for(const m of c.methods){assert.ok(c.core[m[1]]&&m[2]);}
- assert.equal(c.methods.length,12);assert.equal(c.scenarios.length,60);
+ assert.equal(c.methods.length,12);assert.equal(c.scenarios.length,130);
 });
 test('content asset and subject modes are wired into the page',()=>{
  assert.ok(html.includes('src="course-content.js"'));assert.ok(html.includes('id="micro"'));assert.ok(html.includes('id="macro"'));
@@ -36,3 +36,6 @@ test('guided lessons cover all 35 topics and answer choices are valid',()=>{
 });
 
 test('all 110 flashcards have usable terms and definitions',()=>{assert.deepEqual(Object.keys(c.extensionTerms).sort(),c.extension.map(l=>l[0]).sort());const cards=[...Object.values(c.core).flatMap(l=>l.terms),...Object.values(c.extensionTerms).flat()];assert.equal(cards.length,110);for(const t of cards){const parts=t.split(' — ');assert.ok(parts.length>=2&&parts.every(x=>x.trim()));}});
+
+test('new original questions cover each of 35 topics twice and contain distinct options',()=>{const ids=[...Object.keys(c.core),...c.extension.map(l=>l[0])];for(const id of ids)assert.equal(c.scenarios.slice(60).filter(q=>q[0]===id).length,2);for(const q of c.scenarios.slice(60)){assert.equal(q[2].length,4);assert.equal(new Set(q[2]).size,4);assert.ok(q[4].length>20)}assert.equal(new Set(c.scenarios.map(q=>q[1])).size,c.scenarios.length)});
+test('open recall questions cover all topics with usable answers',()=>{assert.deepEqual(c.openQuestions.map(q=>q[0]).sort(),[...Object.keys(c.core),...c.extension.map(l=>l[0])].sort());for(const q of c.openQuestions){assert.equal(q.length,3);assert.ok(q[1].length>20&&q[2].length>50)}});

@@ -62,3 +62,7 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 ## Zarządzanie — kurs 2.0
 
 56 lekcji w siedmiu modułach, 159 sekcji teorii, 221 fiszek (w tym 62 zachowane karty poprzedniej wersji), 112 pytań ABCD, 63 pytania otwarte i 12 laboratoriów. Lekcje mają podsekcje, przykład, rozróżnienia, słownik i pytanie do samodzielnego przypomnienia. Tryb czytania ukrywa nawigację przedmiotową i boczną; ostatnia lekcja zapisywana lokalnie. Fiszki można filtrować po module/lekcji, wybrać wielkość sesji i wrócić do kart znanych lub wymagających powtórki. Istniejące ID lekcji, pytań i 62 kart zachowano. Klucz postępów bez zmian. Nowe laboratoria: koszt skali, produktywność, Lean push/pull, macierz decyzji, wartość oczekiwana, Vroom, Yerkes–Dodson, siatka kierownicza, budżet kontroli. Każdy model zawiera założenia i ograniczenia; symulacje nie są kopiami ćwiczeń. Rozszerzenia podręcznikowe są oznaczone. Brak kont i synchronizacji, kalendarza powtórek oraz gwarancji kompletności egzaminacyjnej.
+
+## Mikroekonomia — nauka w krótkich sesjach (kandydat)
+
+130 pytań sytuacyjnych (70 nowych, po dwa na każdy temat), 35 autorskich pytań otwartych z modelowymi odpowiedziami w lekcjach i osobnym trybie. Bank dodatkowy: 157 pytań (130 sytuacyjnych + 12 metod + 15 rozdziałów). Fiszki i quizy: wybór działu/tematu, 5/10/20 lub cały zakres, powtórka nieznanych kart i błędnych pytań. Samoocena nie zwiększa mastery. Zarządzanie 2.0 pozostaje bez zmian.
