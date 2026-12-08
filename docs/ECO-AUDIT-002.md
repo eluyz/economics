@@ -37,3 +37,23 @@ Porównano tekst czterech wykładów (22, 24, 25, 38 numerowanych slajdów) z tr
 - Wykład zawiera nieścisłości notacji znaku elastyczności i konwencji nachylenia linii budżetu; kurs używa jednoznacznego modułu i osi. Nie przenosimy błędów mechanicznie.
 - Zmiany wyłącznie w treściach mikroekonomii, testach treści i dokumentacji. Zarządzanie 4.0 pozostaje nienaruszone; nie zmieniano zapisów.
 - Do zamknięcia: wizualna kontrola źródłowych wykresów i laboratoriów, porównanie każdego zadania karty B z dostępnym oryginałem, pełna recenzja treści, dodatkowe rodziny zadań i testy. Osobno pozostają szczegółowe luki Zarządzania z MANAGEMENT-COVERAGE.md.
+
+## ECO-AUDIT-003 — porównanie grafik źródłowych (2026-12-08)
+
+Obejrzano strony z wykresami W1 (slajdy 9–11 i 15), W2 (4–5, 9, 14–15, 18, 20–23), W3 (5, 7, 9, 11–13, 23–24), W4 (6, 8, 11–15, 21–24, 26, 28, 31–32, 34, 36–38). Porównano sens ekonomiczny z lekcjami i istniejącymi modelami. W2 i W4 obejrzano w całości; W1/W3 pozostałe strony bez istotnych wykresów kontrolowano tekstowo.
+
+| Grupa | Realizacja |
+|---|---|
+| GMP i systemy | ppf/ppfPoint, koszt całego przejścia i jednostki, punkt wewnątrz/poza granicą, systemy jako kontinuum |
+| D/S, statyka, ceny urzędowe | market, shifts, controls, nowe noTrade dla braku dodatniego przecięcia |
+| Elastyczność i utarg | pointElastic, arc, revenueMax, nowy rachunek prostokątów i popyt Q=A/P; znak klasyfikacji w źródle nie zawsze spójny |
+| Podaż i podatki | tax, supply; nowy przypadek podaży pionowej |
+| Budżet i preferencje | budget, indifference, preferences, nowe bliss (optimum wewnątrz budżetu przy nasyceniu) |
+| Dochód i cena | incomePath, Engel, effects, Giffen, nowe obliczenia Slutsky’ego; rozróżnienie znaków dla obu dóbr |
+| Popyt rynkowy | marketSum, nowy przypadek wyzerowania jednego popytu |
+
+Wniosek: główne koncepcje wizualne mają odpowiedniki dydaktyczne. Nie odtwarzano skanów ani nie zakładano tożsamości parametrów. Nie wykonano ręcznej oceny wyglądu każdego renderowanego SVG; dodano testy dziedziny modeli dla zagęszczonych próbek suwaków i browser nowych laboratoriów.
+
+Karta B: zweryfikowano klucz i pola istniejącej implementacji oraz zgodność z wynikami wcześniej udokumentowanego rozwiązania (10 tys./2, nieosiągalny, 30/40, 50, −0,5, 440/540, 2/−0,5, 3/3). Nie odzyskano oryginalnego zdjęcia; punktacja pozostaje treningowa i zgodność dosłowna NOT VERIFIED.
+
+ECO-006: 20 dodatkowych rodzin zgodnych z tematami podstawowymi (90 rodzin łącznie). Każda ma osobny prefiks ID, rozwiązanie i podpowiedź; selektor wykorzystuje nowe rodziny dla co piątej próby, gdzie dostępne. Nie zmieniano zapisów, ale dla części przyszłych/niewykonanych seedów zmienia się wybór ćwiczenia. Testy deterministyczne 20×3×68 i niezależne przypadki rachunkowe. Nie jest to dowód trzech odmiennych metod w każdym temacie ani pełnej recenzji każdego wariantu.
