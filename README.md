@@ -74,3 +74,7 @@ Silnik `micro-engine.js`, dane `micro-lessons.js`, `app.css` i nowe modele `micr
 ## Mikroekonomia — pogłębione lekcje podstawowe (ECO-005)
 
 20 nowych sekcji z przykładami i interpretacją (po jednej na każdy temat podstawowy): 91 sekcji core i 75 rozszerzeń, 166 łącznie. Między innymi: koszt krańcowy wyboru, realna dynamika dochodu, odwrotna funkcja popytu, równowaga bez wymiany, dwa przesunięcia rynku, klin podatkowy, rozwiązania narożne i kompensacja Hicksa/Slutsky’ego. Treści autorskie; nie zmieniają identyfikatorów, generatorów, punktacji ani postępów. Pełny audyt źródłowy pozostaje otwarty.
+
+## Zarządzanie — kurs 4.0
+
+80 lekcji, 231 sekcji, 307 fiszek, 250 pytań ABCD (132 podstawowe, 63 średnie, 55 trudne), 101 pytań otwartych. 18 laboratoriów, 3 symulacje wieloetapowe i 7 schematów organizacyjnych. Rozszerzenie obejmuje metodykę sześciu ćwiczeń: pomiar Order Flow, przydział pracowników do operacji, reguły zamówień, plan kwartalny, kompetencje kadry, H/M i kontrolę z punktacją. Dane, scenariusze i karty są autorskie; nie publikujemy oryginalnych zestawów. Próbne egzaminy 10/20/40, poziomy, krótkie sesje, porównania, plan i analiza słabych stron, eksport/import JSON z walidacją i potwierdzeniem zastąpienia. Klucz postępów i dotychczasowe identyfikatory zachowane. Brak kont i synchronizacji. Nie deklarujemy 100% pokrycia egzaminacyjnego.
