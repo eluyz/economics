@@ -2458,6 +2458,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Malejący MP nie dowodzi malejących przychodów skali. Porównuj wielkości z właściwą jednostką."
+      ],
+      [
+        "Jak z tabeli odczytać MP i AP",
+        "Przy stałym kapitale produkcja Q dla L=0,1,2,3,4 wynosi 0,12,30,42,48. MP kolejnych pracowników to 12,18,12,6, a AP przy L=1,2,3,4 to 12,15,14,12. Gdy MP kolejnej jednostki przewyższa dotychczasowe AP, średnia rośnie; gdy jest niższy, średnia maleje. Przy 4 pracownikach produkcja wciąż rośnie, mimo malejącego MP. To nie jest test przychodów skali, bo kapitał nie zmienia się."
       ]
     ],
     "isoquant": [
@@ -2480,6 +2484,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Izokwanta to ta sama produkcja, izokoszta to ten sam koszt. Nie zamieniaj ich."
+      ],
+      [
+        "Zmiana ceny nakładu i wybór technologii",
+        "Dla Q=L·K=16, w=4 i r=1 warunek K/L=4 daje L=2, K=8, C=16. Jeśli płaca spadnie do w=1, K/L=1 i optimum to L=4, K=4, C=8. Przy tej samej produkcji firma zastępuje relatywnie droższy kapitał tańszą pracą. Dla tej funkcji i dodatnich cen rozwiązanie jest wewnętrzne; przy technologii wymagającej stałych proporcji takie zastępowanie może być niemożliwe."
       ]
     ],
     "costs": [
@@ -2502,6 +2510,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "MC nie oznacza kosztu przeciętnego. Koszt ekonomiczny obejmuje również utracone alternatywy."
+      ],
+      [
+        "Dlaczego MC przecina ATC w minimum",
+        "Niech TC=100+5Q+Q². Dla Q>0 mamy ATC=100/Q+5+Q, MC=5+2Q. Warunek MC=ATC daje Q²=100, więc Q=10 i ATC=MC=25. Przy Q=5: ATC=30, MC=15, więc ATC maleje; przy Q=20: ATC=30, MC=45, więc ATC rośnie. AVC=5+Q rośnie dla Q>0 i nie ma w tym zakresie wewnętrznego minimum. Nie szukaj na siłę każdego przecięcia."
       ]
     ],
     "profit": [
@@ -2524,6 +2536,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Ujemny zysk nie oznacza automatycznie, że firma powinna natychmiast przestać produkować."
+      ],
+      [
+        "Sprawdź ograniczenie mocy produkcyjnej",
+        "Firma cenobiorca otrzymuje P=18, ma TC=20+2Q+Q² i może produkować najwyżej 5 sztuk. Bez ograniczenia MR=MC daje Q=8. W zbiorze dopuszczalnym zysk rośnie aż do Q=5: TR=90, TC=55, zysk=35. Przy Q=0 zysk to −20. Optimum jest na granicy zdolności produkcyjnej, mimo że MR=18 i MC=12 nie są równe. Zawsze sprawdź końce dziedziny."
       ]
     ],
     "competition": [
@@ -2546,6 +2562,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Warunek P=MC nie wystarcza bez sprawdzenia opłacalności i właściwej gałęzi MC."
+      ],
+      [
+        "Próg rentowności a próg zawieszenia",
+        "Dla TC=36+4Q+Q², Q≥0, ATC=36/Q+4+Q ma minimum 16 przy Q=6, zaś AVC=4+Q ma kres dolny 4, gdy Q dąży do zera. Przy P=12 optymalna ilość to Q=4, zysk 48−68=−20; firma ogranicza stratę względem −36 przy braku produkcji. Przy P=4 lub niższej optymalnie Q=0. W tym modelu próg zawieszenia nie jest minimum AVC przy dodatnim Q."
       ]
     ],
     "monopoly": [
@@ -2568,6 +2588,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Po obliczeniu MR=MC cenę odczytaj z popytu, nie z MR."
+      ],
+      [
+        "Dyskryminacja cenowa trzeciego stopnia",
+        "Dwa rozdzielone rynki mają popyt P1=80−Q1, P2=50−Q2, a stały MC=20 i brak kosztów stałych. Jeśli odsprzedaż między rynkami jest niemożliwa, monopolista maksymalizuje zysk oddzielnie: MR1=80−2Q1=20 → Q1=30, P1=50; MR2=50−2Q2=20 → Q2=15, P2=35. Zysk=30·30+15·15=1125. Różne ceny wymagają odpowiednich warunków; sam fakt istnienia dwóch grup nie wystarcza."
       ]
     ],
     "oligopoly": [
@@ -2590,6 +2614,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nash nie oznacza porozumienia ani najlepszej łącznej wypłaty."
+      ],
+      [
+        "Cournot krok po kroku",
+        "Dwie identyczne firmy wybierają jednocześnie ilości, P=90−q1−q2, MC=30 i brak kosztów stałych. Zysk pierwszej to (60−q1−q2)q1; jej najlepsza odpowiedź to max(0,(60−q2)/2). Symetrycznie dla drugiej. W równowadze q1=q2=20, Q=40, P=50, zysk każdej=400. Jednostronne zwiększenie q1 do 21 przy q2=20 daje zysk 19·21=399, a nie poprawę. Wynik zależy od założeń o ilościach i kosztach."
       ]
     ],
     "moncomp": [
@@ -2612,6 +2640,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Zysk ekonomiczny zero nie oznacza braku wynagrodzenia właściciela ani zerowego utargu."
+      ],
+      [
+        "Zysk zerowy mimo dodatniej marży",
+        "Przy popycie firmy P=30−Q i koszcie TC=100+10Q, optimum MR=30−2Q=10 daje Q=10 i P=20. TR=200, TC=200, ATC=20, MC=10: zysk ekonomiczny wynosi zero, a marża P−MC=10. Popyt i ATC są w tym punkcie styczne (oba nachylenia −1). Jest to przykład zgodny z warunkiem zerowego zysku, a nie dowód ogólnego kształtu długookresowej równowagi dla każdej technologii."
       ]
     ],
     "welfare": [
@@ -2634,6 +2666,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie myl utraty dobrobytu z całym wpływem podatkowym: wpływ jest transferem, strata dotyczy utraconej nadwyżki."
+      ],
+      [
+        "Subsydium i rachunek dobrobytu",
+        "Popyt P=40−Q i podaż P=10+Q przecinają się przy Q=15, P=25. Subsydium 6 zł na sztukę daje Ps=Pc+6, więc Q=18, Pc=22, Ps=28. CS=½·18·18=162, PS=162, koszt budżetu=108, dobrobyt=216. Bez subsydium dobrobyt=225; DWL=9=½·6·3. Przy braku efektów zewnętrznych dodatkowe jednostki kosztują społecznie więcej, niż wynosi gotowość do zapłaty."
       ]
     ],
     "externalities": [
@@ -2656,6 +2692,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Dobro publiczne nie oznacza po prostu dobra dostarczanego przez państwo."
+      ],
+      [
+        "Dobra publiczne — sumowanie pionowe",
+        "Dwie osoby mają krańcową gotowość do zapłaty za wspólną ilość G: MB1=max(0,12−G), MB2=max(0,8−G). Koszt krańcowy wynosi 10. Dla 0≤G≤8 suma MB=20−2G, więc optimum G=5. Przy tej ilości pierwsza osoba wycenia dodatkową jednostkę na 7, druga na 3; razem 10. Dla dobra publicznego sumujemy krańcowe wyceny przy tej samej ilości, inaczej niż ilości przy wspólnej cenie na rynku dobra prywatnego."
       ]
     ],
     "information": [
@@ -2678,6 +2718,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Kluczowy jest moment i rodzaj ukrytej informacji: typ przed umową, działanie po umowie."
+      ],
+      [
+        "Rynek jakości — mechanizm selekcji",
+        "Połowa aut ma dla kupujących wartość 12 tys. zł, druga połowa 6 tys. zł; kupujący nie rozpoznają jakości i są neutralni wobec ryzyka. Przy losowym wyborze wartość oczekiwana to 9 tys. zł. Jeżeli właściciele dobrych aut nie sprzedadzą poniżej 10 tys., a słabych sprzedadzą za 6 tys., cena 9 tys. wypiera dobre auta. Po uwzględnieniu składu ofert kupujący wyceniają pozostałe auta na 6 tys. To stylizowany mechanizm, nie prognoza każdego rynku używanych aut."
       ]
     ],
     "factors": [
@@ -2700,6 +2744,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Przy sile rynkowej nie zastępuj MR ceną P bez uzasadnienia."
+      ],
+      [
+        "Zatrudnienie przy niepodzielnej pracy",
+        "Przy cenie produktu 4 zł i stałej płacy 30 zł za dodatkowy okres pracy MP kolejnych pracowników wynosi 12,10,7,5 sztuk. Wartości MP to 48,40,28,20 zł. Przyrosty zysku po odjęciu płacy: 18,10,−2,−10 zł. Optimum to dwóch pracowników, jeśli nie ma innych zmian kosztu i zatrudniamy ich kolejno. W modelu dyskretnym nie wymagamy dokładnego MRP=w."
       ]
     ],
     "trade": [
@@ -2722,6 +2770,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie wyciągaj wniosków o kosztach alternatywnych z samej liczby wyprodukowanych sztuk."
+      ],
+      [
+        "Koszyk konsumpcji poza własną GMP",
+        "A może wyprodukować 10X albo 20Y, B 10X albo 10Y. Bez handlu oboje wytwarzają po 5X, a odpowiednio 10Y i 5Y. Po specjalizacji A produkuje 20Y, B 10X. B wymienia 5X na 7,5Y: A konsumuje (5;12,5), B (5;7,5). Obie strony mają tyle samo X i więcej Y niż wcześniej, choć łączna produkcja X nadal wynosi 10. Każdy koszyk po wymianie przekracza własną liniową GMP; produkcja nie przekracza wspólnych możliwości."
       ]
     ],
     "risk": [
@@ -2744,6 +2796,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie utożsamiaj oczekiwanej użyteczności z użytecznością wartości oczekiwanej."
+      ],
+      [
+        "Ubezpieczenie a ekwiwalent pewności",
+        "Majątek końcowy bez ubezpieczenia wynosi 100 zł z prawdopodobieństwem 0,75 i 0 zł z prawdopodobieństwem 0,25. Przy u(W)=√W wartość oczekiwana to 75 zł, EU=7,5, CE=56,25 zł. Pełne ubezpieczenie gwarantujące majątek 100−s jest co najmniej tak dobre, gdy 100−s≥56,25, czyli składka s≤43,75 zł. Składka aktuarialnie uczciwa to 25 zł. Wynik zależy od użyteczności majątku, nie jest uniwersalną ceną ubezpieczenia."
       ]
     ],
     "behavior": [
@@ -2766,6 +2822,10 @@ const ECON_CONTENT = {
       [
         "Pułapka",
         "Nie każda odmienna decyzja jest błędem poznawczym. Kontekst, preferencje i informacje mogą uzasadniać różnice."
+      ],
+      [
+        "Jak zaprojektować test efektu ramowania",
+        "Losowo przypisz 100 uczestników do dwóch grup po 50. Obie dostają identyczny problem i identyczne szanse wyniku, ale grupa A czyta o 90% szans powodzenia, a B o 10% szans niepowodzenia. Jeśli wybierze opcję odpowiednio 35 i 25 osób, odsetki to 70% i 50%, różnica 20 punktów procentowych. Losowanie ogranicza wpływ różnic grup, lecz pojedynczy wynik nie dowodzi istotności statystycznej ani uniwersalności efektu."
       ]
     ]
   },
