@@ -127,3 +127,10 @@ Odzyskano dostęp do archiwum 18 materiałów ćwiczeniowych. Sprawdzono instruk
 - 4.8: warunki zaufania i etyka (culture-trust-ethics).
 
 Ocena: wszystkie siedem głównych obszarów i sześć ćwiczeń ma materiał, ale nie jest to potwierdzenie 100% szczegółowego pokrycia. Otwarte: dodatkowe subtelne klasyfikacje książkowe, pełne rozgrywki wieloturowe doboru kadry i motywowania, test użytkownika na rzeczywistym telefonie. Nie publikować źródeł prywatnych.
+
+## ECO-AUDIT-003 — uzupełnienia książkowe i ćwiczenia wieloturowe
+
+- 11 nowych sekcji w istniejących lekcjach: typologie jednowymiarowe, syndromy negatywne, ocena dopasowania, funkcje kultury, świadomość wzorców, program etyczny, model zaufania Sztompki, zaufanie dwukierunkowe, sygnały oporu, klasyfikacja metod, utrwalanie zmian. Porównano dostępny tekst rozdziałów 3–4. Nadal nie deklarujemy pełnego pokrycia każdego zdania i wszystkich klasyfikacji.
+- Kadry: cztery rundy z limitami 12/13/14/15, maksymalnie dwoma zatrudnieniami między rundami, trwałą rezygnacją ze zwolnionych osób, dwiema jednostkami pracy na osobę i zadaniami o dwóch kompetencjach. Po czwartej turze projekt 2–4 komórek, dyrektor operacyjny, jeden kierownik na komórkę, maks. cztery osoby bezpośrednio podległe; unikalne stanowiska i pełne przypisanie składu.
+- Motywowanie: trzy autorskie rundy, odrębne audyty i budżety, H/M, P i Z, maks. dwie karty na osobę, dopasowanie potrzeb, wynik liczbowy w rundzie pierwszej i Z+P w dalszych; historia, koszt i walidacja. Nie jest to reprodukcja oryginalnej gry ani jej pełnego zestawu kart i osób.
+- Dane postępów, identyfikatory lekcji/fiszek/pytań bez zmian. Symulacje nie zapisują rozpoczętej rundy po odświeżeniu i nie naliczają mastery; to autonomiczne ćwiczenia.
