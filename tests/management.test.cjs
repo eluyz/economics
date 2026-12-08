@@ -22,9 +22,9 @@ test('management scripts parse and separate storage',()=>{
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
  const cards=data.flatMap(t=>[...t.flashcards,...t.questions.slice(0,t.legacyRecall?2:0)]);
- assert.equal(cards.length,307);assert.equal(new Set(cards.map(c=>c.id)).size,307);
+ assert.equal(cards.length,311);assert.equal(new Set(cards.map(c=>c.id)).size,311);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,242);
+ assert.equal(data.flatMap(t=>t.sections).length,270);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
@@ -167,35 +167,45 @@ test('backup: strict known IDs, validation, no prototype injection and independe
  assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
  const grouped=data.flatMap(t=>t.questions.map(q=>({...q,group:t.group,topic:t.id})));const p=s.learningPlan(data,grouped,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
- assert.equal(p.due,307);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
+ assert.equal(p.due,311);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });
 
-test('source additions retain lesson IDs and cover cultural diagnosis, trust and ethics',()=>{
- const expected={'typologies':3,'culture-functions':2,'culture-trust-ethics':3,'culture-opposition':3};
- for(const [id,n] of Object.entries(expected)){const t=data.find(t=>t.id===id);assert.ok(t.sections.length>=3+n);assert.equal(new Set(t.sections.map(s=>s[0])).size,t.sections.length);}
+test('staffing four rounds: budgets, work units, competency matching, retirement and frozen hierarchy',()=>{
+ const m=require('../management-study.js'),blank=r=>m.staffTasks[r].map(()=>["",""]);
+ let s=m.staffStart();const ids=["A","B","C","D","E","G"],a=[["E","G"],["C","D"],["B","E"],["D","G"],["A","A"],["",""]];
+ assert.equal(m.staffRoster(s,ids).cost,9);
+ assert.ok(m.staffRoster(s,m.staffPeople.map(p=>p.id)).error);
+ assert.ok(m.staffStep(s,ids,[["A","C"],...blank(0).slice(1)]).error);
+ assert.ok(m.staffStep(s,ids,[["E",""],...blank(0).slice(1)]).error);
+ assert.ok(m.staffStep(s,ids,[...a.slice(0,5),["D","B"]]).error);
+ s=m.staffStep(s,ids,a);assert.equal(s.round,1);assert.equal(s.history[0].completed,5);assert.equal(s.history[0].budget,12);
+ const team=["A","B","D","E","F","G","H"];assert.ok(m.staffRoster(s,[...ids,"F","H","I"]).error);
+ s=m.staffStep(s,team,blank(1));assert.deepEqual(s.retired,["C"]);assert.equal(s.history[1].cost,12);
+ assert.ok(m.staffRoster(s,[...team,"C"]).error);assert.equal(m.staffRoster(s,team).budget,14);
+ s=m.staffStep(s,team,blank(2));s=m.staffStep(s,team,blank(3));assert.equal(s.round,4);assert.equal(s.history[3].budget,15);assert.ok(m.staffRoster(s,team).error);
+ const groups=[{name:"Sprzedaż",lead:"B",members:["B","D","G"]},{name:"Operacje",lead:"E",members:["E","F","H"]}];
+ assert.deepEqual(m.staffStructure(s,"A",groups),{ok:true,span:2,reach:6});
+ assert.ok(m.staffStructure(s,"B",groups).error);
+ assert.ok(m.staffStructure(s,"A",[groups[0],{...groups[1],members:["E","F","B"]}]).error);
+ assert.ok(m.staffStructure(s,"A",[{name:"Wszyscy",lead:"B",members:team.slice(1)}]).error);
 });
-test('four-round staffing: capacities reset, cost and hiring limits, no rehiring, final structure',()=>{
- const s=require('../management-study.js'),empty=n=>Array.from({length:n},()=>['','']),roster=['A','B','C','D','E','F'];
- let g=s.staffingStart();
- assert.ok(s.staffingStep(g,s.staffingPeople.map(p=>p[0]),empty(4)).error);
- assert.ok(s.staffingStep(g,roster,[['A','A'],['B','C'],['A','B'],['E','E']]).error);
- assert.ok(s.staffingStep(g,roster,[['A',''],['',''],['',''],['','']]).error);
- g=s.staffingStep(g,roster,[['A','A'],['C','C'],['D','B'],['E','E']]);assert.equal(g.done,4);assert.equal(g.roundCost,10);
- assert.ok(s.staffingStep(g,[...roster,'G','H','I'],empty(5)).error);
- g=s.staffingStep(g,['A','B','C','E','F','G'],[['A','G'],['A','C'],['B','F'],['F','E'],['C','B']]);assert.equal(g.done,5);assert.deepEqual(g.retired,['D']);
- assert.ok(s.staffingStep(g,[...g.roster,'D'],empty(5)).error);
- g=s.staffingStep(g,g.roster,empty(5));assert.equal(g.round,3);
- g=s.staffingStep(g,g.roster,empty(6));assert.equal(g.round,4);assert.equal(g.completed,9);assert.ok(s.staffingStep(g,g.roster,[]).error);
- assert.ok(s.staffingStructure(g,'B',[{leader:'A',members:['A']},{leader:'C',members:['C']}]).error);
- assert.ok(s.staffingStructure(g,'A',[{leader:'B',members:['B','C']},{leader:'E',members:['E','C','F','G']}]).error);
- assert.deepEqual(s.staffingStructure(g,'A',[{leader:'B',members:['B','C']},{leader:'E',members:['E','F','G']}]),{ok:true,span:2});
+test('motivation four rounds: original exercise constraints, budget, reset and scoring',()=>{
+ const m=require('../management-study.js'),blank=()=>Array(18).fill(0);
+ assert.deepEqual(m.motivationBudgets,[24000,18000,40000,30000]);
+ assert.deepEqual([0,1,2,3].map(r=>m.motivationPeople(r).length),[10,10,14,14]);
+ assert.deepEqual(m.motivationPeople(0).map(p=>p.z),m.motivationPeople(3).slice(0,10).map(p=>p.z));
+ let a=blank();a[0]=1;let r=m.motivationRound(0,a);
+ assert.equal(r.count,1);assert.equal(r.score,1);assert.equal(r.cost,2000);assert.equal(r.rows[0].h,1);assert.equal(r.rows[0].m,0);
+ r=m.motivationRound(1,a);assert.equal(r.count,0);assert.equal(r.rows[0].h,0);assert.equal(r.rows[0].m,-1);
+ a=blank();a[10]=1;r=m.motivationRound(1,a);assert.equal(r.score,3);assert.equal(r.rows[0].p,2);assert.equal(r.cost,4000);
+ a=blank();a[0]=2;assert.ok(m.motivationRound(0,a).error);
+ a=blank();a[0]=1;a[5]=1;a[10]=1;assert.ok(m.motivationRound(0,a).error);
+ a=m.motivationDeck.map(c=>m.motivationPeople(1).filter(p=>p.need===c.need)[Math.floor((c.id-1)/5)%2].id);assert.ok(m.motivationRound(1,a).error);
+ assert.ok(m.motivationRound(4,blank()).error);assert.equal(m.motivationRound(3,blank()).score,0);
 });
-test('motivation rounds: independent audit, card compatibility, two-card limit and scoring',()=>{
- const s=require('../management-study.js');let g=s.motivationStart();
- assert.ok(s.motivationStep(g,[2,0,0,0,0,0]).error);
- assert.ok(s.motivationStep(g,[1,0,1,1,0,0]).error);
- assert.ok(s.motivationStep(g,[1,2,3,0,0,0]).error);
- g=s.motivationStep(g,[1,2,0,0,0,0]);assert.equal(g.points,2);assert.equal(g.roundCost,5000);
- g=s.motivationStep(g,[2,1,0,2,0,0]);assert.equal(g.points,9);assert.equal(g.roundCost,6000);
- g=s.motivationStep(g,[0,0,0,0,0,0]);assert.equal(g.points,0);assert.equal(g.score,11);assert.equal(g.cost,11000);assert.ok(s.motivationStep(g,[0,0,0,0,0,0]).error);
+test('coverage regression: eight named change types, comparative controls and ethics',()=>{
+ const get=id=>data.find(t=>t.id===id).sections.map(x=>x[1]).join(" ");
+ for(const name of ["samobójca","rzemieślnik","spryciarz","kreatywny indywidualista","grupowy ideowiec","biurokratyczny społecznik","grupowy innowator","zwycięzca"])assert.ok(get("culture-change-axes").includes(name),name);
+ assert.match(get("likert"),/8\. Wyniki/);assert.match(get("controlsystem"),/Sześć wymiarów|podporządkowanie \/ zaangażowanie/);
+ assert.match(get("culture-trust-ethics"),/Sztompki/);assert.match(get("staffing-capacity"),/12\/13\/14\/15/);
 });
