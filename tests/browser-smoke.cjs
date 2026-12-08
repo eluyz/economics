@@ -57,6 +57,19 @@ const server=http.createServer((req,res)=>{
  await click('#nav [data-mgmt-mode=structures]');await page.locator('#mgStructure').selectOption('matrix');await page.locator('#mgStructureNode').selectOption('w1');await has('polecenia funkcjonalne');await has('koordynacja projektowa');
  await click('#nav [data-mgmt-mode=simulations]');for(let i=0;i<6;i++)await click('#mgSimForm button[type=submit]');await has('Symulacja zakończona');assert.equal(await page.locator('#mgSimBody section').count(),6);await page.locator('#mgSimulation').selectOption('change');for(const n of [0,1,2,0]){await click('[data-mg-choice="'+n+'"]');await click('#mgSimNext')}await has('Wynik: 4/4');
  await page.locator('#mgSimulation').selectOption('quarter');for(const a of ['A','B','C','D','D','D','A','B','C','D','D','D'])await click('[data-mg-quarter="'+a+'"]');await has('Cel strategiczny osiągnięty');await has('Kapitał końcowy: 4');
+
+ await page.locator('#mgSimulation').selectOption('staffing');
+ for(const id of ['A','B','C','D','E','F'])await page.locator('[data-mg-staff="'+id+'"]').check();
+ for(const [key,id] of [['0-0','A'],['0-1','A'],['1-0','C'],['1-1','C'],['2-0','D'],['2-1','B'],['3-0','E'],['3-1','E']])await page.locator('[data-mg-task="'+key+'"]').selectOption(id);
+ await click('#mgStaffForm button[type=submit]');await has('Tura 2/4');
+ for(let i=0;i<3;i++)await click('#mgStaffForm button[type=submit]');
+ await has('Projekt struktury końcowej');await has('Wykonane zadania: 4/20');
+ for(const [id,role] of [['A','D'],['B','L1'],['C','M1'],['D','L2'],['E','M2'],['F','M2']])await page.locator('[data-mg-role="'+id+'"]').selectOption(role);
+ await click('#mgStructureForm button[type=submit]');await has('Struktura poprawna');
+ await page.locator('#mgSimulation').selectOption('motivation');await page.locator('[data-mg-card="0"]').selectOption('1');await page.locator('[data-mg-card="1"]').selectOption('2');await click('#mgMotivationForm button[type=submit]');await has('Łączne punkty: 2');
+ await click('#mgMotivationForm button[type=submit]');await click('#mgMotivationForm button[type=submit]');await has('Symulacja zakończona');
+ for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const id of ['staffing','motivation']){await page.locator('#mgSimulation').selectOption(id);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'simulation overflow '+width+' '+id)}}
+ await page.setViewportSize({width:1280,height:800});
  await click('#nav [data-mgmt-mode=compare]');await page.locator('#mgCompare').selectOption('4');await has('Herzberg');
  await click('#nav [data-mgmt-mode=plan]');await has('Gotowe do powtórki');await click('#mgPlanQuiz');await has('sesja: 5');
  await click('#nav [data-mgmt-mode=open]');await has('Pytania otwarte');assert.equal(await page.locator('#view details').count(),101);
