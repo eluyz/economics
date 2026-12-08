@@ -19,6 +19,10 @@ const ECON_CONTENT = {
         [
           "Dochód i podział dochodu",
           "W wykładzie 1 rozróżniono dochód mieszkańca, dochód narodowy oraz podział dochodu między jednostki i grupy. Dochód na mieszkańca jest jedynie przybliżonym miernikiem poziomu życia: średnia nie pokazuje rozkładu dochodów. Przykład autorski: łączny dochód 100 tys. zł dla 10 osób daje średnio 10 tys. zł na osobę, niezależnie od tego, jak nierówno rozdzielono tę kwotę."
+        ],
+        [
+          "Wybór na marginesie",
+          "Nie porównuj całkowitych korzyści ze wszystkich dotychczasowych decyzji, lecz korzyść i koszt dodatkowej jednostki. Przykład: dodatkowa godzina pracy daje 40 zł, a najlepsza alternatywa jest warta 30 zł. Korzyść netto tej godziny to 10 zł. Jeśli kolejna godzina daje 20 zł, przy takim samym koszcie alternatywnym nie warto jej wybierać. Poniesiony i nieodzyskiwalny koszt nie powinien rozstrzygać o przyszłym wyborze."
         ]
       ],
       "case": [
@@ -54,6 +58,10 @@ const ECON_CONTENT = {
         [
           "Modele, prawa behawioralne i ekonomiczne",
           "Wykład 1 opisuje model jako świadome uproszczenie rzeczywistości. Prawo behawioralne dotyczy przewidywanej reakcji zachowania na bodźce; prawo ekonomiczne ujmuje zależność między zjawiskami w określonych warunkach. Teoria wymaga weryfikacji z danymi. Nie traktuj modelu jako wiernego opisu każdego indywidualnego przypadku."
+        ],
+        [
+          "Efektywność a sprawiedliwość",
+          "Efektywność Pareta oznacza, że nie można poprawić sytuacji jednej osoby bez pogorszenia sytuacji innej. Nie oznacza równości ani sprawiedliwości. Jeżeli dwie osoby dzielą 10 jednostek dobra, obie wolą więcej i cały zasób został rozdany, podziały (5;5) oraz (9;1) są oba efektywne w tym prostym modelu. Ocena sprawiedliwości wymaga dodatkowego kryterium."
         ]
       ],
       "case": [
@@ -81,6 +89,10 @@ const ECON_CONTENT = {
         [
           "Nominalne i realne",
           "Nominalne wartości wyrażamy w cenach bieżących, realne korygujemy o ceny. Przy indeksie cen 100 w roku bazowym wartość realna = nominalna·100/indeks. Siła nabywcza to ilość dóbr możliwych do kupienia za pieniądze."
+        ],
+        [
+          "Tempo wzrostu realnego",
+          "Gdy płaca nominalna rośnie z 3000 do 3300 zł, a poziom cen z 100 do 120, płaca realna po zmianie wynosi 3300/1,2=2750 zł w cenach bazowych. Zmiana realna = (2750−3000)/3000·100%≈−8,33%. Odejmowanie inflacji od wzrostu nominalnego (10%−20%=−10%) jest tylko przybliżeniem, nie dokładnym wynikiem."
         ]
       ],
       "case": [
@@ -111,6 +123,10 @@ const ECON_CONTENT = {
         [
           "Rosnący koszt alternatywny",
           "Na kolejnych odcinkach A→B, B→C, C→D, D→E średni koszt roweru wynosi kolejno 1, 2, 3, 4 komputery. Typowa GMP jest wygięta na zewnątrz."
+        ],
+        [
+          "Nachylenie a jednostki",
+          "Na liniowym odcinku B(5;45)→C(10;35) nachylenie ΔY/ΔX=(35−45)/(10−5)=−2. Znak minus wskazuje kompromis, a koszt dodatkowego roweru wyrażony w komputerach wynosi 2. Gdy przechodzisz w przeciwnym kierunku, dodatkowych 10 tys. komputerów kosztuje 5 tys. rowerów, czyli średnio 0,5 roweru na komputer. Nie zamieniaj mianownika bez zmiany jednostki."
         ]
       ],
       "case": [
@@ -137,6 +153,10 @@ const ECON_CONTENT = {
         [
           "Osie i punkty graniczne",
           "P jest na osi pionowej, Q na poziomej. Dla Qd=100−2P: (Q=0,P=50) i (Q=100,P=0). Dla Qs=3P−50 podaż dodatnia dopiero powyżej 50/3 zł. P=0 jest punktem teoretycznym, nie gwarancją darmowej sprzedaży."
+        ],
+        [
+          "Funkcja prosta i odwrotna",
+          "Qd=120−3P opisuje ilość przy danej cenie; na typowym wykresie wygodniejsza jest postać P=40−Q/3, uzyskana przez przeniesienie 3P na drugą stronę i podzielenie przez 3. Punkty przecięcia to (Q=120;P=0) i (Q=0;P=40). Nachylenie wykresu wynosi −1/3 zł na jednostkę, nie −3. Ogranicz wykres popytu do nieujemnych cen i ilości."
         ]
       ],
       "case": [
@@ -171,6 +191,10 @@ const ECON_CONTENT = {
         [
           "Przesunięcie podaży a regulacja",
           "Wykład 2 rozróżnia regulacje wpływające na warunki produkcji (mogą przesuwać podaż) od bezpośrednich ograniczeń ceny. Dla wzrostu kosztów przy niezmienionym popycie typowa podaż przesuwa się w lewo; dla spadku kosztów w prawo. Cena urzędowa nie musi przesuwać żadnej krzywej: może ograniczać dopuszczalną cenę."
+        ],
+        [
+          "Dwa wstrząsy naraz",
+          "Przy Qd=100−2P i Qs=3P−50 równowaga to (Q=40;P=30). Jeśli popyt wzrośnie do 120−2P, a podaż do 3P−40, nowa cena wyniesie 32, a ilość 56. Gdy podaż zamiast tego wzrośnie do 3P−20, cena wyniesie 28, a ilość 64. Oba przesunięcia zwiększają ilość przy standardowych krzywych, ale kierunek zmiany ceny zależy od ich wielkości."
         ]
       ],
       "case": [
@@ -197,6 +221,10 @@ const ECON_CONTENT = {
         [
           "Kolejność",
           "Zrównaj funkcje, zbierz wyrazy z P po jednej stronie, stałe po drugiej, podziel przez współczynnik P, podstaw do obu funkcji. Sprawdź nieujemność."
+        ],
+        [
+          "Kontrola dziedziny rozwiązania",
+          "Dla Qd=max(0,20−2P) oraz Qs=max(0,3P−60), zrównanie nieobciętych funkcji daje P=16 i Q=−12. To nie jest dopuszczalne rozwiązanie. Przy cenach od 10 do 20 oba obcięte wolumeny są zerowe, więc nie dochodzi do wymiany. Zawsze sprawdzaj, czy rozwiązanie algebraiczne ma sens ekonomiczny; nie wymuszaj dodatniej równowagi."
         ]
       ],
       "case": [
@@ -223,6 +251,10 @@ const ECON_CONTENT = {
         [
           "Płaca minimalna",
           "W konkurencyjnym modelu rynku pracy wiążąca płaca minimalna może powodować nadwyżkę podaży pracy. Nie jest to twierdzenie o każdym rzeczywistym rynku pracy."
+        ],
+        [
+          "Ilość oferowana a sprzedana",
+          "Przy P*=30, cenie minimalnej 40, Qd=20 i Qs=70, bez zakupów państwa i przy sprawnym dopasowaniu stron sprzedane zostanie 20 szt., a nie 70. Nadwyżka 50 szt. nie jest automatycznie fizycznym zapasem: część producentów może ograniczyć produkcję. Jeśli państwo kupi całe 50 szt. po 40 zł, sam wydatek na zakup wyniesie 2000 zł (bez kosztów magazynowania)."
         ]
       ],
       "case": [
@@ -253,6 +285,10 @@ const ECON_CONTENT = {
         [
           "Rolnik a cały rynek zboża",
           "Wykład 3 przeciwstawia stosunkowo nieelastyczny popyt rynkowy na zboże doskonale elastycznemu popytowi na produkt pojedynczego cenobiorcy w modelu konkurencji doskonałej. Jeden rolnik nie zmienia ceny rynkowej własną niewielką sprzedażą; nie wynika z tego, że łączny popyt na zboże jest doskonale elastyczny."
+        ],
+        [
+          "Nachylenie nie jest elastycznością",
+          "Dla liniowego popytu Q=100−2P punktowa elastyczność wynosi Ep=−2·P/Q, jeżeli P,Q>0. Przy P=10, Q=80 daje −0,25; przy P=40, Q=20 daje −4. Nachylenie funkcji Q względem P pozostaje −2, lecz reakcja procentowa zależy od miejsca na krzywej. Elastyczność jest bez jednostki."
         ]
       ],
       "case": [
@@ -281,6 +317,10 @@ const ECON_CONTENT = {
         [
           "Interpretacja",
           "Znak mówi o kierunku reakcji; moduł porównujemy z 1. Odwrócenie punktów zmienia oba znaki, więc iloraz pozostaje taki sam."
+        ],
+        [
+          "Dlaczego średnie mają znaczenie",
+          "Cena rośnie z 10 do 14 zł, ilość spada ze 100 do 80. Metoda łukowa: (−20/90)/(4/12)=−2/3≈−0,667. Po odwróceniu kierunku obie zmiany zmieniają znak, a średnie pozostają te same, więc wynik jest identyczny. Metoda bazowa da inne wyniki w zależności od kierunku. Nie mieszaj w jednym rachunku średniej ceny z początkową ilością."
         ]
       ],
       "case": [
@@ -307,6 +347,10 @@ const ECON_CONTENT = {
         [
           "Liniowy popyt",
           "Dla Q=a−bP utarg P(a−bP) ma maksimum w P=a/(2b), Q=a/2 (przy a,b>0). W tym punkcie elastyczność punktowa wynosi −1. To maksimum przychodu, niekoniecznie zysku."
+        ],
+        [
+          "Maksymalny utarg nie jest maksymalnym zyskiem",
+          "Dla P=60−Q utarg TR=60Q−Q² osiąga maksimum przy Q=30, P=30, TR=900 zł. Jeśli koszt zmienny wynosi 20Q, zysk bez kosztu stałego to 40Q−Q², maksimum przy Q=20, P=40, zysk=400 zł. Przy Q=30 zysk wyniósłby 300 zł. Kryterium maksymalizacji utargu to MR=0, zysku wewnętrznego MR=MC przy odpowiedniej krzywiźnie."
         ]
       ],
       "case": [
@@ -337,6 +381,10 @@ const ECON_CONTENT = {
         [
           "Dochód i optymalny koszyk",
           "Ścieżka wzrostu dochodu łączy optima przy stałych cenach i zmiennym dochodzie. Krzywa Engla pokazuje ilość jednego dobra w zależności od dochodu (autorskie rozszerzenie terminologiczne). Dla U=X·Y przy stałych Px i Py optymalne X=I/(2Px), Y=I/(2Py); oba dobra są normalne w tym modelu."
+        ],
+        [
+          "Udział w wydatkach",
+          "Przy dochodzie 2000 zł konsument kupuje 20 jednostek dobra po 10 zł (10% dochodu). Po wzroście dochodu do 2500 zł kupuje 22 jednostki (8,8% dochodu). Bazowa elastyczność dochodowa wynosi 10%/25%=0,4: dobro normalne o reakcji mniej niż proporcjonalnej. Ilość rośnie, mimo że udział wydatków w budżecie maleje."
         ]
       ],
       "case": [
@@ -368,6 +416,10 @@ const ECON_CONTENT = {
         [
           "Efekty dla drugiego dobra",
           "Wykład 4, slajdy 33–37: przy wzroście ceny X w przedstawionym modelu dwóch dóbr efekt substytucyjny zwiększa zapotrzebowanie na Y, a spadek realnego dochodu zmniejsza je, jeżeli Y jest normalne. Gdy substytucja jest słaba, a efekt dochodowy silny, reakcja netto Y może być ujemna. Przy bliższych substytutach i słabym efekcie dochodowym może być dodatnia. Znak netto zależy od sytuacji."
+        ],
+        [
+          "Wybierz właściwe dobro w liczniku",
+          "Cena kawy wzrasta z 20 do 24 zł, a zakup herbaty rośnie z 50 do 55 opakowań. Bazowa elastyczność popytu na herbatę względem ceny kawy wynosi (5/50)/(4/20)=0,5. Dodatni znak wskazuje na substytucję w badanych warunkach. Nie oznacza to automatycznie, że elastyczność popytu na kawę względem ceny herbaty również wynosi 0,5."
         ]
       ],
       "case": [
@@ -399,6 +451,10 @@ const ECON_CONTENT = {
         [
           "Zmiana popytu przy różnej elastyczności podaży",
           "Przy niezmienionej krzywej podaży wzrost popytu podnosi cenę i (z wyjątkiem pionowej podaży) ilość. Pionowa podaż oznacza dostosowanie przez cenę, pozioma — przez ilość przy stałej cenie w rozważanym zakresie. Czas na inwestycje w moce produkcyjne może zwiększać elastyczność podaży."
+        ],
+        [
+          "Ciężar podatku z modelu liniowego",
+          "Qd=100−2Pc, Qs=3Pp−50, podatek 10 zł/szt., Pc=Pp+10. Zrównaj: 100−2(Pp+10)=3Pp−50, więc Pp=26, Pc=36 i Q=28. Bez podatku P*=30, Q*=40. Kupujący płaci o 6 zł więcej, sprzedawca otrzymuje o 4 zł mniej, wpływy podatkowe wynoszą 280 zł. Przy braku innych zakłóceń strata dobrobytu to ½·10·(40−28)=60 zł."
         ]
       ],
       "case": [
@@ -426,6 +482,10 @@ const ECON_CONTENT = {
         [
           "Zmiany",
           "Wzrost dochodu przy stałych cenach przesuwa linię równolegle na zewnątrz. Wzrost ceny X zmniejsza przecięcie osi X, pozostawia Y i obraca linię do wewnątrz."
+        ],
+        [
+          "Dochód i cena zmieniają zbiór możliwości inaczej",
+          "Dla I=60 zł, Px=5 zł, Py=10 zł przecięcia to X=12 i Y=6. Wzrost I do 90 zł przesuwa je do X=18 i Y=9, zachowując nachylenie −0,5. Jeśli zamiast tego przy I=60 zł spadnie Px do 3 zł, przecięcia to X=20 i Y=6, nachylenie −0,3. Koszyk (10;3) kosztuje wtedy 60 zł i staje się dostępny, choć wcześniej kosztował 80 zł."
         ]
       ],
       "case": [
@@ -453,6 +513,10 @@ const ECON_CONTENT = {
         [
           "I prawo Gossena",
           "Kolejne jednostki dobra mogą dawać coraz mniejsze przyrosty użyteczności. Malejąca dodatnia UK nadal zwiększa UC."
+        ],
+        [
+          "Dodatnia, zerowa i ujemna UK",
+          "Przykładowe UK kolejnych jednostek to 12, 8, 3, 0, −2. Przy UC(0)=0 użyteczność całkowita wynosi odpowiednio 12, 20, 23, 23, 21. Malejąca UK nie oznacza od razu malejącej UC: UC rośnie przy dodatniej UK, nie zmienia się przy zerowej, maleje przy ujemnej. W tym przykładzie maksimum UC osiągają 3 i 4 jednostki, jeśli nie ma dodatkowego kosztu zakupu."
         ]
       ],
       "case": [
@@ -479,6 +543,10 @@ const ECON_CONTENT = {
         [
           "Karta B",
           "UKx/Px=8,6,4,2,1; UKy/Py=8,6,4,2,1. Koszyk (3;3) kosztuje 18 zł. UCx=36, UCy=72, UC=108. Porównanie dostępnych koszyków potwierdza maksimum."
+        ],
+        [
+          "Dlaczego zachłanne UK/P może zawieść",
+          "Masz 4 zł. Dobro X kosztuje 3 zł i daje UC=7; dobro Y kosztuje 2 zł, a każda z dwóch dostępnych sztuk daje UK=4. Pierwsze X ma UK/P=7/3>4/2, ale jego zakup pozostawia 1 zł i UC=7. Dwie sztuki Y kosztują 4 zł i dają UC=8. Przy dobrach niepodzielnych porównuj dostępne koszyki zamiast bezwarunkowo wybierać najwyższy stosunek."
         ]
       ],
       "case": [
@@ -505,6 +573,10 @@ const ECON_CONTENT = {
         [
           "Optimum",
           "Najwyższa osiągalna krzywa. Dla gładkiego wewnętrznego optimum: KSS=Px/Py. W szczególnych preferencjach (np. doskonałe substytuty, komplementy, błogostan) styczność nie musi zachodzić."
+        ],
+        [
+          "Rozwiązania narożne i załamania",
+          "Przy doskonałych substytutach U=2X+Y, I=12, Px=3 i Py=2, użyteczność na złotówkę wynosi 2/3 dla X i 1/2 dla Y. Optimum to (4;0). Przy doskonałych komplementach U=min(X,Y), tym samym budżecie i cenach optimum spełnia X=Y=12/5=2,4. W pierwszym przypadku optimum jest narożne, w drugim na załamaniu krzywej; warunek gładkiej styczności nie wystarcza."
         ]
       ],
       "case": [
@@ -531,6 +603,10 @@ const ECON_CONTENT = {
         [
           "Odczyt A→B→C",
           "A to stare optimum, B optimum przy nowych cenach i skompensowanym dochodzie, C nowe optimum przy pierwotnym dochodzie. A→B substytucja, B→C dochód, A→C netto."
+        ],
+        [
+          "Hicks i Slutsky — różne punkty kompensacji",
+          "Dla U=XY, I=24, Px=2, Py=3 początkowy koszyk A=(6;4). Po wzroście Px do 8 koszyk C=(1,5;4). Kompensacja Hicksa zachowuje U(A)=24 i daje B=(3;8), zatem dla X efekt substytucyjny −3, dochodowy −1,5. Kompensacja Slutsky’ego pozwala kupić A po nowych cenach (dochód 60), optimum wynosi (3,75;10), więc efekty to −2,25 i −2,25. Oba podziały sumują się do −4,5, ale nie są identyczne."
         ]
       ],
       "case": [
@@ -561,6 +637,10 @@ const ECON_CONTENT = {
         [
           "Popyt rynkowy",
           "Przy każdej cenie dodawaj indywidualne ilości, nie ceny. Jeżeli indywidualna funkcja daje ilość ujemną, ogranicz ją do zera."
+        ],
+        [
+          "Warunek Giffena i próg sumowania popytu",
+          "Gdy cena dobra rośnie, skompensowany efekt substytucyjny nie zwiększa popytu na to dobro w standardowym modelu. Jeżeli efekt substytucyjny wynosi −3 szt., a dochodowy +2 szt., efekt netto to −1: dobro może być niższego rzędu, lecz nie Giffena. Gdy efekt dochodowy wynosi +5, efekt netto +2 wskazuje na zachowanie Giffena. Osobno: dla Q1=max(0,12−P) i Q2=max(0,8−2P) popyt rynkowy przy P=5 wynosi 7+0=7, nie 5; nie sumuj ujemnych ilości."
         ]
       ],
       "case": [

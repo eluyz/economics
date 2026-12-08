@@ -94,3 +94,6 @@ Kandydat: 207 odrębnych haseł PL/EN z definicjami i odnośnikami do wszystkich
 
 ## ECO-016 — rysowanie wykresów
 Sześć typów zadań (D, S, budżet, równowaga, GMP, przesunięcie D), klik/dotyk i dokładne pola współrzędnych, wzorzec dopiero po sprawdzeniu, niezależne testy równań. Nie nalicza mastery.
+
+## 2026-12-08 — ECO-005, pogłębienie 20 lekcji
+Kandydat: 20 autorskich sekcji z konkretnymi rachunkami i interpretacją; 91 sekcji core + 75 rozszerzeń = 166. Pokrycie wszystkich 20 tematów podstawowych, zachowanie identyfikatorów i dotychczasowych ścieżek. Test strukturalny i kontrola wybranych obliczeń; niezależny audyt źródłowy, wizualny i rozbudowa banku rodzin nadal otwarte.
