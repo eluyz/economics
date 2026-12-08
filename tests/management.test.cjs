@@ -6,12 +6,12 @@ const vm=require('node:vm');
 const root=path.join(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'management-content.js'),'utf8');
 const data=vm.runInNewContext(source+'\nMANAGEMENT_TOPICS');
-test('management content: seven modules, 66 unique lessons, 132 unique validated questions',()=>{
- assert.equal(data.length,66);
- assert.equal(new Set(data.map(t=>t.id)).size,66);
+test('management content: seven modules, 80 unique lessons, 250 unique validated questions',()=>{
+ assert.equal(data.length,80);
+ assert.equal(new Set(data.map(t=>t.id)).size,80);
  assert.equal(new Set(data.map(t=>t.group)).size,7);
- const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,132);assert.equal(new Set(qs.map(q=>q.id)).size,132);
- for(const t of data){for(const k of ['title','body','example','trap','source'])assert.ok(t[k].length>0,t.id);assert.equal(t.questions.length,2);for(const q of t.questions){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options.filter(x=>x===q.answer).length,1);assert.ok(q.prompt&&q.explanation)}}
+ const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,250);assert.equal(new Set(qs.map(q=>q.id)).size,250);
+ for(const t of data){for(const k of ['title','body','example','trap','source'])assert.ok(t[k].length>0,t.id);assert.ok(t.questions.length>=2);for(const q of t.questions){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options.filter(x=>x===q.answer).length,1);assert.ok(q.prompt&&q.explanation)}}
 });
 test('management scripts parse and separate storage',()=>{
  const ui=fs.readFileSync(path.join(root,'management.js'),'utf8');
@@ -21,16 +21,16 @@ test('management scripts parse and separate storage',()=>{
 });
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
- const cards=data.flatMap(t=>[...t.flashcards,...(t.legacyRecall?t.questions:[])]);
- assert.equal(cards.length,251);assert.equal(new Set(cards.map(c=>c.id)).size,251);
+ const cards=data.flatMap(t=>[...t.flashcards,...t.questions.slice(0,t.legacyRecall?2:0)]);
+ assert.equal(cards.length,307);assert.equal(new Set(cards.map(c=>c.id)).size,307);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,189);
+ assert.equal(data.flatMap(t=>t.sections).length,231);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
 test('new laboratory model syntax and keys',()=>{
  const labs=require('../management-labs.js');
- assert.equal(Object.keys(labs).length,9);
+ assert.equal(Object.keys(labs).length,15);
  for(const [id,l] of Object.entries(labs)){assert.ok(l.name&&l.title&&l.hint);const result=l.calc(l.fields.map(f=>f[1]));assert.ok(result.summary&&!result.error,id);assert.doesNotMatch(JSON.stringify(result),/NaN|Infinity/,id);}
 });
 test('scale and productivity: independent calculations and validation',()=>{
@@ -91,4 +91,81 @@ test('six period flow: stock balance, independent totals, zero capacity and inva
  assert.equal(total,184);assert.equal(sold,86);assert.equal(state.stock,3);
  assert.throws(()=>s.flowStep(state,20,15,'pull'));
  assert.deepEqual(s.flowStep({round:0,stock:0},0,0,'push'),{round:1,stock:0,production:0,sold:0,short:12,cost:60,need:12});
+});
+
+test('three difficulty groups and 101 open questions',()=>{
+ const qs=data.flatMap(t=>t.questions);
+ assert.equal(qs.filter(q=>!q.difficulty||q.difficulty==='easy').length,132);
+ assert.equal(qs.filter(q=>q.difficulty==='medium').length,63);
+ assert.equal(qs.filter(q=>q.difficulty==='hard').length,55);
+ assert.equal(data.length+7+data.flatMap(t=>t.extraOpen||[]).length,101);
+ for(const t of data)for(const x of t.extraOpen||[])assert.ok(x.length===2&&x.every(Boolean));
+});
+test('Order Flow: distinct denominators, empty production and invalid counts',()=>{
+ const l=require('../management-labs.js');
+ const r=l.ordermetrics.calc([12,10,9,4,5]);assert.match(r.summary,/75.00%; FPY 90.00%/);assert.equal(r.rows[2][1],'0.45 zam./os.-min');
+ assert.match(l.ordermetrics.calc([12,0,0,4,5]).summary,/nieokreślony/);
+ assert.ok(l.ordermetrics.calc([12,9,10,4,5]).error);
+});
+test('assignment: independently identified optimum, repeated person and baseline',()=>{
+ const l=require('../management-labs.js');
+ assert.match(l.assignment.calc([1,2,4,3,5]).summary,/Cykl 16 s; wydajność 225.00/);
+ assert.equal(l.assignment.calc([1,2,3,4,5]).rows[2][1],'16 s');
+ assert.ok(l.assignment.calc([1,1,2,3,4]).error);
+});
+test('order rules: priority, boundary and fallback',()=>{
+ const l=require('../management-labs.js');
+ assert.match(l.orderrules.calc([90,1,3,30,20]).summary,/R1/);
+ assert.match(l.orderrules.calc([90,4,1,30,20]).summary,/R2/);
+ assert.match(l.orderrules.calc([90,1,2,6,20]).summary,/R3/);
+ assert.match(l.orderrules.calc([20,1,2,7,20]).summary,/R4/);
+ assert.match(l.orderrules.calc([20,5,1,30,20]).summary,/R5/);
+});
+test('staffing: feasible capacity, all and none, budget error',()=>{
+ const l=require('../management-labs.js');
+ assert.match(l.staffing.calc([5,1,1,1,0,0]).summary,/3\/4/);
+ assert.match(l.staffing.calc([8,1,1,1,1,1]).summary,/4\/4/);
+ assert.match(l.staffing.calc([0,0,0,0,0,0]).summary,/0\/4/);
+ assert.ok(l.staffing.calc([1,1,0,0,0,0]).error);
+});
+test('motivation: H/M conjunction, need match, cap and cost',()=>{
+ const l=require('../management-labs.js');
+ assert.match(l.motivationcards.calc([6000,1,2,0,0,0]).summary,/2\/3; 8 pkt; koszt 5000/);
+ assert.match(l.motivationcards.calc([0,0,0,0,0,0]).summary,/0\/3; 0 pkt/);
+ assert.ok(l.motivationcards.calc([10000,2,0,0,0,0]).error);
+ assert.ok(l.motivationcards.calc([10000,1,0,1,1,0]).error);
+ assert.ok(l.motivationcards.calc([1000,1,0,0,0,0]).error);
+});
+test('control points: two floors, threshold and savings conditional',()=>{
+ const l=require('../management-labs.js');
+ const r=l.controlscore.calc([10000,1,1,0,0]);assert.match(r.summary,/12\/20 pkt, 1124 sprawnych/);
+ assert.equal(r.rows[3][1],'4 pkt');
+ assert.equal(l.controlscore.calc([10000,0,0,0,0]).rows[3][1],'0 pkt');
+ assert.equal(l.controlscore.calc([6250,1,1,0,0]).rows[3][1],'4 pkt');
+ assert.equal(l.controlscore.calc([6000,1,1,0,0]).rows[3][1],'2 pkt');
+ assert.equal(l.controlscore.calc([5000,1,1,0,0]).rows[3][1],'0 pkt');
+ assert.ok(l.controlscore.calc([4999,1,1,0,0]).error);
+});
+test('quarters: no negative indicators, liquidity, delayed cash and full feasible plan',()=>{
+ const s=require('../management-study.js');let q=s.quarterStart();
+ assert.ok(s.quarterStep(q,'E').error);
+ q=s.quarterStep(q,'A');assert.equal(q.cash,8);assert.equal(q.pending[3],3);
+ q=s.quarterStep(q,'B');assert.equal(q.cash,7);assert.equal(q.pending[3],4);
+ q=s.quarterStep(q,'C');assert.equal(q.incoming,4);assert.equal(q.cash,9);
+ for(const a of ['D','D','D','A','B','C','D','D','D']){q=s.quarterStep(q,a);assert.ok(!q.error)}
+ assert.deepEqual(q.metrics,[10,10,10]);assert.equal(q.success,true);assert.equal(q.cash,4);assert.ok(s.quarterStep(q,'F').error);
+ assert.ok(s.quarterStep({round:3,cash:2,metrics:[3,3,3],pending:{}},'D').error);
+ const m=s.quarterStep({round:3,cash:3,metrics:[3,3,3],pending:{}},'D');assert.equal(m.after,1);assert.equal(m.bonus,1);assert.equal(m.cash,2);
+});
+test('backup: strict known IDs, validation, no prototype injection and independent progress',()=>{
+ const s=require('../management-study.js'),qs=data.flatMap(t=>t.questions),cards=data.flatMap(t=>[...t.questions.slice(0,t.legacyRecall?2:0),...t.flashcards]);
+ const empty={read:{},answers:{},flash:{},srs:{},exams:[],lastLesson:null};
+ const copy={...empty,read:{org:true},lastLesson:'org',answers:{[qs[0].id]:{ok:1,wrong:0,lastCorrect:true}},flash:{[cards[0].id]:'known'},srs:{[cards[0].id]:{level:1,last:0,due:86400000}}};
+ assert.deepEqual(s.validateProgress(copy,data,qs,cards),copy);
+ assert.throws(()=>s.validateProgress({...copy,read:{unknown:true}},data,qs,cards));
+ assert.throws(()=>s.validateProgress({...copy,read:JSON.parse('{"__proto__":true}')},data,qs,cards));
+ assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
+ assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
+ const p=s.learningPlan(data,qs,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
+ assert.equal(p.due,307);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });

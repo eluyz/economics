@@ -103,3 +103,27 @@ Zakres sprawdzany na podstawie siedmiu modułów i dwóch rozdziałów o kulturz
 | 4.6–4.8 Reakcje, opór, zaufanie i etyka | culture-reactions, resistance | częściowe |
 
 Do dalszego audytu: dodatkowe typologie, szczegółowe klasyfikacje zaufania i etyki, pełna zgodność ćwiczeń z ich instrukcjami. Oryginalne instrukcje ćwiczeń nie były dostępne w tym etapie; modele praktyczne są samodzielnymi przykładami. Nie publikować identyfikatorów źródła ani oryginalnych materiałów.
+
+## Wersja 4.0 — audyt rozszerzony
+
+Odzyskano dostęp do archiwum 18 materiałów ćwiczeniowych. Sprawdzono instrukcje, metryki, zasady ograniczeń i punktacji, a następnie zbudowano niezależne przykłady. Nie rekonstruujemy oryginalnych kart, pełnych matryc ani kluczy oceny. W kontroli jakości stosujemy dwa zaokrąglenia w dół, zgodnie z opisanym algorytmem i przykładem; skrócona notacja w instrukcji jest niespójna z tą kolejnością. W planowaniu kwartalnym działania i dane startowe są autorskie, reguły kamieni milowych i rezerwy odpowiadają metodyce.
+
+| Obszar ćwiczeń | Lekcja | Laboratorium / symulacja | Status |
+|---|---|---|---|
+| Sprawność i skuteczność | order-metrics, functions, mintzberg-ten | ordermetrics, flow | główne metryki; brak fizycznej gry kartami |
+| Rozwój myśli | factory-assignment, rules-orders, taylor, weber | assignment, orderrules | metoda, autorskie dane; brak oryginalnych atutów i klucza biznesowego |
+| Planowanie | quarter-plan, planning, decision | quarter | kamienie milowe, efekty odroczone, rezerwa; autorskie działania |
+| Struktury | staffing-capacity, design-rules | staffing, structures | kompetencje i pojemność; uproszczona jedna tura, nie pełna gra czteroturowa |
+| Motywowanie | motivation-budget, needs, herzberg | motivationcards | H/M, P, Z, koszt i ograniczenia; uproszczony zestaw osób/kart |
+| Kontrolowanie | control-scoring, efficiency | controlscore | dwa zaokrąglenia, cele i premie, autorska fabryka |
+
+### Nowe obszary kultury
+
+- 3.5: orientacje organizacyjne Hofstedego (culture-hofstede-types).
+- 3.6 i 4.1: czynniki endogeniczne i egzogeniczne, przyczyny zmiany (culture-context).
+- 4.2: model trzech osi Zarębskiej (culture-change-axes).
+- 4.4–4.5: role uczestników i kompetencje lidera (culture-change-roles).
+- 4.7: diagnoza i metody pracy z oporem, ograniczenia etyczne (culture-opposition).
+- 4.8: warunki zaufania i etyka (culture-trust-ethics).
+
+Ocena: wszystkie siedem głównych obszarów i sześć ćwiczeń ma materiał, ale nie jest to potwierdzenie 100% szczegółowego pokrycia. Otwarte: dodatkowe subtelne klasyfikacje książkowe, pełne rozgrywki wieloturowe doboru kadry i motywowania, test użytkownika na rzeczywistym telefonie. Nie publikować źródeł prywatnych.
