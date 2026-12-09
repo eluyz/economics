@@ -7287,7 +7287,7 @@ const MANAGEMENT_TOPICS = [
       ],
       [
         "Model zaufania Sztompki i zastosowanie organizacyjne",
-        "Model rozróżnia dziedzictwo historyczne, kontekst strukturalny oraz wyposażenie podmiotowe (cechy i zasoby społeczne). Kontekst obejmuje stabilność norm, przewidywalność porządku, przejrzystość działania, podporządkowanie władzy regułom oraz egzekwowanie praw i obowiązków. W organizacji można poprawiać jasność zasad, dostęp do informacji, możliwość odwołania, konsekwencję decyzji i kompetencje społeczne. Nie można wymazać historii, ale można budować nowe doświadczenia współpracy."
+        "Model zaufania Piotra Sztompki rozróżnia dziedzictwo historyczne, kontekst strukturalny oraz wyposażenie podmiotowe (cechy i zasoby społeczne). Kontekst obejmuje stabilność norm, przewidywalność porządku, przejrzystość działania, podporządkowanie władzy regułom oraz egzekwowanie praw i obowiązków. W organizacji można poprawiać jasność zasad, dostęp do informacji, możliwość odwołania, konsekwencję decyzji i kompetencje społeczne. Nie można wymazać historii, ale można budować nowe doświadczenia współpracy."
       ],
       [
         "Zaufanie w obu kierunkach",
