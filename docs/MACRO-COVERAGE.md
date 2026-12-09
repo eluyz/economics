@@ -39,3 +39,6 @@ Każda lekcja: teoria, przykład, pułapka, termin angielski, pytanie otwarte z 
 5. Niezależny audyt merytoryczny, testy modeli, przegląd przeglądarkowy (320/375/1280 px, klawiatura), regresja mikro i zarządzania, kontrola zapisu postępów i zgodności z aktualnym sylabusem, gdy zostanie udostępniony.
 
 Stan: fundament 1.0, kandydat do przeglądu, nie gotowe wydanie. Brak kont i synchronizacji; osobna strona współdzieli styl, a nie silnik postępu. Bez merge i wdrożenia w ramach pierwszej implementacji.
+
+## MACRO-002
+Dodano 16 rodzin zadań liczbowych, 320 indeksów wariantów; nie są to 320 niezależnych metod. Sprawdzenie odpowiedzi przy tolerancji 0,005, brak mastery za obliczenia. Rozwiązanie odsłaniane na żądanie. Testy: integralność 18 nowych sekcji i wariantów. Test przeglądarkowy wcześniej zawiódł na nieaktualnym oczekiwaniu planszy kursu w przygotowaniu i nieobsługiwanej ścieżce macro.html; rozszerzono allowlistę i asercje, zachowując istniejące regresje. Pełny retest pozostaje bramką merge.
