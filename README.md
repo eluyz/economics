@@ -12,7 +12,7 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 ## Nauka
 
-- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
+- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia, Makroekonomia i Zarządzanie aktywne.
 - Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: 4 typy; rysowanie wykresów: 6 typów z punktami wprowadzanymi kliknięciem, dotykiem lub klawiaturą.
 - 29 laboratoriów mikroekonomii: 15 wcześniejszych i 14 dodatkowych modeli (użyteczność, elastyczność punktowa, sumowanie popytu, Engel, ścieżka dochodu, Giffen, subsydium, izokwanta, efekty zewnętrzne, handel, ryzyko, Cournot, symulator firmy, przesunięcia krzywych).
 - Karta B i generowane kolokwia 5 zadań / 10 pkt; centrum egzaminacyjne 5/10/20 zadań z filtrem działu, teorii/obliczeń i poprawą tematów błędów; osobne wyniki i wydruk pytań oraz klucza.
@@ -87,3 +87,7 @@ Mikroekonomia: 197 sekcji teorii, 90 rodzin zadań (20 nowych dla W1–W4), 31 l
 
 ## ECO-FINAL — uzupełnienie klasyfikacji kultury (2026-12-09)
 Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwartych, 18 laboratoriów, 5 symulacji i 7 schematów. Uzupełniono szczegółowe klasyfikacje książkowe, 7S, reakcje na zmianę i źródła oporu. Wcześniejsza liczba 271 sekcji była niezgodna z danymi. Mikroekonomia: 197 sekcji, 90 rodzin, 31 laboratoriów; karta B zweryfikowana w PR #16. [Mapa pokrycia](docs/MANAGEMENT-COVERAGE.md). Główne zagadnienia dostępnego zakresu opracowane; brak gwarancji kompletności egzaminacyjnej, pełnego niezależnego audytu i ręcznego odbioru na urządzeniu użytkownika. Nie zmieniano danych zapisu.
+
+## Makroekonomia — kurs podręcznikowy 1.0 (kandydat)
+
+18 działów, 54 krótkie lekcje z przykładami i pułapkami, 162 fiszki (3 na lekcję), 54 autorskie pytania ABCD z wyjaśnieniami, 54 pytania otwarte/obliczeniowe z odpowiedziami, 18 laboratoriów (6 z wykresami), wyszukiwarka PL/EN, ściąga i powtórki interwałowe. Osobna strona `macro.html` używa wspólnego `app.css` i osobnego klucza `economics-macro-v1`. Brak zmian w kluczach pozostałych przedmiotów. Zakres podręcznikowy, bez aktualnych materiałów egzaminacyjnych. [Mapa i plan rozwoju](docs/MACRO-COVERAGE.md). Nie deklarujemy kompletności egzaminacyjnej ani niezależnego audytu. Bez kont i synchronizacji.
