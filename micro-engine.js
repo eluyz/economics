@@ -24,7 +24,20 @@ const E=(function engine(){
  }};
  const tax=(b,d,t)=>{const p0=30,q0=60,buyer=p0+d*t/(b+d),seller=p0-b*t/(b+d),q=q0-b*d*t/(b+d);return {p0,q0,buyer,seller,q,buyerBurden:buyer-p0,sellerBurden:p0-seller,revenue:t*q}};
  const consumer=(I,px,py,newPx)=>{const A=[I/(2*px),I/(2*py)],u=A[0]*A[1],B=[Math.sqrt(u*py/newPx),Math.sqrt(u*newPx/py)],C=[I/(2*newPx),I/(2*py)],comp=newPx*B[0]+py*B[1];return {A,B,C,u,comp,sub:B[0]-A[0],income:C[0]-B[0],total:C[0]-A[0]}};
- return {eq,arc,optimum,parse,match,make,tax,consumer};
+ const mockExam=(level=1,seed=1)=>{
+  const f=(label,answer,options)=>({label,answer,options}), k=1+Math.abs(seed%7),m=level+1;
+  const dx=3+k,Y=40+5*k,loss1=2+k,loss2=loss1+m,loss3=loss2+m,loss4=loss3+m;
+  const pts=[[0,Y],[dx,Y-loss1],[2*dx,Y-loss1-loss2],[3*dx,Y-loss1-loss2-loss3],[4*dx,Y-loss1-loss2-loss3-loss4]];
+  const bound=pts[2][1],offset=[-2,0,2][Math.abs(seed%3)],y=bound+offset,cat=offset>0?"Nieosiągalne":offset===0?"Osiągalne i efektywne":"Osiągalne i nieefektywne";
+  const ppf={prompt:"GMP w tys. szt. (X;Y): "+pts.map((p,i)=>"ABCDE"[i]+" ("+p.join(";")+")").join(", ")+". Granica odcinkowa. Oceń koszt przejścia B → C oraz punkt ("+2*dx+";"+y+").",fields:[f("Koszt całego przejścia B → C (tys. Y)",loss2),f("Klasyfikacja punktu",cat,["Osiągalne i efektywne","Osiągalne i nieefektywne","Nieosiągalne"])],groups:[[0],[1]],steps:["Przyrost X="+dx+" tys., utrata Y="+loss2+" tys. Średni koszt jednostkowy="+loss2+"/"+dx+".","Maks. Y przy X="+2*dx+" to "+bound+"; wybrane Y="+y+". "+cat+"."]};
+  const e=make("equilibrium",level,seed+2),c=make("controls",level,seed+2),a=make("arc",level,seed+3),r=make("revenue",level,seed+3),i=make("income",level,seed+4),x=make("cross",level,seed+5);
+  const combine=(a,b)=>({prompt:a.prompt+" / "+b.prompt,fields:[...a.fields,...b.fields],groups:[a.fields.map((_,j)=>j),b.fields.map((_,j)=>a.fields.length+j)],steps:[...a.steps,...b.steps]});
+  const px=m+1,py=m+3,n=1+Math.abs(seed%5),I=n*(px+py),ratios=[10+k,8+k,6+k,4+k,2+k],X=ratios.map(v=>v*px),Z=ratios.map(v=>v*py);
+  const best=optimum(I,px,py,X,Z);if(best.length!==1||best[0].i!==n||best[0].j!==n)throw Error("Niejednoznaczne optimum próbne");
+  const o={prompt:"Dochód "+I+" zł, Px="+px+" zł, Py="+py+" zł. UKx kolejnych 5 szt.: "+X.join(", ")+"; UKy: "+Z.join(", ")+". Dobra niepodzielne, użyteczność addytywna. Wyznacz optymalny koszyk w zakresie tabeli.",fields:[f("Liczba X",n),f("Liczba Y",n)],groups:[[0,1],[0,1]],steps:["UK/P dla obu dóbr: "+ratios.join(", ")+". Wybierz po "+n+" szt. każdego dobra.","Wydatek: "+n+"·"+px+" + "+n+"·"+py+" = "+I+" zł. Porównanie dostępnych koszyków potwierdza jednoznaczne maksimum UC="+best[0].u+"."]};
+  return [ppf,combine(e,c),{...combine(a,r),prompt:a.prompt+" Użyj metody środkowej: E = [(Q₂−Q₁)/((Q₁+Q₂)/2)] / [(P₂−P₁)/((P₁+P₂)/2)]."},combine(i,x),o];
+ };
+ return {eq,arc,optimum,parse,match,make,tax,consumer,mockExam};
 })();
 
 if(typeof module!=="undefined")module.exports=E;
