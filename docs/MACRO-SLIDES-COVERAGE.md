@@ -27,3 +27,6 @@ P1: laboratoria klasycznego rynku pracy, funduszy, Cobb–Douglas, MV=PY, IS–L
 P2: pogłębić pozostałe lekcje, dochód permanentny i cykl życia, akcelerator, Mundell–Fleming.
 P3: warianty obliczeniowe i dynamiczne symulacje, następnie niezależne ABCD/otwarte.
 Bramka: CI i smoke, brak zmiany istniejących ID, brak danych uczelni/prowadzących. Zakres całego egzaminu nadal nieznany.
+
+## Implementacja laboratoriów
+Dodano 6 modeli: klasyczny rynek pracy, fundusze pożyczkowe, Cobb–Douglas, MV=PY z pionową AS, IS–LM z Lsa, ścieżka technologii Romera. Pozostają czteroćwiartkowe interaktywne wyprowadzenia IS/LM, porównywarka nurtów, obieg okrężny i dynamiczna ścieżka Solowa. Laboratoria mają własne hipotetyczne parametry.
