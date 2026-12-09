@@ -32,7 +32,7 @@ Powyższe publiczne źródła służą orientacji programowej; przykłady, pytan
 Każda lekcja: teoria, przykład, pułapka, termin angielski, pytanie otwarte z odpowiedzią i ABCD. Trzy fiszki na lekcję, z czego jedna oparta na pytaniu ABCD i jedna na pułapce. Nie są to 162 niezależne pojęcia. 18 laboratoriów to modele parametryczne; 6 ma wykresy. Dodatkowo 5 sytuacyjnych scenariuszy po 3 rundy (energia, recesja, dług, FX, trylemat); rundy nie tworzą modelu dynamicznego i wybory nie zmieniają kolejnych danych. Wszystkie przykłady liczbowe są hipotetyczne.
 
 ## Kolejne etapy
-1. Pogłębić 54 lekcje o rozbudowane wyprowadzenia, warunki i przypadki brzegowe. Uzupełnić paradoks oszczędzania, pieniądz i politykę nowoczesną, modele gospodarki otwartej Mundella–Fleminga, parytet stóp, długookresową teorię ilościową oraz model Solowa z technologią.
+1. Dodano 18 pogłębionych sekcji (po jednej na dział), m.in. paradoks oszczędzania, mnożnik budżetu zrównoważonego, ilościową teorię pieniądza, Mundella–Fleminga, parytet stóp i Solowa z technologią. Rozbudować pozostałe 36 lekcji o wyprowadzenia, warunki i przypadki brzegowe.
 2. Rozszerzyć bank o niezależne pytania, warianty obliczeniowe z kontrolą odpowiedzi, dodatkowe karty pojęciowe i testy egzaminacyjne bez natychmiastowego klucza.
 3. Rozwinąć scenariusze sytuacyjne w symulacje ze stanem gospodarki zależnym od decyzji i wielorundową ścieżką wskaźników.
 4. Przykłady z rzeczywistych, datowanych danych GUS/NBP/Eurostatu/FRED, z rozróżnieniem scenariusza od prognozy.
