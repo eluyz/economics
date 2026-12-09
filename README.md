@@ -98,3 +98,8 @@ Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwart
 
 ### MACRO-002 — rozwinięcie dydaktyczne
 Dodano 18 pogłębionych sekcji (po jednej na dział), 16 rodzin zadań liczbowych po 20 indeksów wariantów, automatyczną kontrolę wyniku i odsłaniane rozwiązania. Test smoke rozszerzono o rzeczywistą nawigację makro, widoki i zapis. Wyniki pełnej regresji wymagają potwierdzenia na aktualnym HEAD.
+
+## MACRO-003 — materiały tematyczne
+78 lekcji, 234 fiszki, 78 ABCD i 78 otwartych, 22 działy. 24 nowe lekcje na podstawie czterech prezentacji. [Mapa pokrycia i plan](docs/MACRO-SLIDES-COVERAGE.md). Dotychczasowe ID zachowane. Pierwsze pokrycie tematyczne; pełny audyt grafik i danych do wykonania.
+
+MACRO-003: dodatkowo 6 laboratoriów (24 łącznie) z wykresami, w tym model IS–LM z Lsa i model Romera.

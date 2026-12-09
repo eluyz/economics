@@ -268,5 +268,126 @@
     "Wyłącznie wczorajsza cena zamknięcia.",
     "Wyłącznie nominalna cena surowca w PLN.",
     "Droższa energia może podnieść CPI i koszty rolnictwa, ograniczyć produkcję, zmienić oczekiwania stóp i kurs. Kierunki FX i cen zależą od reakcji banków, ryzyka, podaży i popytu."
+  ],
+  [
+    "Wyłącznie swobodny import.",
+    "Brak roli państwa.",
+    "Ochrona rynku, wspieranie manufaktur i handlu; banki, giełdy i ubezpieczenia ułatwiały finansowanie. T1 3–4."
+  ],
+  [
+    "Stałe ceny w każdym okresie.",
+    "Wyłącznie wydatki państwa.",
+    "Smith: produktywność i wymiana; merkantylizm: kruszec, bilans handlowy i protekcjonizm."
+  ],
+  [
+    "Wyłącznie większa produktywność.",
+    "Stały pełny poziom zatrudnienia.",
+    "Redukcja wydatków jednej osoby ogranicza dochody innych; w warunkach sztywności spada produkcja i zatrudnienie."
+  ],
+  [
+    "Zawsze zerowy wpływ pieniądza krótkookresowo.",
+    "Brak znaczenia oczekiwań.",
+    "Keynes podkreśla preferencję płynności i zmienność popytu; Friedman stabilniejszą funkcję, dochód permanentny i znaczenie podaży pieniądza."
+  ],
+  [
+    "Każda polityka zawsze jest nieskuteczna.",
+    "Oczekiwania są wyłącznie wsteczne.",
+    "Adaptacyjne korygują prognozy w oparciu o błędy z przeszłości; racjonalne wykorzystują dostępne informacje i strukturę modelu."
+  ],
+  [
+    "Brak optymalizacji podmiotów.",
+    "Stały produkt potencjalny przy każdym szoku.",
+    "Zmienia wydajność czynników i optymalne decyzje produkcyjne, inwestycyjne i dotyczące pracy."
+  ],
+  [
+    "Zamrożenie oszczędności bez reakcji I.",
+    "Brak rynku kapitału.",
+    "Oszczędności muszą przekształcać się w planowane inwestycje, a ceny i stopy dostosowywać się."
+  ],
+  [
+    "Nie wpływa na mechanizm.",
+    "Automatycznie podwaja popyt.",
+    "Informacyjna, motywacyjna, alokacyjna."
+  ],
+  [
+    "Tylko wydatki publiczne.",
+    "Sam poziom cen.",
+    "W typowym modelu rosnącej podaży i malejącego popytu LS>LD; elastyczna płaca spada."
+  ],
+  [
+    "Brak wpływu technologii.",
+    "Zawsze rosnące efekty skali.",
+    "Y=√100·√25=50; MPL=0,5×50/25=1. Zmiana technologii: A_nowe/A_stare."
+  ],
+  [
+    "Spadek Y* z definicji.",
+    "Brak możliwości dostosowania.",
+    "Nadwyżka funduszy sprzyja spadkowi r, co zwiększa I i zmniejsza S w typowym modelu."
+  ],
+  [
+    "Spada zawsze o połowę.",
+    "Jest równy nominalnemu PKB niezależnie od P.",
+    "Klasyczny: P rośnie przy stałym Y*. Keynesowski przy stałych cenach i wolnych mocach: Y rośnie."
+  ],
+  [
+    "Y jest stały dla każdej r.",
+    "IS przedstawia rynek pieniądza.",
+    "Y=C+I=Cₐ+kskY+Iₐ−wᵢr; przenieś kskY i podziel przez 1−ksk."
+  ],
+  [
+    "Zawsze równowaga rynku dóbr.",
+    "Wyłącznie niedobór pieniądza.",
+    "Wyższe G przesuwa IS w prawo; wyższe t przy typowych dodatnich dochodach ogranicza popyt i zwiększa stromość."
+  ],
+  [
+    "Zawsze równa się inflacji.",
+    "Nie zmienia się.",
+    "Transakcyjny: płatności; ostrożnościowy: nieprzewidziane wydatki; spekulacyjny: wybór gotówki względem aktywów."
+  ],
+  [
+    "Sam wzrost Y.",
+    "Sam wzrost r.",
+    "r=(50+20−40)/10=3."
+  ],
+  [
+    "Zawsze nadwyżkę podaży dóbr.",
+    "Zawsze równowagę obu rynków.",
+    "Nadwyżka podaży dóbr i nadwyżka popytu na pieniądz."
+  ],
+  [
+    "Dowolny układ bez wpływu nachyleń.",
+    "Wyłącznie pionowa IS i pionowa LM.",
+    "LM w górę/lewo, r rośnie, Y spada w standardowym przypadku."
+  ],
+  [
+    "Stopę oszczędności.",
+    "Stopę amortyzacji.",
+    "k to kapitał na pracownika, y to produkt na pracownika; przy danej technologii większe k zwykle podnosi y."
+  ],
+  [
+    "δK+nY.",
+    "sK niezależnie od n.",
+    "Netto 40; amortyzacja 80; brutto 120."
+  ],
+  [
+    "Niższe k* zawsze.",
+    "Brak jakiegokolwiek wpływu na poziom.",
+    "Inwestycje przewyższają amortyzację i wyposażanie nowych pracowników, więc k rośnie."
+  ],
+  [
+    "Wyłącznie wzrost zatrudnienia.",
+    "Wskaźnik CPI.",
+    "3−1,2−0,7=1,1%."
+  ],
+  [
+    "Zawsze identyczny poziom A.",
+    "Brak okresu przejściowego.",
+    "Wyższa efektywność podnosi produkcję przy tych samych zasobach."
+  ],
+  [
+    "Wyłącznie poziom cen.",
+    "Zawsze n niezależnie od badań.",
+    "Romer modeluje źródło postępu technicznego; w podstawowym Solowie technologia jest egzogeniczna."
   ]
-]; if(typeof module==='object'&&module.exports)module.exports=data;else root.MACRO_PRACTICE=data;})(typeof globalThis==='object'?globalThis:this);
+];
+if(typeof module==="object"&&module.exports)module.exports=data;else root.MACRO_PRACTICE=data;})(typeof globalThis==="object"?globalThis:this);
