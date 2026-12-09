@@ -5422,6 +5422,32 @@ const MANAGEMENT_TOPICS = [
           "Poziom aspiracji"
         ],
         "explanation": "Rytuały należą do obserwowalnych przejawów kultury."
+      },
+      {
+        "id": "culture-audit-perspective",
+        "prompt": "Badacz obserwuje rytuały i interpretuje znaczenia nadawane im przez pracowników. Które podejście najlepiej opisuje tę metodę?",
+        "answer": "Interpretatywno-symboliczne",
+        "options": [
+          "Interpretatywno-symboliczne",
+          "Funkcjonalistyczne oparte wyłącznie na pomiarze",
+          "Krytyczne skoncentrowane na dominacji",
+          "Analiza kosztów i korzyści"
+        ],
+        "explanation": "Podejście interpretatywne bada znaczenia tworzone przez uczestników.",
+        "difficulty": "medium"
+      },
+      {
+        "id": "culture-audit-variable",
+        "prompt": "Porównanie wpływu odmiennych kultur społecznych na praktyki przedsiębiorstw odpowiada ujęciu kultury jako:",
+        "answer": "Zmiennej niezależnej",
+        "options": [
+          "Zmiennej niezależnej",
+          "Zmiennej zależnej",
+          "Metafory rdzennej",
+          "Artefaktu fizycznego"
+        ],
+        "explanation": "W tym ujęciu kultura otoczenia jest czynnikiem objaśniającym różnice między organizacjami.",
+        "difficulty": "hard"
       }
     ],
     "sections": [
@@ -5470,14 +5496,20 @@ const MANAGEMENT_TOPICS = [
       "Zastosuj model Scheina do reakcji na błąd.",
       "Widoczna reakcja lidera, deklarowana wartość uczenia się, głębokie przekonanie o dopuszczalności błędu."
     ],
-    "legacyRecall": true
+    "legacyRecall": true,
+    "extraOpen": [
+      [
+        "Porównaj trzy ujęcia kultury: zmienna niezależna, zależna i metafora.",
+        "Niezależna: otoczenie kulturowe pomaga wyjaśnić zachowania organizacji. Zależna: badamy kulturę kształtowaną wewnątrz. Metafora: organizacja jest systemem znaczeń współtworzonych przez ludzi."
+      ]
+    ]
   },
   {
     "id": "hofstede",
     "group": "W7",
     "groupTitle": "Kultura organizacyjna i zmiana",
     "title": "Hofstede i funkcje kultury",
-    "body": "Poziomy programowania: natura ludzka (uniwersalna, dziedziczona), kultura (grupowa, nabyta), osobowość (indywidualna, dziedziczona i nabyta). Wymiary kultury: dystans władzy, indywidualizm–kolektywizm, męskość–kobiecość, unikanie niepewności, orientacja długoterminowa, pobłażliwość–powściągliwość. Funkcje kultury: integracyjna, adaptacyjna, tożsamościowa, poznawcza, motywacyjna, regulacyjna.",
+    "body": "Poziomy programowania: natura ludzka (uniwersalna, dziedziczona), kultura (grupowa, nabyta), osobowość (indywidualna, dziedziczona i nabyta). Wymiary kultury: dystans władzy, indywidualizm–kolektywizm, męskość–kobiecość, unikanie niepewności, orientacja długoterminowa, pobłażliwość–powściągliwość. Funkcje kultury: integracyjna, adaptacyjna, tożsamościowa, poznawcza, motywacyjna, regulacyjna. W ujęciu omawianym w książce orientacja krótkoterminowa podkreśla bieżące zobowiązania społeczne, zachowanie twarzy i stabilizację. Długoterminowa sprzyja wytrwałości, oszczędności i inwestowaniu z myślą o przyszłych korzyściach. Przykład: decyzja o szkoleniu mimo chwilowego spadku wydajności może ilustrować długoterminową orientację. To tendencje modelowe, nie reguły dla każdej osoby.",
     "example": "Wysoki dystans władzy oznacza większą akceptację nierówności władzy w badanej kulturze.",
     "trap": "Wymiary kultury narodowej nie służą do automatycznego oceniania konkretnej osoby.",
     "source": "W7, s. 3–5; książka, rozdz. 3",
@@ -5505,6 +5537,19 @@ const MANAGEMENT_TOPICS = [
           "Kontrolna wstępna"
         ],
         "explanation": "Integracja dotyczy budowania wspólnoty wewnętrznej."
+      },
+      {
+        "id": "hofstede-audit-time",
+        "prompt": "Które zachowanie najlepiej ilustruje orientację długoterminową Hofstedego?",
+        "answer": "Inwestowanie w kompetencje mimo odroczonych korzyści",
+        "options": [
+          "Inwestowanie w kompetencje mimo odroczonych korzyści",
+          "Nacisk na zachowanie twarzy w bieżącym sporze",
+          "Preferowanie natychmiastowych nagród",
+          "Ochrona statusu niezależnie od przyszłego wyniku"
+        ],
+        "explanation": "Wytrwałość i odroczone rezultaty są cechami orientacji długoterminowej.",
+        "difficulty": "medium"
       }
     ],
     "sections": [
@@ -5523,6 +5568,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Interpretacja pięciu wymiarów omawianych w książce",
         "Duży dystans władzy oznacza większą akceptację nierówności wpływu; mały — większe oczekiwanie konsultacji i ograniczeń władzy. Indywidualizm akcentuje cele jednostki, kolektywizm więzi i zobowiązania grupowe. Męskość–kobiecość opisuje nacisk na rywalizację i osiągnięcia albo współpracę i jakość życia, nie płeć pracownika. Silne unikanie niepewności odpowiada niższej tolerancji niejednoznaczności. Orientacja długoterminowa akcentuje wytrwałość, oszczędność i przyszłe rezultaty. Szósty wymiar, pobłażliwość–powściągliwość, to rozszerzenie modelu."
+      ],
+      [
+        "Orientacja krótko- i długoterminowa",
+        "W ujęciu omawianym w książce orientacja krótkoterminowa podkreśla bieżące zobowiązania społeczne, zachowanie twarzy i stabilizację. Długoterminowa sprzyja wytrwałości, oszczędności i inwestowaniu z myślą o przyszłych korzyściach. Przykład: decyzja o szkoleniu mimo chwilowego spadku wydajności może ilustrować długoterminową orientację. To tendencje modelowe, nie reguły dla każdej osoby."
       ]
     ],
     "flashcards": [
@@ -5549,6 +5598,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Unikanie niepewności a tolerancja niepewności",
         "answer": "Silne unikanie odpowiada niższej tolerancji niejednoznaczności.",
         "explanation": "Szczegóły i przykład znajdują się w lekcji."
+      },
+      {
+        "id": "hofstede-audit-time-f",
+        "prompt": "Orientacja krótkoterminowa",
+        "answer": "Bieżące zobowiązania społeczne, zachowanie twarzy i stabilizacja.",
+        "explanation": "Szczegóły w lekcji."
       }
     ],
     "open": [
@@ -5590,6 +5645,19 @@ const MANAGEMENT_TOPICS = [
           "Brak subkultur z definicji"
         ],
         "explanation": "Siła opisuje upowszechnienie wzorców, nie ich wartość."
+      },
+      {
+        "id": "profiles-audit-strength",
+        "prompt": "Wszyscy podzielają normy, lecz odrzucają informacje podważające dawną strategię. Co wynika z tej obserwacji?",
+        "answer": "Silna kultura może ograniczać adaptację",
+        "options": [
+          "Silna kultura może ograniczać adaptację",
+          "Silna kultura gwarantuje prawidłowe decyzje",
+          "Kultura jest słaba, ponieważ występuje ryzyko",
+          "Organizacja nie ma wspólnych wartości"
+        ],
+        "explanation": "Siła kultury i jej dopasowanie do otoczenia to odrębne cechy.",
+        "difficulty": "medium"
       }
     ],
     "sections": [
@@ -5641,7 +5709,7 @@ const MANAGEMENT_TOPICS = [
     "group": "W7",
     "groupTitle": "Kultura organizacyjna i zmiana",
     "title": "Zmiana kultury i opór",
-    "body": "Zmiana może być reaktywna lub proaktywna, ewolucyjna lub radykalna. Trzy etapy: rozmrożenie (przygotowanie), wdrożenie, zamrożenie (utrwalenie). Korekta kursu Czerskiej: strategia, kultura pożądana, diagnoza aktualnej, luka, projekt, interwencja, kontrola. Opór może być racjonalny, emocjonalny lub polityczny; pomaga komunikacja, uczestnictwo, szkolenie i wsparcie. Lider powinien działać zgodnie z deklarowanymi wartościami. Zmiana reaktywna odpowiada na zdarzenia, proaktywna je uprzedza. Ewolucyjna przebiega stopniowo, radykalna wprowadza głęboką zmianę. Model Lewina opisuje przygotowanie, wdrożenie i utrwalenie; model korekty kursu akcentuje diagnozę luki kulturowej. Opór może sygnalizować realny problem. Czerska rozróżnia zmiany kontaktów z otoczeniem (klienci, partnerzy, reguły), działań wewnętrznych (koordynacja, komunikacja, relacje, rozwiązywanie problemów) oraz kultury jednostek (integracja, lojalność, miejsce pracy w hierarchii wartości). Zmiana dotyczy wzorców i ich znaczenia, nie tylko wyglądu organizacji.",
+    "body": "Zmiana może być reaktywna lub proaktywna, ewolucyjna lub radykalna. Trzy etapy: rozmrożenie (przygotowanie), wdrożenie, zamrożenie (utrwalenie). Korekta kursu Czerskiej: strategia, kultura pożądana, diagnoza aktualnej, luka, projekt, interwencja, kontrola. Opór może być racjonalny, emocjonalny lub polityczny; pomaga komunikacja, uczestnictwo, szkolenie i wsparcie. Lider powinien działać zgodnie z deklarowanymi wartościami. Zmiana reaktywna odpowiada na zdarzenia, proaktywna je uprzedza. Ewolucyjna przebiega stopniowo, radykalna wprowadza głęboką zmianę. Model Lewina opisuje przygotowanie, wdrożenie i utrwalenie; model korekty kursu akcentuje diagnozę luki kulturowej. Opór może sygnalizować realny problem. Czerska rozróżnia zmiany kontaktów z otoczeniem (klienci, partnerzy, reguły), działań wewnętrznych (koordynacja, komunikacja, relacje, rozwiązywanie problemów) oraz kultury jednostek (integracja, lojalność, miejsce pracy w hierarchii wartości). Zmiana dotyczy wzorców i ich znaczenia, nie tylko wyglądu organizacji. Przyczyna: dobrowolna (dostrzeżona szansa) lub przymusowa (konieczność reakcji). Tempo i skala: ewolucyjna albo radykalna. Relacja do otoczenia: reaktywna po zdarzeniu albo proaktywna przed nim. Poziom innowacyjności: regresywna (cofnięcie rozwiązań), adaptacyjna (dostosowanie) lub innowacyjna (nowe rozwiązanie). Jedna zmiana może należeć do kilku kategorii naraz, np. dobrowolna, ewolucyjna, proaktywna i innowacyjna.",
     "example": "Przed automatyzacją procesu zespół poznaje cel, testuje narzędzie, otrzymuje szkolenie, a nowy sposób pracy utrwala dokumentacją i praktyką.",
     "trap": "Zamrożenie nie oznacza zakazu dalszych zmian. Krytyka może ujawniać realne wady projektu.",
     "source": "W7; książka, rozdz. 4; opracowanie, s. 30–32",
@@ -5669,6 +5737,19 @@ const MANAGEMENT_TOPICS = [
           "Brak oporu"
         ],
         "explanation": "Utrata statusu i wpływu jest typowym źródłem oporu politycznego."
+      },
+      {
+        "id": "change-audit-proactive",
+        "prompt": "Firma zmienia model obsługi przed przewidywanym wejściem konkurenta, choć sprzedaż jeszcze nie spadła. Jest to zmiana:",
+        "answer": "Proaktywna",
+        "options": [
+          "Proaktywna",
+          "Reaktywna",
+          "Z definicji przymusowa",
+          "Z definicji radykalna"
+        ],
+        "explanation": "Proaktywność odnosi się do wyprzedzania zmian otoczenia; nie przesądza o skali ani dobrowolności.",
+        "difficulty": "medium"
       }
     ],
     "sections": [
@@ -5687,6 +5768,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Granice świadomej zmiany i skutki niedopasowania",
         "Spór dotyczy tego, czy kulturą da się bezpośrednio zarządzać. Podejście korekty kursu dopuszcza zmianę stopniową, silniej oddziałującą na praktyki i artefakty niż na nieświadome założenia. W ujęciu Scheina niedopasowanie kultury do nowych warunków może utrudniać strategię, połączenia i alianse, zmianę technologii lub struktury, komunikację, socjalizację, współpracę grup i sprawność pracy. Dlatego nie należy mylić wymiany symboli z trwałą zmianą wartości."
+      ],
+      [
+        "Cztery kryteria klasyfikacji zmian",
+        "Przyczyna: dobrowolna (dostrzeżona szansa) lub przymusowa (konieczność reakcji). Tempo i skala: ewolucyjna albo radykalna. Relacja do otoczenia: reaktywna po zdarzeniu albo proaktywna przed nim. Poziom innowacyjności: regresywna (cofnięcie rozwiązań), adaptacyjna (dostosowanie) lub innowacyjna (nowe rozwiązanie). Jedna zmiana może należeć do kilku kategorii naraz, np. dobrowolna, ewolucyjna, proaktywna i innowacyjna."
       ]
     ],
     "flashcards": [
@@ -5701,6 +5786,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Zmiana ewolucyjna",
         "answer": "Stopniowe przekształcenie wzorców i działań.",
         "explanation": ""
+      },
+      {
+        "id": "change-audit-types-f",
+        "prompt": "Cztery kryteria klasyfikacji zmian",
+        "answer": "Przyczyna, tempo i skala, relacja do otoczenia, poziom innowacyjności.",
+        "explanation": "Szczegóły w lekcji."
       }
     ],
     "open": [
@@ -5788,6 +5879,19 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie klasyczne"
         ],
         "explanation": "Perspektywa krytyczna analizuje relacje władzy."
+      },
+      {
+        "id": "culture-symbols-audit-norm",
+        "prompt": "Firma uważa uczciwość za ważną i wymaga zgłaszania konfliktów interesów. Czym jest sam wymóg zgłoszenia?",
+        "answer": "Normą",
+        "options": [
+          "Normą",
+          "Wartością",
+          "Archetypem",
+          "Postawą"
+        ],
+        "explanation": "Wartość określa, co cenimy; norma przekłada to na oczekiwane zachowanie.",
+        "difficulty": "medium"
       }
     ],
     "legacyRecall": false
@@ -5885,6 +5989,19 @@ const MANAGEMENT_TOPICS = [
           "Osoby"
         ],
         "explanation": "Zeus reprezentuje kulturę władzy."
+      },
+      {
+        "id": "typologies-audit-pragmatic",
+        "prompt": "Zespół ekspertów dobiera sposób działania do problemu, a nie do szczegółowej instrukcji. Który biegun typologii biurokratyczna–pragmatyczna ilustruje?",
+        "answer": "Pragmatyczny",
+        "options": [
+          "Pragmatyczny",
+          "Biurokratyczny",
+          "Introwertyczny",
+          "Silny"
+        ],
+        "explanation": "Pragmatyzm dotyczy elastyczności reguł i skuteczności, nie siły kultury czy otwartości na ludzi.",
+        "difficulty": "medium"
       }
     ],
     "legacyRecall": false
@@ -6059,6 +6176,19 @@ const MANAGEMENT_TOPICS = [
           "Zamrożenie struktury"
         ],
         "explanation": "Ewolucja wprowadza stopniowe zmiany."
+      },
+      {
+        "id": "change-course-audit-intervention",
+        "prompt": "W korekcie kursu Czerskiej diagnoza i projekt są gotowe. Zespół uzyskuje akceptację, zabezpiecza zasoby i wdraża działania. Jaki to etap?",
+        "answer": "Interwencja",
+        "options": [
+          "Interwencja",
+          "Diagnoza aktualnej kultury",
+          "Ustalenie luki",
+          "Kontrola po wdrożeniu"
+        ],
+        "explanation": "Interwencja obejmuje przygotowanie warunków i wdrożenie projektu.",
+        "difficulty": "hard"
       }
     ],
     "legacyRecall": false
@@ -6215,6 +6345,19 @@ const MANAGEMENT_TOPICS = [
           "Taylora"
         ],
         "explanation": "Hatch pokazuje powiązania i procesy między składnikami."
+      },
+      {
+        "id": "culture-hatch-audit-levels",
+        "prompt": "Która kolejność od najbardziej dostępnej obserwacji do najgłębszego poziomu odpowiada modelowi Scheina?",
+        "answer": "Artefakty → wartości i przekonania → podstawowe założenia",
+        "options": [
+          "Artefakty → wartości i przekonania → podstawowe założenia",
+          "Wartości → artefakty → podstawowe założenia",
+          "Podstawowe założenia → artefakty → wartości",
+          "Artefakty → podstawowe założenia → wartości"
+        ],
+        "explanation": "Artefakty są widoczne; podstawowe założenia bywają nieuświadomione.",
+        "difficulty": "medium"
       }
     ],
     "open": [
@@ -6298,6 +6441,19 @@ const MANAGEMENT_TOPICS = [
           "Wyłącznie socjalizację"
         ],
         "explanation": "Adaptacja wiąże kulturę z otoczeniem."
+      },
+      {
+        "id": "culture-functions-audit-awareness",
+        "prompt": "Zespół zauważa, że jego własne normy nie są uniwersalne, i zmienia sposób współpracy z partnerem. Co najbardziej sprzyja temu według Sikorskiego?",
+        "answer": "Wysoka świadomość wzorców kulturowych",
+        "options": [
+          "Wysoka świadomość wzorców kulturowych",
+          "Niska świadomość wzorców",
+          "Hermetyczność grupy",
+          "Bezkrytyczne stosowanie stereotypów"
+        ],
+        "explanation": "Świadomość ułatwia zdystansowanie się od własnych interpretacji i adaptację.",
+        "difficulty": "hard"
       }
     ],
     "open": [
@@ -6383,13 +6539,32 @@ const MANAGEMENT_TOPICS = [
           "Rynek"
         ],
         "explanation": "Hierarchia opiera się na przewidywalności i regułach."
+      },
+      {
+        "id": "culture-competing-audit-axes",
+        "prompt": "Organizacja ceni szybkie eksperymenty, ale głównym kryterium sukcesu jest wynik na tle konkurencji. Która kombinacja opisuje typ rynku, a nie adhokrację?",
+        "answer": "Orientacja zewnętrzna i stabilność/kontrola",
+        "options": [
+          "Orientacja zewnętrzna i stabilność/kontrola",
+          "Orientacja zewnętrzna i elastyczność",
+          "Orientacja wewnętrzna i stabilność/kontrola",
+          "Orientacja wewnętrzna i elastyczność"
+        ],
+        "explanation": "W modelu Cameron–Quinn oba typy są zorientowane zewnętrznie, ale rynek kładzie nacisk na stabilność i kontrolę.",
+        "difficulty": "hard"
       }
     ],
     "open": [
       "Porównaj cztery typy Camerona i Quinna.",
       "Klan — ludzie; adhokracja — innowacje; hierarchia — reguły; rynek — wyniki i konkurencja."
     ],
-    "legacyRecall": false
+    "legacyRecall": false,
+    "extraOpen": [
+      [
+        "Odtwórz macierz Cameron–Quinn i podaj kryterium sukcesu każdego typu.",
+        "Wewnętrzna/elastyczna: klan, rozwój ludzi. Zewnętrzna/elastyczna: adhokracja, innowacja. Wewnętrzna/stabilna: hierarchia, niezawodność. Zewnętrzna/stabilna: rynek, wynik i konkurencyjność."
+      ]
+    ]
   },
   {
     "id": "culture-trompenaars",
@@ -6462,6 +6637,19 @@ const MANAGEMENT_TOPICS = [
           "Inkubator"
         ],
         "explanation": "Zespoły skupiają się na celu."
+      },
+      {
+        "id": "culture-trompenaars-audit-incubator",
+        "prompt": "Samodzielny rozwój twórczy specjalistów jest celem, a wpływ wynika z inspiracji i kompetencji. Który typ Trompenaarsa i Hampden-Turnera?",
+        "answer": "Inkubator",
+        "options": [
+          "Inkubator",
+          "Pocisk sterowany",
+          "Wieża Eiffla",
+          "Rodzina"
+        ],
+        "explanation": "Inkubator łączy egalitaryzm i orientację na osobę; pocisk jest egalitarny, ale zadaniowy.",
+        "difficulty": "hard"
       }
     ],
     "open": [
@@ -6541,6 +6729,19 @@ const MANAGEMENT_TOPICS = [
           "Rywalizację"
         ],
         "explanation": "Takie są dwa wymiary dominacji w modelu."
+      },
+      {
+        "id": "culture-sikorski-audit-adapt",
+        "prompt": "Po połączeniu działów pracownicy bez konfliktu uzgadniają jednolite standardy dla wspólnego celu. Który typ relacji najtrafniej opisuje dążenie do wspólnych wzorców?",
+        "answer": "Adaptacja",
+        "options": [
+          "Adaptacja",
+          "Współdziałanie zachowujące różnice",
+          "Rywalizacja",
+          "Dominacja"
+        ],
+        "explanation": "Adaptacja łączy nieantagonistyczne relacje z dążeniem do wspólnych zasad; współdziałanie akceptuje trwałą różnorodność.",
+        "difficulty": "hard"
       }
     ],
     "open": [
@@ -6630,13 +6831,32 @@ const MANAGEMENT_TOPICS = [
           "Kontrola"
         ],
         "explanation": "Harmonia akcentuje ludzi i współpracę."
+      },
+      {
+        "id": "culture-peters-deal-audit-risk",
+        "prompt": "W branży duże nakłady są ryzykowne, a o powodzeniu projektu wiadomo dopiero po kilku latach. Jaki typ Deala i Kennedy’ego?",
+        "answer": "Bet-your-company (zrównoważona w terminologii lekcji)",
+        "options": [
+          "Bet-your-company (zrównoważona w terminologii lekcji)",
+          "Tough-guy/macho (indywidualiści)",
+          "Work hard/play hard",
+          "Process (rutyniarze)"
+        ],
+        "explanation": "Duże ryzyko i powolne sprzężenie zwrotne wyznaczają typ bet-your-company.",
+        "difficulty": "hard"
       }
     ],
     "open": [
       "Porównaj kryteria Petersa i Deal–Kennedy.",
       "Peters: orientacja i podejście jakościowe/ilościowe; Deal–Kennedy: ryzyko i tempo feedbacku."
     ],
-    "legacyRecall": false
+    "legacyRecall": false,
+    "extraOpen": [
+      [
+        "Porównaj cztery typy Deala i Kennedy’ego na podstawie ryzyka i szybkości informacji zwrotnej.",
+        "Duże ryzyko/szybki feedback: tough-guy; małe/szybki: work hard/play hard; duże/wolny: bet-your-company; małe/wolny: process. Polskie nazwy mogą być mylące; najważniejsze są osie."
+      ]
+    ]
   },
   {
     "id": "culture-three-axis",
@@ -6719,13 +6939,32 @@ const MANAGEMENT_TOPICS = [
           "Indywidualne korzyści"
         ],
         "explanation": "Te trzy wartości definiują ten typ."
+      },
+      {
+        "id": "culture-three-axis-audit-teams",
+        "prompt": "W typologii Sułkowskiego pracownicy działają zespołowo, akceptują niepewność, lecz kierunek zmian ustala centralna władza. Który typ?",
+        "answer": "Prężne zespoły",
+        "options": [
+          "Prężne zespoły",
+          "Dynamiczna wspólnota",
+          "Stabilizator",
+          "Śmiałkowie"
+        ],
+        "explanation": "Kolektywizm, hierarchia i wysoka tolerancja niepewności odpowiadają prężnym zespołom.",
+        "difficulty": "hard"
       }
     ],
     "open": [
       "Wymień osiem typów i wyjaśnij osie.",
       "Cztery typy indywidualistyczne i cztery kolektywistyczne, połączenia hierarchii/równości i tolerancji niepewności."
     ],
-    "legacyRecall": false
+    "legacyRecall": false,
+    "extraOpen": [
+      [
+        "Jak z trzech dwuwartościowych osi powstaje osiem kultur Sułkowskiego? Podaj dwa przykłady różniące się hierarchią.",
+        "2×2×2=8; np. prężne zespoły: kolektywizm, hierarchia, wysoka tolerancja niepewności; dynamiczna wspólnota: kolektywizm, równość, wysoka tolerancja."
+      ]
+    ]
   },
   {
     "id": "culture-change-models",
@@ -6804,13 +7043,32 @@ const MANAGEMENT_TOPICS = [
           "Pomiar kosztu skali"
         ],
         "explanation": "Najpierw rozpoznaje się rozbieżność."
+      },
+      {
+        "id": "culture-change-models-audit-7s",
+        "prompt": "W standardowym 7S firma zmienia strategię, ale zaniedbuje kompetencje pracowników. Który element wymaga bezpośrednio uzupełnienia?",
+        "answer": "Skills",
+        "options": [
+          "Skills",
+          "Structure",
+          "Shared values",
+          "Systems"
+        ],
+        "explanation": "Skills oznacza umiejętności; staff oznacza ludzi, a systems procesy i systemy.",
+        "difficulty": "medium"
       }
     ],
     "open": [
       "Porównaj modele Lewina, Dyera i Kilmanna.",
       "Lewin — trzy etapy, Dyer — cykl konfliktu i stabilizacji, Kilmann — normy i luka."
     ],
-    "legacyRecall": false
+    "legacyRecall": false,
+    "extraOpen": [
+      [
+        "Wymień siedem elementów standardowego 7S i wyjaśnij, dlaczego sama zmiana strategii nie wystarcza.",
+        "Strategy, structure, systems, shared values, style, staff, skills. Elementy powinny być spójne, np. strategia innowacji wymaga kompetencji, odpowiednich nagród i stylu kierowania."
+      ]
+    ]
   },
   {
     "id": "culture-life-tools",
@@ -6974,6 +7232,19 @@ const MANAGEMENT_TOPICS = [
           "Adaptacja z definicji"
         ],
         "explanation": "Brak działania jest formą oporu biernego."
+      },
+      {
+        "id": "culture-reactions-audit-locus",
+        "prompt": "Pracownik uważa, że własne działania mogą wpłynąć na wynik wdrożenia. Co opisuje takie przekonanie?",
+        "answer": "Wewnętrzne umiejscowienie kontroli",
+        "options": [
+          "Wewnętrzne umiejscowienie kontroli",
+          "Zewnętrzne umiejscowienie kontroli",
+          "Zewnętrzną motywację w każdym przypadku",
+          "Konformizm z definicji"
+        ],
+        "explanation": "Umiejscowienie kontroli dotyczy postrzeganego wpływu własnego działania, nie automatycznej akceptacji zmian.",
+        "difficulty": "medium"
       }
     ],
     "open": [
@@ -7134,6 +7405,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Wariant 110 u Zarębskiej",
         "answer": "Grupowy innowator — przełamywanie oporów.",
         "explanation": ""
+      },
+      {
+        "id": "culture-change-axes-audit-110-f",
+        "prompt": "Zarębska: X=1, Y=1, Z=0",
+        "answer": "Grupowy innowator; rozwijać bezpieczeństwo socjalne i ograniczać przyczyny oporu.",
+        "explanation": "Szczegóły w lekcji."
       }
     ],
     "questions": [
@@ -7161,6 +7438,19 @@ const MANAGEMENT_TOPICS = [
           "Zwiększenie centralizacji zawsze"
         ],
         "explanation": "Słaba jest współpraca.",
+        "difficulty": "hard"
+      },
+      {
+        "id": "culture-change-axes-audit-110",
+        "prompt": "W modelu Zarębskiej X=1, Y=1, Z=0. Które działanie odpowiada brakującej cesze?",
+        "answer": "Zwiększenie poczucia bezpieczeństwa i ograniczenie obaw",
+        "options": [
+          "Zwiększenie poczucia bezpieczeństwa i ograniczenie obaw",
+          "Rozwijanie wyłącznie kreatywności",
+          "Budowa zespołów od podstaw mimo silnej współpracy",
+          "Ograniczenie innowacyjności"
+        ],
+        "explanation": "X to kreatywność, Y to zespołowość, Z to bezpieczeństwo socjalne. Niska wartość Z wskazuje obszar interwencji.",
         "difficulty": "hard"
       }
     ],
@@ -7370,6 +7660,19 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Opór może sygnalizować realny problem.",
         "difficulty": "hard"
+      },
+      {
+        "id": "culture-opposition-audit-prestige",
+        "prompt": "Pracownik sprzeciwia się zmianie, ponieważ utraci tytuł stanowiska i związany z nim status, mimo zachowania dochodu. Jaka przyczyna według Sikorskiego?",
+        "answer": "Prestiżowa",
+        "options": [
+          "Prestiżowa",
+          "Ekonomiczna",
+          "Koleżeńska",
+          "Ambicjonalna związana z niedocenieniem wkładu"
+        ],
+        "explanation": "Utrata pozycji i prestiżu różni się od utraty dochodu, więzi lub niedocenienia osiągnięć.",
+        "difficulty": "hard"
       }
     ],
     "open": [
@@ -7380,6 +7683,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Dlaczego manipulacja może być przeciwskuteczna?",
         "Podważa wiarygodność, zaufanie i możliwość rzetelnej diagnozy."
+      ],
+      [
+        "Porównaj cztery przyczyny oporu Sikorskiego na przykładzie reorganizacji.",
+        "Ekonomiczna: obawa o dochód lub pracę; koleżeńska: utrata więzi; prestiżowa: utrata statusu; ambicjonalna: niedocenienie wysiłku. Interwencję dobiera się do rzeczywistej przyczyny."
       ]
     ],
     "legacyRecall": false
@@ -7443,6 +7750,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Podwójna zależność",
         "answer": "Kultura kształtuje zaufanie, zaufanie kształtuje kulturę.",
         "explanation": ""
+      },
+      {
+        "id": "culture-trust-ethics-audit-sztompka-f",
+        "prompt": "Trzy grupy czynników zaufania Sztompki",
+        "answer": "Dziedzictwo historyczne, kontekst strukturalny, wyposażenie podmiotowe.",
+        "explanation": "Szczegóły w lekcji."
       }
     ],
     "questions": [
@@ -7471,6 +7784,19 @@ const MANAGEMENT_TOPICS = [
         ],
         "explanation": "Zaufanie i proporcjonalna kontrola mogą współistnieć.",
         "difficulty": "hard"
+      },
+      {
+        "id": "culture-trust-ethics-audit-trust",
+        "prompt": "Firma wprowadza jawne kryteria awansu, przewidywalne procedury i możliwość odwołania. Który składnik modelu Sztompki zmienia bezpośrednio?",
+        "answer": "Kontekst strukturalny",
+        "options": [
+          "Kontekst strukturalny",
+          "Dziedzictwo historyczne",
+          "Wrodzone cechy osobowości",
+          "Indywidualną tolerancję niepewności"
+        ],
+        "explanation": "Jasne reguły, przejrzystość oraz egzekwowanie praw są elementami kontekstu strukturalnego.",
+        "difficulty": "medium"
       }
     ],
     "open": [
@@ -7481,6 +7807,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Jak wdrożyć kodeks etyczny w praktyce?",
         "Jasne normy, szkolenie, przykład lidera, bezpieczne zgłoszenia i konsekwentne reakcje."
+      ],
+      [
+        "Wymień trzy grupy czynników zaufania w modelu Sztompki i zaproponuj działanie organizacji.",
+        "Dziedzictwo historyczne, kontekst strukturalny, wyposażenie podmiotowe. Jasne reguły odwołań, konsekwentne decyzje i przejrzysta informacja wzmacniają kontekst strukturalny; nie wymazują przeszłości."
       ]
     ],
     "legacyRecall": false
@@ -7588,6 +7918,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Jak rozpoznać potrzebę zmiany kultury?",
         "Szukaj rozbieżności wartości, zachowań i celów oraz sygnałów z otoczenia."
+      ],
+      [
+        "Porównaj uwarunkowania kultury według Aniszewskiej z podziałem na otoczenie, organizację i uczestników.",
+        "Aniszewska akcentuje kulturę społeczności, otoczenie biznesowe i wspólne wartości oraz założenia założycieli/liderów. Podział trzygrupowy rozróżnia ponadto cechy organizacji i samych uczestników. Klasyfikacje nie są identyczne."
       ]
     ],
     "legacyRecall": false
