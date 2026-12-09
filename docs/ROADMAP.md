@@ -109,3 +109,7 @@ Ponownie sprawdzono drukowaną kartę B z oryginalnej fotografii (5 zadań, 10 p
 
 ## ECO-FINAL — uzupełnienie klasyfikacji kultury (2026-12-09)
 Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwartych, 18 laboratoriów, 5 symulacji i 7 schematów. Uzupełniono szczegółowe klasyfikacje książkowe, 7S, reakcje na zmianę i źródła oporu. Wcześniejsza liczba 271 sekcji była niezgodna z danymi. Mikroekonomia: 197 sekcji, 90 rodzin, 31 laboratoriów; karta B zweryfikowana w PR #16. [Mapa pokrycia](MANAGEMENT-COVERAGE.md). Główne zagadnienia dostępnego zakresu opracowane; brak gwarancji kompletności egzaminacyjnej, pełnego niezależnego audytu i ręcznego odbioru na urządzeniu użytkownika. Nie zmieniano danych zapisu.
+
+## ZAR-FINAL-AUDIT — końcowe uzupełnienie Zarządzania
+
+80 lekcji / 291 sekcji / 325 fiszek / 270 ABCD / 109 otwartych / 18 laboratoriów / 5 symulacji / 7 schematów. Dodatkowe pytania sprawdzają rozróżnienia w ostatnio rozszerzonych lekcjach W7. Kryteria wydania: CI, browser smoke, publikacja zgodnego SHA, ręczny odbiór na telefonie. Dalsza rozbudowa po nowych materiałach albo stwierdzeniu konkretnego braku; otwarte pozostają pełna niezależna recenzja każdego źródła i odbiór użytkownika. Mikroekonomia bez zmian.
