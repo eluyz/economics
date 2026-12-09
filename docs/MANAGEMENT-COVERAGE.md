@@ -130,7 +130,25 @@ Ocena: wszystkie siedem głównych obszarów i sześć ćwiczeń ma materiał, a
 
 ## ECO-AUDIT-003 — uzupełnienia książkowe i ćwiczenia wieloturowe
 
-- Łącznie 40 nowych sekcji w istniejących lekcjach (29 z PR #14 i 11 z PR #15), 271 sekcji teorii oraz 311 fiszek. Uzupełnienia obejmują m.in. porównania Likerta, klasyfikację Zarębskiej, etykę kontroli oraz: typologie jednowymiarowe, syndromy negatywne, ocena dopasowania, funkcje kultury, świadomość wzorców, program etyczny, model zaufania Sztompki, zaufanie dwukierunkowe, sygnały oporu, klasyfikacja metod, utrwalanie zmian. Porównano dostępny tekst rozdziałów 3–4. Nadal nie deklarujemy pełnego pokrycia każdego zdania i wszystkich klasyfikacji.
+- Łącznie 39 nowych sekcji w istniejących lekcjach (rzeczywisty przyrost po integracji; liczba 40 była błędem dokumentacji), 270 sekcji teorii oraz 311 fiszek. Uzupełnienia obejmują m.in. porównania Likerta, klasyfikację Zarębskiej, etykę kontroli oraz: typologie jednowymiarowe, syndromy negatywne, ocena dopasowania, funkcje kultury, świadomość wzorców, program etyczny, model zaufania Sztompki, zaufanie dwukierunkowe, sygnały oporu, klasyfikacja metod, utrwalanie zmian. Porównano dostępny tekst rozdziałów 3–4. Nadal nie deklarujemy pełnego pokrycia każdego zdania i wszystkich klasyfikacji.
 - Kadry: cztery rundy z limitami 12/13/14/15, maksymalnie dwoma zatrudnieniami między rundami, trwałą rezygnacją ze zwolnionych osób, dwiema jednostkami pracy na osobę i zadaniami o dwóch kompetencjach. Po czwartej turze projekt 2–4 komórek, dyrektor operacyjny, jeden kierownik na komórkę, maks. cztery osoby bezpośrednio podległe; unikalne stanowiska i pełne przypisanie składu.
 - Motywowanie: cztery rundy (10/10/14/14 osób; fundusze 24/18/40/30 tys. zł), 18 autorskich kart, odrębne audyty i budżety, H/M, P i Z, maks. dwie karty na osobę, dopasowanie potrzeb, wynik liczbowy w rundzie pierwszej i Z+P w dalszych; historia, koszt i walidacja. Nie jest to reprodukcja oryginalnej gry ani jej pełnego zestawu kart i osób.
 - Dane postępów i dotychczasowe identyfikatory lekcji/fiszek/pytań bez zmian; dodano 4 fiszki. Symulacje nie zapisują rozpoczętej rundy po odświeżeniu i nie naliczają mastery; to autonomiczne ćwiczenia.
+
+## ECO-FINAL — rozszerzona kontrola klasyfikacji (2026-12-09)
+
+Porównano dostępny tekst rozdziałów 3–4, z uwzględnieniem tabel i opisów modeli. Dodano 19 sekcji i 10 fiszek do istniejących tematów. Stan wynikający bezpośrednio z danych: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 pytań otwartych; 18 laboratoriów, 5 symulacji wieloetapowych, 7 schematów. Poprawiono wcześniejszą błędną liczbę 271.
+
+| Zakres | Uzupełnienia w tej wersji |
+|---|---|
+| 3.1–3.3 | historia, sposoby badania, poziomy kultury u różnych autorów |
+| 3.4 | funkcje rozwinięte w ECO-AUDIT-003 |
+| 3.5 | wymiary Hofstedego, macierz wartości konkurujących, Trompenaars, Sikorski, Peters, Deal–Kennedy, osiem typów Sułkowskiego |
+| 3.6 | klasyfikacje uwarunkowań według autorów, wpływ otoczenia i cyklu życia |
+| 4.1–4.2 | sześć grup bodźców, ograniczenia zmiany, 7S w obu konwencjach |
+| 4.3–4.5 | narzędzia i role rozwinięte wcześniej; dodatkowe kompetencje lidera |
+| 4.6–4.8 | umiejscowienie kontroli, typy reakcji, przyczyny oporu; wcześniejsze modele zaufania i etyki |
+
+Rozbieżności w materiale (schemat Cameron–Quinn, Deal–Kennedy, opis umiejscowienia kontroli, diagram reakcji) jawnie oznaczono, nie odtwarzano ich jako prawdziwych twierdzeń. 7S: rozróżniono standardową listę od terminologii materiału. Zachowano wszystkie wcześniejsze identyfikatory i zapisy.
+
+**Zakres odbioru:** wszystkie rozdziały i główne metody ćwiczeń mają materiał dydaktyczny. Nie jest to reprodukcja książki ani klucza egzaminacyjnego; wszystkie pojedyncze klasyfikacje i warianty ćwiczeń nie przeszły niezależnej recenzji. Dane symulacji są autorskie. Nie publikujemy materiałów źródłowych ani danych osób prowadzących. Ręczny odbiór przez użytkownika i ewentualne nowe materiały pozostają osobnym zakresem.
