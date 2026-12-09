@@ -6,11 +6,11 @@ const vm=require('node:vm');
 const root=path.join(__dirname,'..');
 const source=fs.readFileSync(path.join(root,'management-content.js'),'utf8');
 const data=vm.runInNewContext(source+'\nMANAGEMENT_TOPICS');
-test('management content: seven modules, 80 unique lessons, 250 unique validated questions',()=>{
+test('management content: seven modules, 80 unique lessons, 270 unique validated questions',()=>{
  assert.equal(data.length,80);
  assert.equal(new Set(data.map(t=>t.id)).size,80);
  assert.equal(new Set(data.map(t=>t.group)).size,7);
- const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,250);assert.equal(new Set(qs.map(q=>q.id)).size,250);
+ const qs=data.flatMap(t=>t.questions);assert.equal(qs.length,270);assert.equal(new Set(qs.map(q=>q.id)).size,270);
  for(const t of data){for(const k of ['title','body','example','trap','source'])assert.ok(t[k].length>0,t.id);assert.ok(t.questions.length>=2);for(const q of t.questions){assert.equal(q.options.length,4);assert.equal(new Set(q.options).size,4);assert.equal(q.options.filter(x=>x===q.answer).length,1);assert.ok(q.prompt&&q.explanation)}}
 });
 test('management scripts parse and separate storage',()=>{
@@ -22,9 +22,9 @@ test('management scripts parse and separate storage',()=>{
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
  const cards=data.flatMap(t=>[...t.flashcards,...t.questions.slice(0,t.legacyRecall?2:0)]);
- assert.equal(cards.length,321);assert.equal(new Set(cards.map(c=>c.id)).size,321);
+ assert.equal(cards.length,325);assert.equal(new Set(cards.map(c=>c.id)).size,325);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,289);
+ assert.equal(data.flatMap(t=>t.sections).length,291);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
@@ -93,12 +93,12 @@ test('six period flow: stock balance, independent totals, zero capacity and inva
  assert.deepEqual(s.flowStep({round:0,stock:0},0,0,'push'),{round:1,stock:0,production:0,sold:0,short:12,cost:60,need:12});
 });
 
-test('three difficulty groups and 101 open questions',()=>{
+test('three difficulty groups and 109 open questions',()=>{
  const qs=data.flatMap(t=>t.questions);
  assert.equal(qs.filter(q=>!q.difficulty||q.difficulty==='easy').length,132);
- assert.equal(qs.filter(q=>q.difficulty==='medium').length,63);
- assert.equal(qs.filter(q=>q.difficulty==='hard').length,55);
- assert.equal(data.length+7+data.flatMap(t=>t.extraOpen||[]).length,101);
+ assert.equal(qs.filter(q=>q.difficulty==='medium').length,73);
+ assert.equal(qs.filter(q=>q.difficulty==='hard').length,65);
+ assert.equal(data.length+7+data.flatMap(t=>t.extraOpen||[]).length,109);
  for(const t of data)for(const x of t.extraOpen||[])assert.ok(x.length===2&&x.every(Boolean));
 });
 test('Order Flow: distinct denominators, empty production and invalid counts',()=>{
@@ -167,7 +167,7 @@ test('backup: strict known IDs, validation, no prototype injection and independe
  assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
  const grouped=data.flatMap(t=>t.questions.map(q=>({...q,group:t.group,topic:t.id})));const p=s.learningPlan(data,grouped,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
- assert.equal(p.due,321);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
+ assert.equal(p.due,325);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });
 
 test('staffing four rounds: budgets, work units, competency matching, retirement and frozen hierarchy',()=>{
@@ -236,4 +236,23 @@ test('final culture coverage: comparative models, source conventions and retriev
  assert.equal(cards.find(c=>c.id==='culture-competing-final-quadrants').answer,'Adhokracja.');
  assert.match(cards.find(c=>c.id==='culture-peters-deal-final-risk-feedback').answer,/zrównoważona/);
  assert.match(cards.find(c=>c.id==='culture-change-models-final-seven-s').answer,/umiejętności/);
+});
+
+// Fixed answer checks for newly covered source classifications; not derived from option order.
+test('final culture assessment: independent classification cases and stable IDs',()=>{
+ const byId=new Map(data.flatMap(t=>t.questions).map(q=>[q.id,q]));
+ const expected={
+ 'culture-audit-variable':'Zmiennej niezależnej',
+ 'culture-competing-audit-axes':'Orientacja zewnętrzna i stabilność/kontrola',
+ 'culture-trompenaars-audit-incubator':'Inkubator',
+ 'culture-three-axis-audit-teams':'Prężne zespoły',
+ 'culture-change-models-audit-7s':'Skills',
+ 'culture-reactions-audit-locus':'Wewnętrzne umiejscowienie kontroli',
+ 'culture-opposition-audit-prestige':'Prestiżowa',
+ 'culture-trust-ethics-audit-trust':'Kontekst strukturalny'
+ };
+ for(const [id,answer] of Object.entries(expected))assert.equal(byId.get(id)?.answer,answer,id);
+ assert.equal([...byId.keys()].filter(id=>id.includes('-audit-')).length,20);
+ assert.equal(new Set([...byId.values()].map(q=>q.prompt)).size,byId.size);
+ assert.doesNotMatch(source,/\\b(?:UWM|Olsztyn|Uniwersytet)\\b|@[\\w.-]+\\.pl/i);
 });

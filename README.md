@@ -88,6 +88,10 @@ Mikroekonomia: 197 sekcji teorii, 90 rodzin zadań (20 nowych dla W1–W4), 31 l
 ## ECO-FINAL — uzupełnienie klasyfikacji kultury (2026-12-09)
 Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwartych, 18 laboratoriów, 5 symulacji i 7 schematów. Uzupełniono szczegółowe klasyfikacje książkowe, 7S, reakcje na zmianę i źródła oporu. Wcześniejsza liczba 271 sekcji była niezgodna z danymi. Mikroekonomia: 197 sekcji, 90 rodzin, 31 laboratoriów; karta B zweryfikowana w PR #16. [Mapa pokrycia](docs/MANAGEMENT-COVERAGE.md). Główne zagadnienia dostępnego zakresu opracowane; brak gwarancji kompletności egzaminacyjnej, pełnego niezależnego audytu i ręcznego odbioru na urządzeniu użytkownika. Nie zmieniano danych zapisu.
 
+## ZAR-FINAL-AUDIT — Zarządzanie, uzupełnienie końcowe
+
+80 lekcji, 291 sekcji teorii, 325 fiszek, 270 ABCD (132 podstawowe, 73 średnie, 65 trudnych), 109 otwartych, 18 laboratoriów, 5 symulacji wieloetapowych, 7 schematów. Uzupełniono praktykę dotyczącą klasyfikacji kultury, zmiany, oporu i zaufania, bez zmiany dotychczasowych ID ani postępów. [Mapa pokrycia i ograniczenia](docs/MANAGEMENT-COVERAGE.md). Dane autorskie; nie jest to gwarancja kompletności egzaminu.
+
 ## Makroekonomia — kurs podręcznikowy 1.0 (kandydat)
 
 18 działów, 54 krótkie lekcje z przykładami i pułapkami, 162 fiszki (3 na lekcję), 54 autorskie pytania ABCD z wyjaśnieniami, 54 pytania otwarte/obliczeniowe z odpowiedziami, 18 laboratoriów (6 z wykresami), 5 scenariuszy po 3 rundy, wyszukiwarka PL/EN, ściąga i powtórki interwałowe. Osobna strona `macro.html` używa wspólnego `app.css` i osobnego klucza `economics-macro-v1`. Brak zmian w kluczach pozostałych przedmiotów. Zakres podręcznikowy, bez aktualnych materiałów egzaminacyjnych. [Mapa i plan rozwoju](docs/MACRO-COVERAGE.md). Nie deklarujemy kompletności egzaminacyjnej ani niezależnego audytu. Bez kont i synchronizacji.
