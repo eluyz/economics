@@ -29,12 +29,12 @@ Powyższe publiczne źródła służą orientacji programowej; przykłady, pytan
 | Kursy walutowe | 3 | FX |
 | Integracja i zastosowania | 3 | FX (wspólne) |
 
-Każda lekcja: teoria, przykład, pułapka, termin angielski, pytanie otwarte z odpowiedzią i ABCD. Trzy fiszki na lekcję, z czego jedna oparta na pytaniu ABCD i jedna na pułapce. Nie są to 162 niezależne pojęcia. 18 laboratoriów to modele parametryczne, nie symulacje wielorundowe; 6 ma wykresy. Wszystkie przykłady liczbowe są hipotetyczne.
+Każda lekcja: teoria, przykład, pułapka, termin angielski, pytanie otwarte z odpowiedzią i ABCD. Trzy fiszki na lekcję, z czego jedna oparta na pytaniu ABCD i jedna na pułapce. Nie są to 162 niezależne pojęcia. 18 laboratoriów to modele parametryczne; 6 ma wykresy. Dodatkowo 5 sytuacyjnych scenariuszy po 3 rundy (energia, recesja, dług, FX, trylemat); rundy nie tworzą modelu dynamicznego i wybory nie zmieniają kolejnych danych. Wszystkie przykłady liczbowe są hipotetyczne.
 
 ## Kolejne etapy
 1. Pogłębić 54 lekcje o rozbudowane wyprowadzenia, warunki i przypadki brzegowe. Uzupełnić paradoks oszczędzania, pieniądz i politykę nowoczesną, modele gospodarki otwartej Mundella–Fleminga, parytet stóp, długookresową teorię ilościową oraz model Solowa z technologią.
 2. Rozszerzyć bank o niezależne pytania, warianty obliczeniowe z kontrolą odpowiedzi, dodatkowe karty pojęciowe i testy egzaminacyjne bez natychmiastowego klucza.
-3. Symulacje wieloetapowe: bank centralny, budżet, szok energetyczny, mała gospodarka otwarta, polityka w recesji.
+3. Rozwinąć scenariusze sytuacyjne w symulacje ze stanem gospodarki zależnym od decyzji i wielorundową ścieżką wskaźników.
 4. Przykłady z rzeczywistych, datowanych danych GUS/NBP/Eurostatu/FRED, z rozróżnieniem scenariusza od prognozy.
 5. Niezależny audyt merytoryczny, testy modeli, przegląd przeglądarkowy (320/375/1280 px, klawiatura), regresja mikro i zarządzania, kontrola zapisu postępów i zgodności z aktualnym sylabusem, gdy zostanie udostępniony.
 
