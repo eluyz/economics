@@ -22,9 +22,9 @@ test('management scripts parse and separate storage',()=>{
 
 test('all lessons have reading sections, recall and open answers; old 62 recall IDs survive',()=>{
  const cards=data.flatMap(t=>[...t.flashcards,...t.questions.slice(0,t.legacyRecall?2:0)]);
- assert.equal(cards.length,311);assert.equal(new Set(cards.map(c=>c.id)).size,311);
+ assert.equal(cards.length,321);assert.equal(new Set(cards.map(c=>c.id)).size,321);
  assert.equal(data.filter(t=>t.legacyRecall).length,31);
- assert.equal(data.flatMap(t=>t.sections).length,270);
+ assert.equal(data.flatMap(t=>t.sections).length,289);
  for(const t of data){assert.ok(t.sections.length>=2,t.id);assert.ok(t.sections.every(s=>s.length===2&&s[0]&&s[1]));assert.equal(t.open.length,2);assert.ok(t.open.every(Boolean));assert.ok(t.flashcards.length>=2)}
  for(const c of cards)assert.ok(c.prompt&&c.answer);
 });
@@ -167,7 +167,7 @@ test('backup: strict known IDs, validation, no prototype injection and independe
  assert.throws(()=>s.validateProgress({...copy,answers:{[qs[0].id]:{ok:-1,wrong:0,lastCorrect:true}}},data,qs,cards));
  assert.throws(()=>s.validateProgress({...copy,srs:{[cards[0].id]:{level:90,last:0,due:0}}},data,qs,cards));
  const grouped=data.flatMap(t=>t.questions.map(q=>({...q,group:t.group,topic:t.id})));const p=s.learningPlan(data,grouped,cards,{...empty,answers:{[qs[0].id]:{ok:0,wrong:1,lastCorrect:false}}},0);
- assert.equal(p.due,311);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
+ assert.equal(p.due,321);assert.equal(p.weak.group,'W1');assert.equal(p.next.id,'org');
 });
 
 test('staffing four rounds: budgets, work units, competency matching, retirement and frozen hierarchy',()=>{
@@ -208,4 +208,32 @@ test('coverage regression: eight named change types, comparative controls and et
  for(const name of ["samobójca","rzemieślnik","spryciarz","kreatywny indywidualista","grupowy ideowiec","biurokratyczny społecznik","grupowy innowator","zwycięzca"])assert.ok(get("culture-change-axes").includes(name),name);
  assert.match(get("likert"),/8\. Wyniki/);assert.match(get("controlsystem"),/Sześć wymiarów|podporządkowanie \/ zaangażowanie/);
  assert.match(get("culture-trust-ethics"),/Sztompki/);assert.match(get("staffing-capacity"),/12\/13\/14\/15/);
+});
+
+test('final culture coverage: comparative models, source conventions and retrieval cards',()=>{
+ const expected={
+ 'culture':'Rozwój badań a trzy sposoby rozumienia kultury',
+ 'culture-symbols':'Metody badań dopasowane do perspektywy',
+ 'culture-hatch':'Trzy poziomy u różnych autorów',
+ 'hofstede':'Interpretacja pięciu wymiarów omawianych w książce',
+ 'culture-competing':'Macierz wartości konkurujących i miary sukcesu',
+ 'culture-trompenaars':'Motywowanie, awans i zmiana w czterech typach',
+ 'culture-sikorski':'Heterogeniczność a wspólne cele',
+ 'culture-peters-deal':'Ryzyko i szybkość feedbacku — cztery przypadki',
+ 'culture-three-axis':'Osiem typów w praktyce — kolektywizm',
+ 'culture-context':'Klasyfikacje czynników według autorów',
+ 'change':'Granice świadomej zmiany i skutki niedopasowania',
+ 'culture-change-models':'Model 7S i wzajemna zgodność elementów',
+ 'culture-change-roles':'Kompetencje lidera — szersza lista',
+ 'culture-reactions':'Macierz reakcji na zmianę kulturową',
+ 'culture-opposition':'Przyczyny oporu według Sikorskiego i Stonera z Wanklem'
+ };
+ for(const [id,title] of Object.entries(expected)){
+  const t=data.find(t=>t.id===id);assert.ok(t.sections.some(s=>s[0]===title&&s[1].length>=180),id);
+  assert.equal(new Set(t.sections.map(s=>s[0])).size,t.sections.length,id);
+ }
+ const cards=data.flatMap(t=>t.flashcards).filter(c=>c.id.includes('-final-'));assert.equal(cards.length,10);
+ assert.equal(cards.find(c=>c.id==='culture-competing-final-quadrants').answer,'Adhokracja.');
+ assert.match(cards.find(c=>c.id==='culture-peters-deal-final-risk-feedback').answer,/zrównoważona/);
+ assert.match(cards.find(c=>c.id==='culture-change-models-final-seven-s').answer,/umiejętności/);
 });
