@@ -5440,6 +5440,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Cztery perspektywy w tabeli Sułkowskiego",
         "W tabeli książkowej wyróżniono perspektywę neopozytywistyczno-funkcjonalistyczno-systemową (spójność, holizm, pomiar ilościowy), interpretatywno-symboliczną (znaczenia, różnorodność, metody jakościowe), krytyczną (dominacja i ukryta władza) oraz postmodernizm (względność i subiektywizm interpretacji). Tekst zapowiada pięć paradygmatów, ale tabela ma cztery kolumny; nie dopisujemy piątego bez podstawy."
+      ],
+      [
+        "Rozwój badań a trzy sposoby rozumienia kultury",
+        "Nurt human relations zwrócił uwagę na nieformalne grupy, normy i komunikację; badania Hawthorne stały się ważnym punktem historycznym, choć ich interpretacje są przedmiotem sporów. W podejściu kultury jako zmiennej niezależnej porównuje się wpływ otoczenia społecznego na organizacje. Zmienna zależna oznacza badanie kultury rozwijanej w samej organizacji. Perspektywa metafory traktuje organizację jako system tworzonych przez ludzi znaczeń, a nie tylko obiekt posiadający kulturę."
       ]
     ],
     "flashcards": [
@@ -5515,6 +5519,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Programowanie umysłu i funkcje kultury",
         "Natura ludzka jest uniwersalna i dziedziczona; kultura jest nabyta i właściwa grupie; osobowość indywidualna łączy elementy dziedziczone i nabyte. Funkcje podstawowe to integracja, adaptacja, tożsamość, poznanie, motywacja i regulacja. W ujęciu Zbiegień-Maciąg: integrująca, poznawczo-informacyjna i adaptacyjna."
+      ],
+      [
+        "Interpretacja pięciu wymiarów omawianych w książce",
+        "Duży dystans władzy oznacza większą akceptację nierówności wpływu; mały — większe oczekiwanie konsultacji i ograniczeń władzy. Indywidualizm akcentuje cele jednostki, kolektywizm więzi i zobowiązania grupowe. Męskość–kobiecość opisuje nacisk na rywalizację i osiągnięcia albo współpracę i jakość życia, nie płeć pracownika. Silne unikanie niepewności odpowiada niższej tolerancji niejednoznaczności. Orientacja długoterminowa akcentuje wytrwałość, oszczędność i przyszłe rezultaty. Szósty wymiar, pobłażliwość–powściągliwość, to rozszerzenie modelu."
       ]
     ],
     "flashcards": [
@@ -5535,6 +5543,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Trzy poziomy Hofstedego",
         "answer": "Natura ludzka, kultura i osobowość.",
         "explanation": ""
+      },
+      {
+        "id": "hofstede-final-uncertainty-inverse",
+        "prompt": "Unikanie niepewności a tolerancja niepewności",
+        "answer": "Silne unikanie odpowiada niższej tolerancji niejednoznaczności.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "open": [
@@ -5669,6 +5683,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Trzy obszary zmiany kulturowej",
         "Czerska rozróżnia zmiany kontaktów z otoczeniem (klienci, partnerzy, reguły), działań wewnętrznych (koordynacja, komunikacja, relacje, rozwiązywanie problemów) oraz kultury jednostek (integracja, lojalność, miejsce pracy w hierarchii wartości). Zmiana dotyczy wzorców i ich znaczenia, nie tylko wyglądu organizacji."
+      ],
+      [
+        "Granice świadomej zmiany i skutki niedopasowania",
+        "Spór dotyczy tego, czy kulturą da się bezpośrednio zarządzać. Podejście korekty kursu dopuszcza zmianę stopniową, silniej oddziałującą na praktyki i artefakty niż na nieświadome założenia. W ujęciu Scheina niedopasowanie kultury do nowych warunków może utrudniać strategię, połączenia i alianse, zmianę technologii lub struktury, komunikację, socjalizację, współpracę grup i sprawność pracy. Dlatego nie należy mylić wymiany symboli z trwałą zmianą wartości."
       ]
     ],
     "flashcards": [
@@ -5713,6 +5731,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Archetypy, stereotypy, normy i postawy",
         "Archetyp w ujęciu Junga to pierwotny wzorzec z nieświadomości zbiorowej; Kostera omawia jego rolę w narracji, komunikacji i pobudzaniu wyobraźni. Stereotyp upraszcza postrzeganie, może utrwalać automatyczne oceny. Wartość określa to, co cenione, norma wskazuje oczekiwane zachowanie, postawa wyraża nastawienie. Zwyczaje i obyczaje utrwalają powtarzalne praktyki."
+      ],
+      [
+        "Metody badań dopasowane do perspektywy",
+        "Badanie funkcjonalistyczne może wykorzystywać ankietę i porównania profili, podejście interpretatywne — obserwację, wywiady, język i opowieści, a krytyczne — badanie mechanizmów dominacji i wspólne poszukiwanie zmian. Postmodernizm zwraca uwagę na wielość interpretacji i ograniczenia uniwersalnych modeli. Przykład: ankieta wykazuje wysoką zgodność z hasłem współpracy, ale obserwacja pokazuje ukryte konflikty między działami. Warto zestawiać różne metody i odróżniać deklaracje od zachowań."
       ]
     ],
     "example": "Firma deklaruje otwartość, ale krytykuje osoby zgłaszające błędy. Deklarowane i realizowane wartości są niespójne.",
@@ -6134,6 +6156,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Góra lodowa",
         "Widoczne wzorce zachowań i symbole są łatwiejsze do obserwacji. Głębiej ukryte wartości i normy nadają im znaczenie. Zmiana dekoracji nie wystarcza do zmiany głębokich przekonań. Modele są narzędziami interpretacji, a nie pełnym opisem rzeczywistości."
+      ],
+      [
+        "Trzy poziomy u różnych autorów",
+        "Sikorski wyróżnia postawy i normy, wartości oraz założenia. Schein: artefakty, wartości i przekonania, podstawowe założenia. Dyer: perspektywy kulturowe, wartości, założenia kulturowe. Hunt i Ott: artefakty i wzorce zachowań, wierzenia i wartości, podstawowe założenia. Modele mają podobną logikę głębokości, lecz ich kategorie nie są identyczne. W modelu góry lodowej Kottera i Hesketta widoczne praktyki oddziela się od mniej widocznych wspólnych wartości; zmiany na obu poziomach mogą się wzajemnie wspierać."
       ]
     ],
     "body": "Językowe obejmują język, żargon, mity i opowieści; behawioralne — rytuały, ceremonie i tabu; fizyczne — wystrój, ubiór i symbole materialne; osobowe — bohaterów organizacyjnych będących wzorami postępowania. Założenia, wartości, artefakty i symbole są powiązane dynamicznie. Manifestacja łączy założenia z wartościami, realizacja wartości z artefaktami, symbolizacja artefakty z symbolami, a interpretacja symbole z założeniami. Kultura nie jest wyłącznie statyczną piramidą. Widoczne wzorce zachowań i symbole są łatwiejsze do obserwacji. Głębiej ukryte wartości i normy nadają im znaczenie. Zmiana dekoracji nie wystarcza do zmiany głębokich przekonań. Modele są narzędziami interpretacji, a nie pełnym opisem rzeczywistości.",
@@ -6157,6 +6183,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Góra lodowa",
         "answer": "Widoczne przejawy oraz ukryte wartości i normy.",
         "explanation": ""
+      },
+      {
+        "id": "culture-hatch-final-levels-comparison",
+        "prompt": "Dyer — trzy poziomy kultury",
+        "answer": "Perspektywy kulturowe, wartości, założenia kulturowe.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -6292,6 +6324,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Diagnoza",
         "Typy są idealizacjami; organizacja może łączyć ich elementy. W materiale opis typów i układ podpisów na schemacie nie są spójne, dlatego uczymy się charakterystyk i wymiarów, nie odtwarzamy tego układu graficznego."
+      ],
+      [
+        "Macierz wartości konkurujących i miary sukcesu",
+        "Klan = wewnętrzna orientacja i elastyczność (rozwój ludzi, spójność); adhokracja = zewnętrzna orientacja i elastyczność (nowość, eksperymenty); hierarchia = wewnętrzna orientacja i stabilność (niezawodność, sprawność); rynek = zewnętrzna orientacja i stabilność (wynik, pozycja konkurencyjna). To standardowe przyporządkowanie, nie błędny układ podpisów z jednego schematu w materiale. Przykład: kontrola procedur bezpiecznej produkcji i szybkie eksperymentowanie w dziale badań mogą współistnieć."
       ]
     ],
     "body": "Elastyczność–stabilność oraz orientacja wewnętrzna–zewnętrzna. Model pomaga zrozumieć napięcia między różnymi kryteriami efektywności. Klan podkreśla wspólnotę, mentoring i pracę zespołową. Adhokracja — eksperymentowanie, przedsiębiorczość i innowacje. Hierarchia — formalne reguły, koordynację i stabilność. Rynek — wyniki, konkurencję i pozycję rynkową. Typy są idealizacjami; organizacja może łączyć ich elementy. W materiale opis typów i układ podpisów na schemacie nie są spójne, dlatego uczymy się charakterystyk i wymiarów, nie odtwarzamy tego układu graficznego.",
@@ -6315,6 +6351,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Hierarchia a rynek",
         "answer": "Reguły i stabilność kontra wyniki i konkurencja.",
         "explanation": ""
+      },
+      {
+        "id": "culture-competing-final-quadrants",
+        "prompt": "Cameron i Quinn: zewnętrzna orientacja + elastyczność",
+        "answer": "Adhokracja.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -6367,6 +6409,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Konsekwencje",
         "Rodzina opiera się na osobistych więziach i autorytecie; wieża na rolach i procedurach; pocisk na czasowych projektach; inkubator na autonomii. Każdy typ wiąże się z innymi sposobami motywowania i zmian."
+      ],
+      [
+        "Motywowanie, awans i zmiana w czterech typach",
+        "W rodzinie znaczenie mają osobiste więzi, uznanie i autorytet lidera; zmiana często płynie od góry. Wieża Eiffla premiuje kwalifikacje i jasno określone role, a reorganizacja wymaga zmiany reguł. Pocisk sterowany skupia specjalistów wokół mierzalnego celu, premiuje rezultat projektu i pozwala szybko zmieniać zespoły. Inkubator ceni twórczy rozwój i swobodę działania, a wpływ wynika z kompetencji i inspiracji. Nie myl osobowego inkubatora z zadaniowym pociskiem."
       ]
     ],
     "body": "Egalitaryzm–hierarchia oraz orientacja na osobę–zadanie. Rodzina łączy hierarchię z orientacją osobową; wieża Eiffla hierarchię z zadaniem. Pocisk sterowany to egalitarny model zadaniowy, nastawiony na cel i zespoły specjalistów. Inkubator jest egalitarny i osobowy, wspiera rozwój oraz twórczość jednostek. Rodzina opiera się na osobistych więziach i autorytecie; wieża na rolach i procedurach; pocisk na czasowych projektach; inkubator na autonomii. Każdy typ wiąże się z innymi sposobami motywowania i zmian.",
@@ -6442,6 +6488,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Współdziałanie i adaptacja",
         "Współdziałanie: akceptacja różnic i nieantagonistyczne relacje. Adaptacja: nieantagonistyczne relacje przy dążeniu do wspólnych wzorców i formalnych celów."
+      ],
+      [
+        "Heterogeniczność a wspólne cele",
+        "Rywalizacja dopuszcza odmienne wzory, ale prowadzi do konkurowania subkultur; dominacja podporządkowuje różnice jednemu wzorcowi. Współdziałanie dopuszcza różnorodność, autonomię i współpracę. Adaptacja polega na uzgadnianiu wspólnych reguł dla sprawnego działania organizacji, bez konieczności przyjęcia każdego wcześniejszego nawyku pracowników. Przykład: przy połączeniu działów wspólne uzgodnienie zasad obsługi klienta różni się od narzucenia wszystkich zwyczajów jednego działu drugiemu."
       ]
     ],
     "body": "Różnice między wzorami myślenia i działania. Model zestawia akceptację lub odrzucenie dysonansu z relacjami antagonistycznymi lub nieantagonistycznymi. Rywalizacja: akceptacja różnic przy antagonistycznych relacjach. Dominacja: brak akceptacji różnic przy antagonistycznych relacjach; wspólny wzorzec dominuje. Współdziałanie: akceptacja różnic i nieantagonistyczne relacje. Adaptacja: nieantagonistyczne relacje przy dążeniu do wspólnych wzorców i formalnych celów.",
@@ -6517,6 +6567,14 @@ const MANAGEMENT_TOPICS = [
       [
         "Uwaga do materiału",
         "W opisie typów i podpisach schematu Deal–Kennedy występuje niespójność. Nie przypisujemy w tym kursie ćwiartek na podstawie tego schematu. Zapamiętaj kryteria oraz charakterystyki."
+      ],
+      [
+        "Ryzyko i szybkość feedbacku — cztery przypadki",
+        "W standardowym modelu Deala i Kennedy’ego indywidualiści (tough-guy/macho) działają przy dużym ryzyku i szybkim feedbacku; hazardziści w nazewnictwie materiału (work hard/play hard) przy mniejszym ryzyku i szybkim feedbacku; zrównoważona (bet-your-company) przy dużym ryzyku i powolnym feedbacku; rutyniarze (process) przy mniejszym ryzyku i powolnym feedbacku. Polska etykieta hazardziści bywa myląca — rozstrzygają opis i obie osie. Uwaga: źródłowy schemat ma niespójne podpisy, więc nie odtwarzamy jego błędu."
+      ],
+      [
+        "Korzyści i słabości typów Petersa",
+        "Innowacja ułatwia przyjmowanie nowości, lecz może prowadzić do chaosu. Działanie sprzyja szybkim wynikom, lecz może utrudniać delegowanie i otwartą rozmowę o błędach. Kontrola zwiększa przewidywalność przy stabilnych zadaniach, lecz może ograniczać eksperymenty. Harmonia wspiera rozwój zespołu i komunikację, ale nadmierne skupienie na wnętrzu utrudnia zmianę. Dla każdej organizacji oceniaj dopasowanie, a nie samą nazwę typu."
       ]
     ],
     "body": "Innowacja łączy orientację zewnętrzną i jakościową; działanie — zewnętrzną i ilościową; harmonia — wewnętrzną i jakościową; kontrola — wewnętrzną i ilościową. Innowacja sprzyja zmianom, działanie premiuje wyniki, harmonia współpracę, kontrola przewidywalność. Dwa wymiary to poziom ryzyka i szybkość informacji zwrotnej. Opisane typy to kultura indywidualistów, hazardzistów (pracuj ciężko i baw się), rutyniarzy i zrównoważona. Pierwsza akcentuje sukces i ryzyko, druga intensywność działań i kontakty, trzecia procedury, czwarta długofalowe planowanie. W opisie typów i podpisach schematu Deal–Kennedy występuje niespójność. Nie przypisujemy w tym kursie ćwiartek na podstawie tego schematu. Zapamiętaj kryteria oraz charakterystyki.",
@@ -6540,6 +6598,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Kultura rutyniarzy",
         "answer": "Procedury, dokumentowanie, solidność i proces.",
         "explanation": ""
+      },
+      {
+        "id": "culture-peters-deal-final-risk-feedback",
+        "prompt": "Deal i Kennedy: wysokie ryzyko, wolny feedback",
+        "answer": "Kultura zrównoważona (bet-your-company).",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -6592,6 +6656,14 @@ const MANAGEMENT_TOPICS = [
       [
         "Typy kolektywistyczne",
         "Stabilizator: hierarchia i niska tolerancja; konserwatywna wspólnota: równość i niska tolerancja; prężne zespoły: hierarchia i wysoka tolerancja; dynamiczna wspólnota: równość i wysoka tolerancja. Typy idealne nie są oceną pracowników."
+      ],
+      [
+        "Osiem typów w praktyce — indywidualizm",
+        "Skostniałe kierowanie łączy centralną władzę z ochroną dotychczasowych reguł; indywidualne korzyści — osobiste interesy z bardziej rozproszonym wpływem i ostrożnością. Przywództwo transformacyjne dopuszcza zmiany, ale skupia ich inicjowanie w rękach lidera. Śmiałkowie łączą autonomię jednostki, równość i gotowość do eksperymentów. Przykładowo grupa specjalistów samodzielnie rozwijających innowacje odpowiada ostatniemu typowi lepiej niż organizacja zależna od wizji jednego przywódcy."
+      ],
+      [
+        "Osiem typów w praktyce — kolektywizm",
+        "Stabilizator chroni wspólnotę, tradycję i hierarchię; konserwatywna wspólnota chroni wspólne interesy przy bardziej egalitarnych relacjach. Prężne zespoły łączą orientację grupową i otwartość na zmianę z hierarchicznym układem wpływu. Dynamiczna wspólnota stawia na współpracę, decentralizację i inicjatywy oddolne. Zespół, w którym sukcesy grupy są nagradzane, a decyzje o kierunku nadal podejmuje centrala, może odpowiadać prężnym zespołom, nie dynamicznej wspólnocie."
       ]
     ],
     "body": "Indywidualizm–kolektywizm, hierarchia–równość oraz wysoka–niska tolerancja niepewności. Dwie wartości na każdej z trzech osi dają osiem kombinacji. Skostniałe kierowanie: hierarchia i niska tolerancja; indywidualne korzyści: równość i niska tolerancja; przywództwo transformacyjne: hierarchia i wysoka tolerancja; śmiałkowie: równość i wysoka tolerancja. Stabilizator: hierarchia i niska tolerancja; konserwatywna wspólnota: równość i niska tolerancja; prężne zespoły: hierarchia i wysoka tolerancja; dynamiczna wspólnota: równość i wysoka tolerancja. Typy idealne nie są oceną pracowników.",
@@ -6615,6 +6687,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Stabilizator",
         "answer": "Kolektywizm, hierarchia, niska tolerancja.",
         "explanation": ""
+      },
+      {
+        "id": "culture-three-axis-final-dynamic-community",
+        "prompt": "Dynamiczna wspólnota — trzy osie",
+        "answer": "Kolektywizm, równość, wysoka tolerancja niepewności.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -6667,6 +6745,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Dyer",
         "Stare wzorce prowadzą do kryzysu; symbole tracą wiarygodność; pojawiają się nowe wzory; dochodzi do konfliktu; skuteczne nowe orientacje uzyskują akceptację; powstają nowe symbole i rytuały. Kolejny kryzys może rozpocząć nowy cykl."
+      ],
+      [
+        "Model 7S i wzajemna zgodność elementów",
+        "Standardowy model 7S obejmuje strategy (strategię), structure (strukturę), systems (systemy), shared values (wspólne wartości), style (styl kierowania), staff (ludzi) i skills (umiejętności). Materiał książkowy stosuje odmienną polską listę: strategia, struktura, systemy, symbole, społeczność, styl przywództwa, skuteczność zarządzania. Rozpoznawaj obie konwencje, nie utożsamiaj mechanicznie symboli z wartościami ani skuteczności z umiejętnościami. W obu ujęciach istotne jest dopasowanie elementów, np. szkolenie ludzi i zmiana nagród wraz z nową strategią."
       ]
     ],
     "body": "Systemowy traktuje strukturę, technologię i ludzi jako powiązane elementy (Leavitt). Behawioralny akcentuje planowany rozwój organizacji (OD), postawy, relacje i rozwój kadr. Zintegrowany łączy strategię, kompetencje, uczenie się i udział ludzi. Ujawnienie norm, wyznaczenie kierunku, ustalenie nowych norm, rozpoznanie luki i jej eliminacja. Zmiana może być dobrowolna lub przymusowa, radykalna lub ewolucyjna, reaktywna lub proaktywna, regresywna, adaptacyjna lub innowacyjna. Stare wzorce prowadzą do kryzysu; symbole tracą wiarygodność; pojawiają się nowe wzory; dochodzi do konfliktu; skuteczne nowe orientacje uzyskują akceptację; powstają nowe symbole i rytuały. Kolejny kryzys może rozpocząć nowy cykl.",
@@ -6690,6 +6772,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Dyer",
         "answer": "Cykl kryzysu, konfliktu wzorców i akceptacji nowych orientacji.",
         "explanation": ""
+      },
+      {
+        "id": "culture-change-models-final-seven-s",
+        "prompt": "Standardowe 7S",
+        "answer": "Strategia, struktura, systemy, wspólne wartości, styl, ludzie, umiejętności.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -6817,6 +6905,14 @@ const MANAGEMENT_TOPICS = [
       [
         "O’Connor i Sikorski",
         "Opór czynny utrudnia zmianę, bierny polega na powstrzymywaniu się od działań. O’Connor rozróżnia opór świadomy/nieświadomy oraz jawny/ukryty: sabotażysta — świadomy ukryty, oponent — świadomy jawny, osoba tkwiąca w miejscu — nieświadomy ukryty, typ określany jako zombi — nieświadomy jawny. Nazwy odnoszą się do modelu zachowań, nie etykiet ludzi."
+      ],
+      [
+        "Umiejscowienie kontroli i reakcje na zmianę",
+        "Wewnętrzne umiejscowienie kontroli oznacza przekonanie, że własne działania mają wpływ na wyniki; zewnętrzne — silniejszą zależność wyników od innych ludzi, przypadku lub okoliczności. Nie są to sztywne typy i nie przesądzają o akceptacji zmian. Materiał zawiera niespójne zdanie zamieniające te określenia; zapamiętaj ich znaczenie, nie kolejność zdań. Reakcje mogą obejmować entuzjazm, uczenie się i nadzieję, ale też nieufność, stres, dezorientację i utratę poczucia bezpieczeństwa."
+      ],
+      [
+        "Macierz reakcji na zmianę kulturową",
+        "W ujęciu Sułkowskiego inspirowanym Mertonem konformizm oznacza przyjęcie nowych celów i wartości, rytualizm — deklarowaną akceptację celów przy zachowaniu dawnych wzorców, innowacja — proponowanie alternatywnych rozwiązań zamiast bezkrytycznej akceptacji nowych wzorców. Wycofanie i rebelia wiążą się z odrzucaniem zmiany, odpowiednio przez bierność i jawny sprzeciw. Źródłowy diagram i opis innowacji są niespójne; ucz się charakterystyk opisowych. Nie przypisuj reakcji automatycznie na podstawie wieku czy stażu."
       ]
     ],
     "body": "W modelu Hopsona opisywane są unieruchomienie, minimalizacja, obniżenie nastroju, akceptacja, testowanie, poszukiwanie znaczenia i internalizacja. To model opisowy, nie obowiązkowa kolejność doświadczeń każdej osoby. Można rozróżnić przeciwników, tradycjonalistów, obojętnych, widzów i amatorów zmian. Nastawienie wewnętrzne nie musi być identyczne z działaniem na zewnątrz. Opór czynny utrudnia zmianę, bierny polega na powstrzymywaniu się od działań. O’Connor rozróżnia opór świadomy/nieświadomy oraz jawny/ukryty: sabotażysta — świadomy ukryty, oponent — świadomy jawny, osoba tkwiąca w miejscu — nieświadomy ukryty, typ określany jako zombi — nieświadomy jawny. Nazwy odnoszą się do modelu zachowań, nie etykiet ludzi.",
@@ -6840,6 +6936,18 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Oponent u O’Connora",
         "answer": "Świadomy i jawny opór.",
         "explanation": ""
+      },
+      {
+        "id": "culture-reactions-final-locus",
+        "prompt": "Wewnętrzne umiejscowienie kontroli",
+        "answer": "Przekonanie o wpływie własnych działań na wyniki.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
+      },
+      {
+        "id": "culture-reactions-final-ritualism",
+        "prompt": "Rytualizm przy zmianie kultury",
+        "answer": "Akceptacja celów przy pozostaniu przy starych wzorcach.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -7086,6 +7194,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Kompetencje",
         "Zarządzanie uwagą: jasny kierunek. Zarządzanie rozumieniem: zrozumiałe komunikaty. Zarządzanie zaufaniem: konsekwencja. Samoświadomość i samokontrola: rozpoznawanie własnych możliwości. Superlider wspiera samodzielne kierowanie sobą."
+      ],
+      [
+        "Kompetencje lidera — szersza lista",
+        "Wśród czternastu kompetencji omawianych w literaturze można pogrupować: globalną perspektywę i przewidywanie możliwości; wspólną wizję, rozwój i upełnomocnienie ludzi; akceptację różnic, partnerstwo i pracę zespołową; sprzyjanie zmianom, technologii i konstruktywnym wyzwaniom; dbałość o klienta i przewagę konkurencyjną; siłę i kompetencje osobiste, dzielenie przywództwa oraz zgodność działania z wartościami. Przykład: lider nie tylko ogłasza cel, lecz daje zespołowi uprawnienia, zasoby i informację zwrotną."
       ]
     ],
     "body": "Inspiratorzy na najwyższym szczeblu formułują przesłanie i koordynują. Orędownicy komunikują wizję. Propagatorzy o nieformalnym autorytecie pomagają wdrażać zmianę i oceniać gotowość. Adresaci to ludzie, których zmiana dotyczy. W typologii Czerskiej rzemieślnik usprawnia procedury i produkty, wojownik dżungli koncentruje się na władzy, człowiek firmy na stabilności i lojalności, hazardzista na zdecydowaniu i ryzyku. To modelowe wzorce, nie etykiety osób. Zarządzanie uwagą: jasny kierunek. Zarządzanie rozumieniem: zrozumiałe komunikaty. Zarządzanie zaufaniem: konsekwencja. Samoświadomość i samokontrola: rozpoznawanie własnych możliwości. Superlider wspiera samodzielne kierowanie sobą.",
@@ -7191,6 +7303,10 @@ const MANAGEMENT_TOPICS = [
       [
         "Przygotowanie i utrwalanie zmian",
         "Z wyprzedzeniem wyjaśnij cele i skutki, włącz szczególnie zainteresowane osoby, zapewnij możliwość zgłaszania problemów, szanuj istniejące relacje i wspieraj osoby ponoszące koszty zmian. Małe wczesne sukcesy mogą wzmacniać motywację; następnie utrwal nowe zachowania, monitoruj efekty i koryguj plan. Przykład: pilotaż nowego systemu z pomocą mentorów zamiast wymuszania natychmiastowej zmiany u wszystkich."
+      ],
+      [
+        "Przyczyny oporu według Sikorskiego i Stonera z Wanklem",
+        "Cztery kategorie Sikorskiego: ekonomiczna (dochód lub praca), koleżeńska (utrata więzi), prestiżowa (status), ambicjonalna (niedocenienie wkładu). Stoner i Wankel akcentują niepewność skutków, utratę przywilejów i dostrzeganie wad projektu. Przykład: obawa o utratę dodatku jest ekonomiczna, sprzeciw wobec rozwiązania zespołu — koleżeński, a wskazanie ryzyka błędu systemu może być wartościowym feedbackiem. Nie każdy opór jest nieuzasadniony."
       ]
     ],
     "body": "Opór może wskazywać brak informacji, realne zagrożenie, niepewność, brak umiejętności lub utratę wpływów. Rozróżnij przyczynę, jawność i świadomość; nie przypisuj wszystkim tej samej motywacji. Informacyjna wyjaśnia zmianę, stymulacyjna pokazuje możliwe korzyści, edukacyjna rozwija kompetencje, partycypacyjna włącza pracowników. Można wykorzystać wsparcie nieformalnych liderów, konstruktywny spór i pilotaż. W literaturze opisano również manipulowanie uwagą czy wywoływanie kryzysu. Nie są to zalecenia tego kursu: ukrywanie informacji i sztuczny kryzys mogą naruszyć zaufanie. Preferuj przejrzystą komunikację, wsparcie osób narażonych na skutki i uczciwą ocenę projektu. Metody opisane w rozdziale obejmują także kreatywną selekcję kadr kierowniczych, rotację stanowisk, wspieranie postaw twórczych, współpracę z nieformalnymi liderami i osobami niezdecydowanymi. Działania bieżące odpowiadają konkretnej zmianie; długofalowe rozwijają zdolność organizacji do adaptacji. Stoner i Wankel akcentują niepewność skutków oraz obawy o utratę przywilejów. Masłyk-Musiał zwraca uwagę m.in. na utratę kontroli, niedostatek informacji, zaskakiwanie i kumulację kosztów zmian.",
@@ -7220,6 +7336,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Opór jako feedback",
         "answer": "Może ujawnić realną wadę projektu.",
         "explanation": ""
+      },
+      {
+        "id": "culture-opposition-final-sikorski-causes",
+        "prompt": "Cztery przyczyny oporu według Sikorskiego",
+        "answer": "Ekonomiczne, koleżeńskie, prestiżowe, ambicjonalne.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
@@ -7385,6 +7507,14 @@ const MANAGEMENT_TOPICS = [
       [
         "Trzy grupy uwarunkowań",
         "Otoczenie: społeczeństwo, gospodarka, prawo, technologia, branża, konkurencja, kultura narodowa/regionalna/lokalna. Organizacja: misja, historia, wielkość, strategia, struktura, technologia i styl kierowania. Uczestnicy: wartości, postawy, potrzeby, wykształcenie, doświadczenie, wiek i płeć, więzi emocjonalne. Żadna cecha demograficzna nie przesądza o zachowaniu jednostki."
+      ],
+      [
+        "Klasyfikacje czynników według autorów",
+        "Sikorski rozróżnia otoczenie oraz wewnętrzne interakcje, rozwiązania formalne i wpływ kierownika. Czerska zestawia cechy organizacji, uczestników i technologii z cechami społeczności, rynku i rozwoju techniki. Koźmiński i Piotrowski wyróżniają typ otoczenia, cechy organizacji, typ organizacji i cechy uczestników. Aniszewska podkreśla kulturę społeczności, otoczenie biznesowe ze wspólnymi wartościami oraz założenia założycieli lub liderów. We wczesnym okresie rozwoju wpływ twórców bywa szczególnie silny, a później wzrasta znaczenie otoczenia."
+      ],
+      [
+        "Sześć grup bodźców do zmiany",
+        "Potencjał jednostki (awanse, mobilność, nowe grupy), trendy społeczne, technologia, konkurencja, wstrząsy gospodarcze i polityka mogą inicjować przekształcenia. Przykład: automatyzacja wpływa na kompetencje, podział obowiązków i normy komunikacji, zaś utrata odbiorców może wymagać zmiany strategii i sposobu pracy. Zależność jest dwustronna: organizacja reaguje na otoczenie, ale sama może upowszechniać nowe praktyki."
       ]
     ],
     "body": "Kultura społeczna, warunki ekonomiczne, prawne i technologiczne, rynek pracy, konkurencja i klienci wpływają na wartości i praktyki organizacji. Wpływ nie jest mechaniczny; firmy w podobnym otoczeniu mogą mieć różne kultury. Założyciele, historia, liderzy, interakcje społeczne, struktura, zadania, technologia i system nagradzania kształtują wzorce. Nowi ludzie wnoszą doświadczenia i mogą tworzyć subkultury. Sygnały zewnętrzne obejmują zmianę popytu, technologii lub regulacji. Wewnętrzne to np. spadek jakości, problemy koordynacji i konflikt norm z celami. Zmiana celowa powinna być możliwa do oceny i utrwalenia; nie każda modyfikacja symbolu jest zmianą kultury. Otoczenie: społeczeństwo, gospodarka, prawo, technologia, branża, konkurencja, kultura narodowa/regionalna/lokalna. Organizacja: misja, historia, wielkość, strategia, struktura, technologia i styl kierowania. Uczestnicy: wartości, postawy, potrzeby, wykształcenie, doświadczenie, wiek i płeć, więzi emocjonalne. Żadna cecha demograficzna nie przesądza o zachowaniu jednostki.",
@@ -7414,6 +7544,12 @@ const MANAGEMENT_TOPICS = [
         "prompt": "Sygnał zmiany",
         "answer": "Rozbieżność między aktualnymi warunkami, celami i praktykami.",
         "explanation": ""
+      },
+      {
+        "id": "culture-context-final-aniszewska",
+        "prompt": "Trzy determinanty kultury według Aniszewskiej",
+        "answer": "Kultura społeczności, otoczenie biznesowe i wspólne wartości, założenia założycieli/liderów.",
+        "explanation": "Szczegóły i przykład znajdują się w lekcji."
       }
     ],
     "questions": [
