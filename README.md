@@ -91,3 +91,6 @@ Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwart
 ## Makroekonomia — kurs podręcznikowy 1.0 (kandydat)
 
 18 działów, 54 krótkie lekcje z przykładami i pułapkami, 162 fiszki (3 na lekcję), 54 autorskie pytania ABCD z wyjaśnieniami, 54 pytania otwarte/obliczeniowe z odpowiedziami, 18 laboratoriów (6 z wykresami), 5 scenariuszy po 3 rundy, wyszukiwarka PL/EN, ściąga i powtórki interwałowe. Osobna strona `macro.html` używa wspólnego `app.css` i osobnego klucza `economics-macro-v1`. Brak zmian w kluczach pozostałych przedmiotów. Zakres podręcznikowy, bez aktualnych materiałów egzaminacyjnych. [Mapa i plan rozwoju](docs/MACRO-COVERAGE.md). Nie deklarujemy kompletności egzaminacyjnej ani niezależnego audytu. Bez kont i synchronizacji.
+
+### MACRO-002 — rozwinięcie dydaktyczne
+Dodano 18 pogłębionych sekcji (po jednej na dział), 16 rodzin zadań liczbowych po 20 indeksów wariantów, automatyczną kontrolę wyniku i odsłaniane rozwiązania. Test smoke rozszerzono o rzeczywistą nawigację makro, widoki i zapis. Wyniki pełnej regresji wymagają potwierdzenia na aktualnym HEAD.
