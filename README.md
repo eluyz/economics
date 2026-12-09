@@ -12,7 +12,7 @@ Otwórz http://localhost:8000. Bez instalowania pakietów, konta, backendu i API
 
 ## Nauka
 
-- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia i Zarządzanie aktywne, Makroekonomia oznaczona jako przyszły kurs.
+- 20 rozbudowanych lekcji (71 sekcji) w zakresie wykładów 1–4, 15 uzupełniających rozdziałów (75 dodatkowych sekcji) z przykładami, pytaniami i generatorami. Przeszukiwalne kompendium. Mikroekonomia, Makroekonomia i Zarządzanie aktywne.
 - Przykłady, wzory, pułapki, krok po kroku, samodzielna praktyka. 70 rodzin bazowych i alternatywnych (20 podstawowych + 17 dodatkowych + 15 rozszerzających + 18 nowych); parametry zmieniane deterministycznie, niektóre teoretyczne rodziny mają małą liczbę wariantów. Czytanie wykresów: 4 typy; rysowanie wykresów: 6 typów z punktami wprowadzanymi kliknięciem, dotykiem lub klawiaturą.
 - 29 laboratoriów mikroekonomii: 15 wcześniejszych i 14 dodatkowych modeli (użyteczność, elastyczność punktowa, sumowanie popytu, Engel, ścieżka dochodu, Giffen, subsydium, izokwanta, efekty zewnętrzne, handel, ryzyko, Cournot, symulator firmy, przesunięcia krzywych).
 - Karta B i generowane kolokwia 5 zadań / 10 pkt; centrum egzaminacyjne 5/10/20 zadań z filtrem działu, teorii/obliczeń i poprawą tematów błędów; osobne wyniki i wydruk pytań oraz klucza.
@@ -91,3 +91,10 @@ Zarządzanie: 80 lekcji, 289 sekcji (270 + 19), 321 fiszek, 250 ABCD, 101 otwart
 ## ZAR-FINAL-AUDIT — Zarządzanie, uzupełnienie końcowe
 
 80 lekcji, 291 sekcji teorii, 325 fiszek, 270 ABCD (132 podstawowe, 73 średnie, 65 trudnych), 109 otwartych, 18 laboratoriów, 5 symulacji wieloetapowych, 7 schematów. Uzupełniono praktykę dotyczącą klasyfikacji kultury, zmiany, oporu i zaufania, bez zmiany dotychczasowych ID ani postępów. [Mapa pokrycia i ograniczenia](docs/MANAGEMENT-COVERAGE.md). Dane autorskie; nie jest to gwarancja kompletności egzaminu.
+
+## Makroekonomia — kurs podręcznikowy 1.0 (kandydat)
+
+18 działów, 54 krótkie lekcje z przykładami i pułapkami, 162 fiszki (3 na lekcję), 54 autorskie pytania ABCD z wyjaśnieniami, 54 pytania otwarte/obliczeniowe z odpowiedziami, 18 laboratoriów (6 z wykresami), 5 scenariuszy po 3 rundy, wyszukiwarka PL/EN, ściąga i powtórki interwałowe. Osobna strona `macro.html` używa wspólnego `app.css` i osobnego klucza `economics-macro-v1`. Brak zmian w kluczach pozostałych przedmiotów. Zakres podręcznikowy, bez aktualnych materiałów egzaminacyjnych. [Mapa i plan rozwoju](docs/MACRO-COVERAGE.md). Nie deklarujemy kompletności egzaminacyjnej ani niezależnego audytu. Bez kont i synchronizacji.
+
+### MACRO-002 — rozwinięcie dydaktyczne
+Dodano 18 pogłębionych sekcji (po jednej na dział), 16 rodzin zadań liczbowych po 20 indeksów wariantów, automatyczną kontrolę wyniku i odsłaniane rozwiązania. Test smoke rozszerzono o rzeczywistą nawigację makro, widoki i zapis. Wyniki pełnej regresji wymagają potwierdzenia na aktualnym HEAD.

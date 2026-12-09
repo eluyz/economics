@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.join(__dirname,'..');
 const server=http.createServer((req,res)=>{
- const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/micro-glossary.js','/micro-draw.js','/course-content.js','/extra-practice.js','/management-content.js','/management-labs.js','/management-study.js','/management.js'].includes(req.url)?req.url.slice(1):req.url==='/'?'index.html':null;
+ const file=['/app.css','/micro-engine.js','/micro-lessons.js','/micro-labs.js','/micro-assessment.js','/micro-glossary.js','/micro-draw.js','/course-content.js','/extra-practice.js','/management-content.js','/management-labs.js','/management-study.js','/management.js','/macro.html','/macro-content.js','/macro-practice.js','/macro-labs.js','/macro-simulations.js','/macro-app.js','/macro-depth.js','/macro-exercises.js'].includes(req.url)?req.url.slice(1):['/','/index.html'].includes(req.url)?'index.html':null;
  if(!file){res.writeHead(404);res.end();return}
  res.setHeader('content-type',file.endsWith('.js')?'text/javascript; charset=utf-8':file.endsWith('.css')?'text/css; charset=utf-8':'text/html; charset=utf-8');res.end(fs.readFileSync(path.join(root,file)));
 });
@@ -20,8 +20,7 @@ const server=http.createServer((req,res)=>{
  const has=async text=>{const actual=await page.locator('#view').innerText();assert.ok(actual.toLocaleLowerCase('pl').includes(text.toLocaleLowerCase('pl')),text+' / '+actual.slice(0,200)+' / errors: '+errors.join('; '))};
  await page.goto(base);
  await has('Mikroekonomia');
- await click('#macro');await has('Kurs nie jest jeszcze dostępny');
- await click('#micro');await click('#nav [data-mode=compendium]');
+ await click('#macro');await page.waitForURL('**/macro.html');assert.ok((await page.locator('#macroView').innerText()).includes('Makroekonomia'));await page.locator('.subjects a').first().click();await page.waitForURL('**/index.html');await has('Mikroekonomia');await click('#nav [data-mode=compendium]');
  await page.locator('#search').fill('monopol');await click('[data-ext=monopoly]');
  await has('Monopol i siła rynkowa');await click('[data-choice="1"]');await has('Poprawnie');await click('#extRead');await click('#view [data-go=practice]');await has('Monopol i siła rynkowa');assert.ok(await page.locator('#form input').count()>=3||await page.locator('#form input').count()===2);
  await click('#nav [data-mode=daily]');assert.equal(await page.locator('#dailyForm').isVisible(),true);for(let i=0;i<5;i++)await click('#dailySkip');await has('Sesja zakończona');
@@ -79,7 +78,21 @@ const server=http.createServer((req,res)=>{
  await page.locator('#mgBackupFile').setInputFiles({name:'valid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(backup))});page.once('dialog',d=>d.accept());await click('#mgBackupImport');await has('Import zakończony');assert.deepEqual(JSON.parse(await page.evaluate(()=>localStorage.getItem('economics-management-v1'))),backup.progress);
  for(const width of [360,390,430]){await page.setViewportSize({width,height:800});for(const m of ['home','plan','learn','practice','flash','exam','cases','structures','simulations','open','compendium','compare','stats']){await click('#nav [data-mgmt-mode='+m+']');assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'management overflow '+width+' '+m)}}
  for(const width of [360,390,430]){await page.setViewportSize({width,height:800});await click('#nav [data-mgmt-mode=simulations]');for(const kind of ['staffing','motivation']){await page.locator('#mgSimulation').selectOption(kind);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'management simulation overflow '+width+' '+kind)}}
- await click('#macro');await has('Kurs nie jest jeszcze dostępny');assert.equal(await page.locator('#managementSidebar').isVisible(),false);await click('#micro');await has('Mikroekonomia');assert.equal(await page.locator('#management').getAttribute('aria-pressed'),'false');assert.equal(await page.evaluate(()=>localStorage.getItem('economics-focus-v1')),microState);
+ const mgFinal=await page.evaluate(()=>localStorage.getItem('economics-management-v1'));
+ await click('#macro');await page.waitForURL('**/macro.html');
+ const mh=async t=>assert.ok((await page.locator('#macroView').innerText()).includes(t),t);
+ const mm=async m=>click('#macroNav [data-mode='+m+']');
+ await mh('Makroekonomia');await mm('learn');await click('#readingMode');assert.equal(await page.locator('#macroNav').isVisible(),false);await click('#readingMode');await click('#readLesson');await mh('Przeczytano');
+ await mm('compendium');await page.locator('#macroSearch').fill('deflator');assert.ok(await page.locator('#macroResults button').count()>0);
+ await mm('flash');await page.locator('#macroScope').selectOption('macro-01-1');await click('#flashStart');assert.equal(await page.locator('#flashAnswer').isVisible(),false);await click('#reveal');await click('#known');
+ await mm('quiz');await page.locator('#macroScope').selectOption('macro-01-1');await click('#quizStart');assert.equal(await page.locator('[data-choice]').count(),4);await click('[data-choice="0"]');await click('#nextQuiz');await mh('Wynik:');
+ await mm('open');await click('#openStart');assert.ok(await page.locator('#openList details').count()>0);
+ await mm('labs');for(const opt of await page.locator('#labSelect option').evaluateAll(a=>a.map(x=>x.value))){await page.locator('#labSelect').selectOption(opt);assert.ok((await page.locator('#labResult').innerText()).length>5)}await page.locator('#labSelect').selectOption('cross');assert.equal(await page.locator('#labResult svg').count(),1);await click('#labReset');await mh('800');
+ await mm('exercise');await page.locator('#exerciseFamily').selectOption('gdp');assert.equal(await page.locator('#exerciseSolution').isVisible(),false);await page.locator('#exerciseAnswer').fill('0');await click('#exerciseForm button');await mh('Sprawdź obliczenia');await click('#exerciseReveal');assert.equal(await page.locator('#exerciseSolution').isVisible(),true);await click('#exerciseNext');assert.equal(await page.locator('#exerciseSolution').isVisible(),false);
+ await mm('sim');await click('[data-sim=energy]');for(let i=0;i<3;i++){await click('[data-decision="0"]');await click('#simNext')}await mh('Podsumowanie:');
+ for(const width of [320,375,430,1280]){await page.setViewportSize({width,height:800});for(const m of ['home','learn','compendium','flash','labs','exercise','sim','quiz','open','sheet','progress']){await mm(m);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+2),'macro overflow '+width+' '+m)}}
+ await page.reload();await mm('progress');await mh('1/54');assert.equal(await page.evaluate(()=>localStorage.getItem('economics-management-v1')),mgFinal);assert.equal(await page.evaluate(()=>localStorage.getItem('economics-focus-v1')),microState);
+ await page.locator('.subjects a').last().click();await page.waitForURL('**/index.html#management');await has('Zarządzanie');await click('#micro');await has('Mikroekonomia');assert.equal(await page.locator('#management').getAttribute('aria-pressed'),'false');assert.equal(await page.evaluate(()=>localStorage.getItem('economics-focus-v1')),microState);
  assert.deepEqual(errors,[]);console.log('PASS: navigation, subject switch, compendium, quizzes, guided steps, fifteen labs, daily session, supplementary exercises, card B, persistence and mobile widths');
  }finally{if(browser)await browser.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
